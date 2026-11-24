@@ -45,7 +45,7 @@
           "心弾むツアー準備",
           null,
           "令人雀躍的巡演準備",
-          null,
+          "令人激动的旅行准备",
           null
         ],
         "characterId": 19
@@ -94,7 +94,7 @@
           "下調べは万全に",
           null,
           "萬全的事前準備",
-          null,
+          "事前调查要做足",
           null
         ],
         "characterId": 19
@@ -106,28 +106,28 @@
     "最近、こういうお便りも\n増えたなあ……",
     "Lately, I've been receiving more and more letters like this...",
     "最近，像這樣的來信\n也變多了呢……",
-    null,
+    "最近，像这样的来信\n也变多了啊……",
     null
   ],
   "prefix": [
     "嬉しい言葉の数々",
     "Countless Blissful Words",
     "一句句令人欣喜的話語",
-    null,
+    "句句暖心的话语",
     null
   ],
   "releasedAt": [
     "1778392800000",
     null,
     "1791442800000",
-    null,
+    "1795496400000",
     null
   ],
   "skillName": [
     "ファンレターの言葉",
     "Fan Letter's Messages",
     "粉絲來信中的話語",
-    null,
+    "粉丝信里的话语",
     null
   ],
   "skillId": 66,

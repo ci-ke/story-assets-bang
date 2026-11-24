@@ -45,7 +45,7 @@
           "MCも楽しく！",
           null,
           "MC也要充滿樂趣！",
-          null,
+          "做主持也要开心！",
           null
         ],
         "characterId": 16
@@ -94,7 +94,7 @@
           "成長の糧に！",
           null,
           "化作成長的養分！",
-          null,
+          "化为成长的养分！",
           null
         ],
         "characterId": 16
@@ -106,28 +106,28 @@
     "ん～～～！　美味し～！",
     "Mmmmmm~! This is super yummy~!",
     "嗯～～～！好好吃～！",
-    null,
+    "嗯~~~！好好吃~！",
     null
   ],
   "prefix": [
     "実食！ローカルグルメ",
     "Taste Test! Local Gourmet",
     "實吃！在地美食",
-    null,
+    "亲自品尝！当地美味",
     null
   ],
   "releasedAt": [
     "1778392800000",
     null,
     "1791442800000",
-    null,
+    "1795496400000",
     null
   ],
   "skillName": [
     "郷土愛に触れて",
     "Experiencing Hometown Pride",
     "感受鄉土之愛",
-    null,
+    "领略故乡情",
     null
   ],
   "skillId": 61,
