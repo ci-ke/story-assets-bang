@@ -44,7 +44,7 @@
         "title": [
           "いつも通り、商店街にて",
           null,
-          null,
+          "一如往常，在商店街",
           null,
           null
         ],
@@ -93,7 +93,7 @@
         "title": [
           "土壇場の勢い",
           null,
-          null,
+          "緊要關頭的氣勢",
           null,
           null
         ],
@@ -105,28 +105,28 @@
   "gachaText": [
     "……っ！　蘭まで泣くなよ～！",
     null,
-    null,
+    "……！不要連蘭都哭啦～！",
     null,
     null
   ],
   "prefix": [
     "この夕映えを胸に",
     null,
-    null,
+    "將這夕陽映於胸中",
     null,
     null
   ],
   "releasedAt": [
     "1783663200000",
     null,
-    null,
+    "1795676400000",
     null,
     null
   ],
   "skillName": [
     "楽しかったよな",
     null,
-    null,
+    "真的很開心呢",
     null,
     null
   ],

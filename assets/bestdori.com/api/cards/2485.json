@@ -44,7 +44,7 @@
         "title": [
           "それぞれの、大切な",
           null,
-          null,
+          "各自的，珍貴之物",
           null,
           null
         ],
@@ -93,7 +93,7 @@
         "title": [
           "証を刻むために",
           null,
-          null,
+          "為了刻下證明",
           null,
           null
         ],
@@ -105,28 +105,28 @@
   "gachaText": [
     "ら……ライブ！\n出てみようよ！",
     null,
-    null,
+    "L……LIVE！\n我們也試著參加吧！",
     null,
     null
   ],
   "prefix": [
     "最初の一歩は",
     null,
-    null,
+    "最初的一步是",
     null,
     null
   ],
   "releasedAt": [
     "1783663200000",
     null,
-    null,
+    "1795676400000",
     null,
     null
   ],
   "skillName": [
     "Afterglowでよかった",
     null,
-    null,
+    "幸好是Afterglow",
     null,
     null
   ],

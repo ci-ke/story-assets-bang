@@ -112952,14 +112952,14 @@
     "prefix": [
       "この夕映えを胸に",
       null,
-      null,
+      "將這夕陽映於胸中",
       null,
       null
     ],
     "releasedAt": [
       "1783663200000",
       null,
-      null,
+      "1795676400000",
       null,
       null
     ],
@@ -113005,14 +113005,14 @@
     "prefix": [
       "初めての熱を浴びて",
       null,
-      null,
+      "沐浴在初次感受的熱度",
       null,
       null
     ],
     "releasedAt": [
       "1783663200000",
       null,
-      null,
+      "1795676400000",
       null,
       null
     ],
@@ -113058,14 +113058,14 @@
     "prefix": [
       "今日は、ありがと",
       null,
-      null,
+      "今天，謝謝你",
       null,
       null
     ],
     "releasedAt": [
       "1783663200000",
       null,
-      null,
+      "1795676400000",
       null,
       null
     ],
@@ -113099,14 +113099,14 @@
     "prefix": [
       "忘れえぬ夕焼け",
       null,
-      null,
+      "無法遺忘的夕陽",
       null,
       null
     ],
     "releasedAt": [
       "1783663200000",
       null,
-      null,
+      "1795676400000",
       null,
       null
     ],
@@ -113134,14 +113134,14 @@
     "prefix": [
       "最初の一歩は",
       null,
-      null,
+      "最初的一步是",
       null,
       null
     ],
     "releasedAt": [
       "1783663200000",
       null,
-      null,
+      "1795676400000",
       null,
       null
     ],
@@ -116841,6 +116841,347 @@
         "performance": 9162,
         "technique": 11683,
         "visual": 9491
+      },
+      "episodes": [
+        {
+          "performance": 250,
+          "technique": 250,
+          "visual": 250
+        },
+        {
+          "performance": 600,
+          "technique": 600,
+          "visual": 600
+        }
+      ],
+      "training": {
+        "levelLimit": 10,
+        "performance": 400,
+        "technique": 400,
+        "visual": 400
+      }
+    }
+  },
+  "2564": {
+    "characterId": 16,
+    "rarity": 5,
+    "attribute": "powerful",
+    "levelLimit": 50,
+    "resourceSetName": "res016103",
+    "prefix": [
+      "聖なる夜に包まれて",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1795932000000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 68,
+    "type": "special",
+    "stat": {
+      "1": {
+        "performance": 3196,
+        "technique": 3524,
+        "visual": 4075
+      },
+      "60": {
+        "performance": 9524,
+        "technique": 10502,
+        "visual": 12144
+      },
+      "episodes": [
+        {
+          "performance": 250,
+          "technique": 250,
+          "visual": 250
+        },
+        {
+          "performance": 600,
+          "technique": 600,
+          "visual": 600
+        }
+      ],
+      "training": {
+        "levelLimit": 10,
+        "performance": 400,
+        "technique": 400,
+        "visual": 400
+      }
+    }
+  },
+  "2565": {
+    "characterId": 35,
+    "rarity": 5,
+    "attribute": "powerful",
+    "levelLimit": 50,
+    "resourceSetName": "res035049",
+    "prefix": [
+      "温かな星灯り",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1795932000000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 86,
+    "type": "special",
+    "stat": {
+      "1": {
+        "performance": 3323,
+        "technique": 3249,
+        "visual": 4117
+      },
+      "60": {
+        "performance": 9903,
+        "technique": 9683,
+        "visual": 12270
+      },
+      "episodes": [
+        {
+          "performance": 250,
+          "technique": 250,
+          "visual": 250
+        },
+        {
+          "performance": 600,
+          "technique": 600,
+          "visual": 600
+        }
+      ],
+      "training": {
+        "levelLimit": 10,
+        "performance": 400,
+        "technique": 400,
+        "visual": 400
+      }
+    }
+  },
+  "2566": {
+    "characterId": 12,
+    "rarity": 3,
+    "attribute": "cool",
+    "levelLimit": 40,
+    "resourceSetName": "res012092",
+    "prefix": [
+      "輝け、薫ツリー",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1795932000000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 6,
+    "type": "event",
+    "stat": {
+      "1": {
+        "performance": 3686,
+        "technique": 2929,
+        "visual": 2891
+      },
+      "50": {
+        "performance": 11132,
+        "technique": 8848,
+        "visual": 8730
+      },
+      "training": {
+        "levelLimit": 10,
+        "performance": 300,
+        "technique": 300,
+        "visual": 300
+      }
+    }
+  },
+  "2567": {
+    "characterId": 30,
+    "rarity": 2,
+    "attribute": "happy",
+    "levelLimit": 30,
+    "resourceSetName": "res030049",
+    "prefix": [
+      "ピュア・スノー",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1795932000000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 8,
+    "type": "event",
+    "stat": {
+      "1": {
+        "performance": 2093,
+        "technique": 2524,
+        "visual": 1988
+      },
+      "30": {
+        "performance": 5212,
+        "technique": 6284,
+        "visual": 4950
+      }
+    }
+  },
+  "2568": {
+    "characterId": 21,
+    "rarity": 4,
+    "attribute": "powerful",
+    "levelLimit": 50,
+    "resourceSetName": "res021091",
+    "prefix": [
+      "無垢な願い",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1795932000000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 4,
+    "type": "special",
+    "stat": {
+      "1": {
+        "performance": 3679,
+        "technique": 2843,
+        "visual": 3659
+      },
+      "60": {
+        "performance": 10964,
+        "technique": 8472,
+        "visual": 10902
+      },
+      "episodes": [
+        {
+          "performance": 250,
+          "technique": 250,
+          "visual": 250
+        },
+        {
+          "performance": 600,
+          "technique": 600,
+          "visual": 600
+        }
+      ],
+      "training": {
+        "levelLimit": 10,
+        "performance": 400,
+        "technique": 400,
+        "visual": 400
+      }
+    }
+  },
+  "2569": {
+    "characterId": 1,
+    "rarity": 5,
+    "attribute": "happy",
+    "levelLimit": 50,
+    "resourceSetName": "res001103",
+    "prefix": [
+      "これは私たちの序章",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1795932000000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 83,
+    "type": "dreamfes",
+    "stat": {
+      "1": {
+        "performance": 3577,
+        "technique": 4001,
+        "visual": 3133
+      },
+      "60": {
+        "performance": 10659,
+        "technique": 11923,
+        "visual": 9335
+      },
+      "episodes": [
+        {
+          "performance": 250,
+          "technique": 250,
+          "visual": 250
+        },
+        {
+          "performance": 600,
+          "technique": 600,
+          "visual": 600
+        }
+      ],
+      "training": {
+        "levelLimit": 10,
+        "performance": 400,
+        "technique": 400,
+        "visual": 400
+      }
+    }
+  },
+  "2570": {
+    "characterId": 34,
+    "rarity": 5,
+    "attribute": "cool",
+    "levelLimit": 50,
+    "resourceSetName": "res034046",
+    "prefix": [
+      "街を染める光彩",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1795932000000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 83,
+    "type": "dreamfes",
+    "stat": {
+      "1": {
+        "performance": 3757,
+        "technique": 3048,
+        "visual": 3905
+      },
+      "60": {
+        "performance": 11196,
+        "technique": 9083,
+        "visual": 11636
       },
       "episodes": [
         {

@@ -1,0 +1,456 @@
+{
+  "characterId": 21,
+  "rarity": 4,
+  "attribute": "powerful",
+  "levelLimit": 50,
+  "resourceSetName": "res021091",
+  "sdResourceName": "sd021091",
+  "episodes": {
+    "entries": [
+      {
+        "episodeId": 3945,
+        "episodeType": "standard",
+        "situationId": 2568,
+        "scenarioId": "episode2568",
+        "appendPerformance": 250,
+        "appendTechnique": 250,
+        "appendVisual": 250,
+        "releaseLevel": 1,
+        "costs": {
+          "entries": [
+            {
+              "resourceId": 3,
+              "resourceType": "item",
+              "quantity": 500,
+              "lbBonus": 1
+            },
+            {
+              "resourceId": 7,
+              "resourceType": "item",
+              "quantity": 300,
+              "lbBonus": 1
+            }
+          ]
+        },
+        "rewards": {
+          "entries": [
+            {
+              "resourceType": "star",
+              "quantity": 25,
+              "lbBonus": 1
+            }
+          ]
+        },
+        "title": [
+          "聖なる夜だから",
+          null,
+          null,
+          null,
+          null
+        ],
+        "characterId": 21
+      },
+      {
+        "episodeId": 3946,
+        "episodeType": "memorial",
+        "situationId": 2568,
+        "scenarioId": "memorial2568",
+        "appendPerformance": 600,
+        "appendTechnique": 600,
+        "appendVisual": 600,
+        "releaseLevel": 60,
+        "costs": {
+          "entries": [
+            {
+              "resourceId": 3,
+              "resourceType": "item",
+              "quantity": 2400,
+              "lbBonus": 1
+            },
+            {
+              "resourceId": 7,
+              "resourceType": "item",
+              "quantity": 1600,
+              "lbBonus": 1
+            },
+            {
+              "resourceId": 11,
+              "resourceType": "item",
+              "quantity": 400,
+              "lbBonus": 1
+            }
+          ]
+        },
+        "rewards": {
+          "entries": [
+            {
+              "resourceType": "star",
+              "quantity": 50,
+              "lbBonus": 1
+            }
+          ]
+        },
+        "title": [
+          "いつもと違っても",
+          null,
+          null,
+          null,
+          null
+        ],
+        "characterId": 21
+      }
+    ]
+  },
+  "costumeId": 2487,
+  "gachaText": [
+    "少し予算オーバーだけれど、\nどうかしら？",
+    null,
+    null,
+    null,
+    null
+  ],
+  "prefix": [
+    "無垢な願い",
+    null,
+    null,
+    null,
+    null
+  ],
+  "releasedAt": [
+    "1795932000000",
+    null,
+    null,
+    null,
+    null
+  ],
+  "skillName": [
+    "サイレント・ニャイト",
+    null,
+    null,
+    null,
+    null
+  ],
+  "skillId": 4,
+  "source": null,
+  "type": "special",
+  "stat": {
+    "1": {
+      "performance": 3679,
+      "technique": 2843,
+      "visual": 3659
+    },
+    "2": {
+      "performance": 3717,
+      "technique": 2872,
+      "visual": 3697
+    },
+    "3": {
+      "performance": 3756,
+      "technique": 2902,
+      "visual": 3736
+    },
+    "4": {
+      "performance": 3797,
+      "technique": 2934,
+      "visual": 3777
+    },
+    "5": {
+      "performance": 3839,
+      "technique": 2967,
+      "visual": 3819
+    },
+    "6": {
+      "performance": 3883,
+      "technique": 3001,
+      "visual": 3863
+    },
+    "7": {
+      "performance": 3929,
+      "technique": 3036,
+      "visual": 3908
+    },
+    "8": {
+      "performance": 3976,
+      "technique": 3072,
+      "visual": 3955
+    },
+    "9": {
+      "performance": 4025,
+      "technique": 3110,
+      "visual": 4003
+    },
+    "10": {
+      "performance": 4075,
+      "technique": 3149,
+      "visual": 4053
+    },
+    "11": {
+      "performance": 4127,
+      "technique": 3189,
+      "visual": 4104
+    },
+    "12": {
+      "performance": 4180,
+      "technique": 3230,
+      "visual": 4157
+    },
+    "13": {
+      "performance": 4235,
+      "technique": 3272,
+      "visual": 4211
+    },
+    "14": {
+      "performance": 4291,
+      "technique": 3315,
+      "visual": 4267
+    },
+    "15": {
+      "performance": 4349,
+      "technique": 3360,
+      "visual": 4324
+    },
+    "16": {
+      "performance": 4408,
+      "technique": 3406,
+      "visual": 4383
+    },
+    "17": {
+      "performance": 4469,
+      "technique": 3453,
+      "visual": 4443
+    },
+    "18": {
+      "performance": 4531,
+      "technique": 3501,
+      "visual": 4505
+    },
+    "19": {
+      "performance": 4595,
+      "technique": 3550,
+      "visual": 4568
+    },
+    "20": {
+      "performance": 4660,
+      "technique": 3600,
+      "visual": 4633
+    },
+    "21": {
+      "performance": 4727,
+      "technique": 3652,
+      "visual": 4699
+    },
+    "22": {
+      "performance": 4795,
+      "technique": 3705,
+      "visual": 4767
+    },
+    "23": {
+      "performance": 4865,
+      "technique": 3759,
+      "visual": 4836
+    },
+    "24": {
+      "performance": 4936,
+      "technique": 3814,
+      "visual": 4907
+    },
+    "25": {
+      "performance": 5009,
+      "technique": 3870,
+      "visual": 4979
+    },
+    "26": {
+      "performance": 5083,
+      "technique": 3927,
+      "visual": 5053
+    },
+    "27": {
+      "performance": 5159,
+      "technique": 3986,
+      "visual": 5128
+    },
+    "28": {
+      "performance": 5236,
+      "technique": 4046,
+      "visual": 5205
+    },
+    "29": {
+      "performance": 5315,
+      "technique": 4107,
+      "visual": 5283
+    },
+    "30": {
+      "performance": 5395,
+      "technique": 4169,
+      "visual": 5363
+    },
+    "31": {
+      "performance": 5477,
+      "technique": 4232,
+      "visual": 5444
+    },
+    "32": {
+      "performance": 5560,
+      "technique": 4296,
+      "visual": 5527
+    },
+    "33": {
+      "performance": 5645,
+      "technique": 4362,
+      "visual": 5611
+    },
+    "34": {
+      "performance": 5731,
+      "technique": 4429,
+      "visual": 5697
+    },
+    "35": {
+      "performance": 5819,
+      "technique": 4497,
+      "visual": 5784
+    },
+    "36": {
+      "performance": 5908,
+      "technique": 4566,
+      "visual": 5873
+    },
+    "37": {
+      "performance": 5999,
+      "technique": 4636,
+      "visual": 5964
+    },
+    "38": {
+      "performance": 6092,
+      "technique": 4708,
+      "visual": 6056
+    },
+    "39": {
+      "performance": 6186,
+      "technique": 4781,
+      "visual": 6150
+    },
+    "40": {
+      "performance": 6282,
+      "technique": 4855,
+      "visual": 6245
+    },
+    "41": {
+      "performance": 6379,
+      "technique": 4930,
+      "visual": 6342
+    },
+    "42": {
+      "performance": 6478,
+      "technique": 5006,
+      "visual": 6440
+    },
+    "43": {
+      "performance": 6578,
+      "technique": 5083,
+      "visual": 6540
+    },
+    "44": {
+      "performance": 6680,
+      "technique": 5162,
+      "visual": 6641
+    },
+    "45": {
+      "performance": 6783,
+      "technique": 5242,
+      "visual": 6744
+    },
+    "46": {
+      "performance": 6888,
+      "technique": 5323,
+      "visual": 6848
+    },
+    "47": {
+      "performance": 6994,
+      "technique": 5405,
+      "visual": 6954
+    },
+    "48": {
+      "performance": 7102,
+      "technique": 5488,
+      "visual": 7061
+    },
+    "49": {
+      "performance": 7211,
+      "technique": 5572,
+      "visual": 7170
+    },
+    "50": {
+      "performance": 7322,
+      "technique": 5658,
+      "visual": 7280
+    },
+    "51": {
+      "performance": 7524,
+      "technique": 5814,
+      "visual": 7481
+    },
+    "52": {
+      "performance": 7762,
+      "technique": 5998,
+      "visual": 7718
+    },
+    "53": {
+      "performance": 8036,
+      "technique": 6210,
+      "visual": 7990
+    },
+    "54": {
+      "performance": 8346,
+      "technique": 6450,
+      "visual": 8298
+    },
+    "55": {
+      "performance": 8692,
+      "technique": 6717,
+      "visual": 8642
+    },
+    "56": {
+      "performance": 9074,
+      "technique": 7012,
+      "visual": 9022
+    },
+    "57": {
+      "performance": 9492,
+      "technique": 7335,
+      "visual": 9438
+    },
+    "58": {
+      "performance": 9946,
+      "technique": 7686,
+      "visual": 9890
+    },
+    "59": {
+      "performance": 10437,
+      "technique": 8065,
+      "visual": 10378
+    },
+    "60": {
+      "performance": 10964,
+      "technique": 8472,
+      "visual": 10902
+    },
+    "episodes": [
+      {
+        "performance": 250,
+        "technique": 250,
+        "visual": 250
+      },
+      {
+        "performance": 600,
+        "technique": 600,
+        "visual": 600
+      }
+    ],
+    "training": {
+      "levelLimit": 10,
+      "performance": 400,
+      "technique": 400,
+      "visual": 400
+    }
+  }
+}

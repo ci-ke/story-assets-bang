@@ -8714,7 +8714,7 @@
     "eventName": [
       "あの夕映えに誓って",
       "By That Sunset, I Swear to You",
-      null,
+      "向那片夕陽餘暉起誓",
       null,
       null
     ],
@@ -8723,14 +8723,14 @@
     "startAt": [
       "1783663200000",
       null,
-      null,
+      "1795762800000",
       null,
       null
     ],
     "endAt": [
       "1784375999000",
       null,
-      null,
+      "1796302799000",
       null,
       null
     ]
@@ -9067,6 +9067,32 @@
     ],
     "endAt": [
       "1795780799000",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "350": {
+    "eventType": "versus",
+    "eventName": [
+      "君が為にベルは鳴る",
+      null,
+      null,
+      null,
+      null
+    ],
+    "assetBundleName": "xmas_2026",
+    "bannerAssetBundleName": "banner_event350",
+    "startAt": [
+      "1795932000000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "endAt": [
+      "1796731199000",
       null,
       null,
       null,

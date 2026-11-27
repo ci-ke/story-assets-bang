@@ -1,0 +1,192 @@
+{
+  "characterId": 30,
+  "rarity": 2,
+  "attribute": "happy",
+  "levelLimit": 30,
+  "resourceSetName": "res030049",
+  "sdResourceName": "sd030049",
+  "costumeId": 2486,
+  "gachaText": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "prefix": [
+    "ピュア・スノー",
+    null,
+    null,
+    null,
+    null
+  ],
+  "releasedAt": [
+    "1795932000000",
+    null,
+    null,
+    null,
+    null
+  ],
+  "skillName": [
+    "例外は認めないわ",
+    null,
+    null,
+    null,
+    null
+  ],
+  "skillId": 8,
+  "source": null,
+  "type": "event",
+  "stat": {
+    "1": {
+      "performance": 2093,
+      "technique": 2524,
+      "visual": 1988
+    },
+    "2": {
+      "performance": 2149,
+      "technique": 2591,
+      "visual": 2041
+    },
+    "3": {
+      "performance": 2208,
+      "technique": 2663,
+      "visual": 2097
+    },
+    "4": {
+      "performance": 2271,
+      "technique": 2739,
+      "visual": 2157
+    },
+    "5": {
+      "performance": 2338,
+      "technique": 2820,
+      "visual": 2220
+    },
+    "6": {
+      "performance": 2409,
+      "technique": 2905,
+      "visual": 2287
+    },
+    "7": {
+      "performance": 2483,
+      "technique": 2994,
+      "visual": 2357
+    },
+    "8": {
+      "performance": 2561,
+      "technique": 3088,
+      "visual": 2431
+    },
+    "9": {
+      "performance": 2643,
+      "technique": 3186,
+      "visual": 2509
+    },
+    "10": {
+      "performance": 2728,
+      "technique": 3289,
+      "visual": 2590
+    },
+    "11": {
+      "performance": 2817,
+      "technique": 3396,
+      "visual": 2675
+    },
+    "12": {
+      "performance": 2910,
+      "technique": 3508,
+      "visual": 2763
+    },
+    "13": {
+      "performance": 3006,
+      "technique": 3624,
+      "visual": 2855
+    },
+    "14": {
+      "performance": 3106,
+      "technique": 3745,
+      "visual": 2950
+    },
+    "15": {
+      "performance": 3210,
+      "technique": 3870,
+      "visual": 3049
+    },
+    "16": {
+      "performance": 3318,
+      "technique": 4000,
+      "visual": 3151
+    },
+    "17": {
+      "performance": 3429,
+      "technique": 4134,
+      "visual": 3257
+    },
+    "18": {
+      "performance": 3544,
+      "technique": 4273,
+      "visual": 3366
+    },
+    "19": {
+      "performance": 3663,
+      "technique": 4416,
+      "visual": 3479
+    },
+    "20": {
+      "performance": 3785,
+      "technique": 4564,
+      "visual": 3595
+    },
+    "21": {
+      "performance": 3911,
+      "technique": 4716,
+      "visual": 3715
+    },
+    "22": {
+      "performance": 4041,
+      "technique": 4872,
+      "visual": 3838
+    },
+    "23": {
+      "performance": 4174,
+      "technique": 5033,
+      "visual": 3965
+    },
+    "24": {
+      "performance": 4311,
+      "technique": 5198,
+      "visual": 4095
+    },
+    "25": {
+      "performance": 4452,
+      "technique": 5368,
+      "visual": 4229
+    },
+    "26": {
+      "performance": 4597,
+      "technique": 5542,
+      "visual": 4366
+    },
+    "27": {
+      "performance": 4745,
+      "technique": 5721,
+      "visual": 4507
+    },
+    "28": {
+      "performance": 4897,
+      "technique": 5904,
+      "visual": 4651
+    },
+    "29": {
+      "performance": 5053,
+      "technique": 6092,
+      "visual": 4799
+    },
+    "30": {
+      "performance": 5212,
+      "technique": 6284,
+      "visual": 4950
+    }
+  }
+}
