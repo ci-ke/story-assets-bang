@@ -43,7 +43,7 @@
         },
         "title": [
           "『２人』の作品",
-          null,
+          "A Work Made by \"The Two of Us\"",
           "『兩個人』的作品",
           "『两人』的作品",
           null
@@ -92,7 +92,7 @@
         },
         "title": [
           "背中をバシッと",
-          null,
+          "A Firm Pat on the Back",
           "在背上狠狠拍一下",
           "用力拍拍背",
           null
@@ -104,7 +104,7 @@
   "costumeId": 2342,
   "gachaText": [
     "あたしたちは絶対\nななみから離れたりしないから！",
-    "We ain't ever gonna leave ya, Nanami!",
+    "We'll never leave your side, Nanami!",
     "我們絕對不會離開七深的！",
     "我们绝对不会\n离开七深的！",
     null
@@ -118,14 +118,14 @@
   ],
   "releasedAt": [
     "1774936800000",
-    null,
+    "1796346000000",
     "1788418800000",
     "1792126800000",
     null
   ],
   "skillName": [
     "手のひらから伝える温もり",
-    "Warmth Delivered Through the Palm of Your Hand",
+    "Warmth Conveyed Through the Palm",
     "從掌心傳遞的溫暖",
     "掌心传来的温暖",
     null

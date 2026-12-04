@@ -43,7 +43,7 @@
         },
         "title": [
           "心に浮かぶのは",
-          null,
+          "What Comes to Mind",
           "浮現在心中的事物",
           "浮现在心中",
           null
@@ -92,7 +92,7 @@
         },
         "title": [
           "世界を表現すること",
-          null,
+          "Expressing the World",
           "表現這個世界",
           "表现出世界",
           null
@@ -104,28 +104,28 @@
   "costumeId": 2346,
   "gachaText": [
     "答えは、見つかったのかしら",
-    "I wonder if you've found the answer",
+    "I wonder if you've found your answer.",
     "你找到答案了嗎？",
     "找到答案了吗？",
     null
   ],
   "prefix": [
     "見透かされる心",
-    "Seen Through the Heart",
+    "A Heart Seen Through",
     "被看透的內心",
     "被看穿的内心",
     null
   ],
   "releasedAt": [
     "1774936800000",
-    null,
+    "1796346000000",
     "1788418800000",
     "1792126800000",
     null
   ],
   "skillName": [
     "心を紐解く問いかけ",
-    "Queries That Unravel Your Heart",
+    "A Question to Unravel the Heart",
     "解讀內心的提問",
     "解开内心的提问",
     null

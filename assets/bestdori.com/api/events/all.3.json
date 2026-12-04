@@ -8453,7 +8453,7 @@
     "eventType": "versus",
     "eventName": [
       "広がる世界へのリベラメンテ",
-      "Liberamente Towards A Widening World ",
+      "Liberamente, Into a World Beyond",
       "Liberamente，邁向廣闊世界",
       "迈向广阔世界的自由变奏",
       null
@@ -8462,14 +8462,14 @@
     "bannerAssetBundleName": "banner_event326",
     "startAt": [
       "1774936800000",
-      null,
+      "1796346000000",
       "1788505200000",
       "1792126800000",
       null
     ],
     "endAt": [
       "1775649599000",
-      null,
+      "1796885999000",
       "1789131599000",
       "1792853999000",
       null
