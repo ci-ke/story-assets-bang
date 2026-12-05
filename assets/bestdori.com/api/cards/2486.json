@@ -44,7 +44,7 @@
         "title": [
           "欲張ったっていい！",
           null,
-          null,
+          "貪心一點也沒關係！",
           null,
           null
         ],
@@ -93,7 +93,7 @@
         "title": [
           "道具にもこだわって",
           null,
-          null,
+          "連道具也很講究",
           null,
           null
         ],
@@ -105,28 +105,28 @@
   "gachaText": [
     "うん、約束！",
     null,
-    null,
+    "嗯，約好了！",
     null,
     null
   ],
   "prefix": [
     "一番近くで",
     null,
-    null,
+    "在最近的地方",
     null,
     null
   ],
   "releasedAt": [
     "1784527200000",
     null,
-    null,
+    "1796367600000",
     null,
     null
   ],
   "skillName": [
     "『夢の先の夢』へ",
     null,
-    null,
+    "朝向『夢想的前方之夢』",
     null,
     null
   ],

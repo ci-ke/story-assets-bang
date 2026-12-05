@@ -8585,7 +8585,7 @@
       "ハロー・スマイル♡なんでも屋さん★",
       "Hello Smile ♡ Odd-Jobs Squad ★",
       "Hello・Smile♡萬事屋★",
-      null,
+      "Hello Smile♡万能便利屋★",
       null
     ],
     "assetBundleName": "halohapi_nandemoya",
@@ -8594,14 +8594,14 @@
       "1779343200000",
       null,
       "1792220400000",
-      null,
+      "1796360400000",
       null
     ],
     "endAt": [
       "1780055999000",
       null,
       "1792760399000",
-      null,
+      "1797087599000",
       null
     ]
   },
@@ -8740,7 +8740,7 @@
     "eventName": [
       "真っ白なページ、紡いでいく彩り",
       "Pure White Pages, Spun with Pastel",
-      null,
+      "純白的頁面、紡織而出的色彩",
       null,
       null
     ],
@@ -8749,14 +8749,14 @@
     "startAt": [
       "1784527200000",
       null,
-      null,
+      "1796454000000",
       null,
       null
     ],
     "endAt": [
       "1785326399000",
       null,
-      null,
+      "1796993999000",
       null,
       null
     ]

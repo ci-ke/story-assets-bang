@@ -45,7 +45,7 @@
           "応援をするために",
           null,
           "為了替大家加油",
-          null,
+          "为了给人加油",
           null
         ],
         "characterId": 13
@@ -94,7 +94,7 @@
           "出動！　なんでも屋さん",
           null,
           "出動！萬事屋",
-          null,
+          "出动！万能便利屋",
           null
         ],
         "characterId": 13
@@ -106,28 +106,28 @@
     "だってはぐみは\n『なんでも屋さん』だからねっ！",
     "‘Cause Hagumi’s a member of the “Odd-Jobs Squad”! ",
     "因為育美可是「萬事屋」啊！",
-    null,
+    "因为育美是\n『万能便利屋』嘛！",
     null
   ],
   "prefix": [
     "なんでも屋さんに！",
     "Leave It to The Odd-Jobs Squad! ",
     "成為萬事屋！",
-    null,
+    "成为万能便利屋！",
     null
   ],
   "releasedAt": [
     "1779343200000",
     null,
     "1792134000000",
-    null,
+    "1796360400000",
     null
   ],
   "skillName": [
     "感謝の猫ちゃん",
     "The Kitty of Gratuity",
     "感謝的小貓咪",
-    null,
+    "感恩的小猫咪",
     null
   ],
   "skillId": 73,

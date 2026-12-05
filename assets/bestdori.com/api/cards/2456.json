@@ -45,7 +45,7 @@
           "みんなのなんでも屋さん",
           null,
           "大家的萬事屋",
-          null,
+          "大家的万能便利屋",
           null
         ],
         "characterId": 11
@@ -94,7 +94,7 @@
           "つながる笑顔",
           null,
           "相連的笑容",
-          null,
+          "被感染的笑容",
           null
         ],
         "characterId": 11
@@ -106,28 +106,28 @@
     "いくわよー！　それ～っ！",
     "Ready~! Here it comes~!",
     "要上囉～！嘿～！",
-    null,
+    "来啦——！接球~！",
     null
   ],
   "prefix": [
     "試合に向けて！",
     "Practicing for The Match! ",
     "朝著比賽前進！",
-    null,
+    "为比赛做准备！",
     null
   ],
   "releasedAt": [
     "1779343200000",
     null,
     "1792134000000",
-    null,
+    "1796360400000",
     null
   ],
   "skillName": [
     "笑顔でゴール！",
     "A Smile for the Goal!",
     "帶著笑容衝向終點！",
-    null,
+    "带着笑容冲向终点！",
     null
   ],
   "skillId": 61,

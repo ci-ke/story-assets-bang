@@ -44,7 +44,7 @@
         "title": [
           "この思い出も力に！",
           null,
-          null,
+          "讓這份回憶也化為力量！",
           null,
           null
         ],
@@ -93,7 +93,7 @@
         "title": [
           "感傷さえも宝物",
           null,
-          null,
+          "連感傷也是寶物",
           null,
           null
         ],
@@ -105,28 +105,28 @@
   "gachaText": [
     "残りのツアーも、\n全力で駆け抜けましょう！",
     null,
-    null,
+    "剩下的巡演，\n也要全力奔馳而去！",
     null,
     null
   ],
   "prefix": [
     "杜の都を望んで",
     null,
-    null,
+    "眺望杜之都",
     null,
     null
   ],
   "releasedAt": [
     "1784527200000",
     null,
-    null,
+    "1796367600000",
     null,
     null
   ],
   "skillName": [
     "思い出作りのお誘い",
     null,
-    null,
+    "創造回憶的邀請",
     null,
     null
   ],

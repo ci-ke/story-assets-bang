@@ -3,7 +3,7 @@
   "eventName": [
     "真っ白なページ、紡いでいく彩り",
     "Pure White Pages, Spun with Pastel",
-    null,
+    "純白的頁面、紡織而出的色彩",
     null,
     null
   ],
@@ -12,14 +12,14 @@
   "startAt": [
     "1784527200000",
     null,
-    null,
+    "1796454000000",
     null,
     null
   ],
   "endAt": [
     "1785326399000",
     null,
-    null,
+    "1796993999000",
     null,
     null
   ],
@@ -33,28 +33,28 @@
   "publicStartAt": [
     "1784527200000",
     null,
-    null,
+    "1796454000000",
     null,
     null
   ],
   "publicEndAt": [
     "1785477599000",
     null,
-    null,
+    "1797145199000",
     null,
     null
   ],
   "distributionStartAt": [
     "1785376800000",
     null,
-    null,
+    "1797048000000",
     null,
     null
   ],
   "distributionEndAt": [
     "1786633200000",
     null,
-    null,
+    "1798304400000",
     null,
     null
   ],
@@ -63,7 +63,7 @@
   "aggregateEndAt": [
     "1785328199000",
     null,
-    null,
+    "1796994599000",
     null,
     null
   ],
@@ -478,7 +478,618 @@
       }
     ],
     null,
-    null,
+    [
+      {
+        "id": 21426,
+        "eventId": 337,
+        "point": "1000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21427,
+        "eventId": 337,
+        "point": "2000",
+        "rewardType": "coin",
+        "rewardQuantity": 3000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21428,
+        "eventId": 337,
+        "point": "3000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21429,
+        "eventId": 337,
+        "point": "4000",
+        "rewardType": "item",
+        "rewardId": 3,
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 21430,
+        "eventId": 337,
+        "point": "5000",
+        "rewardType": "coin",
+        "rewardQuantity": 3000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21431,
+        "eventId": 337,
+        "point": "6500",
+        "rewardType": "item",
+        "rewardId": 7,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 21432,
+        "eventId": 337,
+        "point": "8000",
+        "rewardType": "practice_ticket",
+        "rewardId": 5,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 21433,
+        "eventId": 337,
+        "point": "10000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21434,
+        "eventId": 337,
+        "point": "12000",
+        "rewardType": "item",
+        "rewardId": 11,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 21435,
+        "eventId": 337,
+        "point": "15000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21436,
+        "eventId": 337,
+        "point": "18000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21437,
+        "eventId": 337,
+        "point": "21000",
+        "rewardType": "practice_ticket",
+        "rewardId": 5,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 21438,
+        "eventId": 337,
+        "point": "24000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21439,
+        "eventId": 337,
+        "point": "27000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21440,
+        "eventId": 337,
+        "point": "30000",
+        "rewardType": "situation",
+        "rewardId": 2489,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21441,
+        "eventId": 337,
+        "point": "35000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21442,
+        "eventId": 337,
+        "point": "40000",
+        "rewardType": "coin",
+        "rewardQuantity": 5000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21443,
+        "eventId": 337,
+        "point": "45000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21444,
+        "eventId": 337,
+        "point": "50000",
+        "rewardType": "stamp",
+        "rewardId": 597,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21445,
+        "eventId": 337,
+        "point": "55000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21446,
+        "eventId": 337,
+        "point": "60000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21447,
+        "eventId": 337,
+        "point": "65000",
+        "rewardType": "coin",
+        "rewardQuantity": 10000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21448,
+        "eventId": 337,
+        "point": "70000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21449,
+        "eventId": 337,
+        "point": "75000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 21450,
+        "eventId": 337,
+        "point": "80000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21451,
+        "eventId": 337,
+        "point": "85000",
+        "rewardType": "item",
+        "rewardId": 3,
+        "rewardQuantity": 400,
+        "recommendFlg": false
+      },
+      {
+        "id": 21452,
+        "eventId": 337,
+        "point": "90000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21453,
+        "eventId": 337,
+        "point": "100000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 21454,
+        "eventId": 337,
+        "point": "110000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21455,
+        "eventId": 337,
+        "point": "120000",
+        "rewardType": "item",
+        "rewardId": 7,
+        "rewardQuantity": 150,
+        "recommendFlg": false
+      },
+      {
+        "id": 21456,
+        "eventId": 337,
+        "point": "130000",
+        "rewardType": "coin",
+        "rewardQuantity": 30000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21457,
+        "eventId": 337,
+        "point": "140000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21458,
+        "eventId": 337,
+        "point": "150000",
+        "rewardType": "situation",
+        "rewardId": 2488,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21459,
+        "eventId": 337,
+        "point": "160000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21460,
+        "eventId": 337,
+        "point": "170000",
+        "rewardType": "item",
+        "rewardId": 11,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21461,
+        "eventId": 337,
+        "point": "180000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 21462,
+        "eventId": 337,
+        "point": "190000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21463,
+        "eventId": 337,
+        "point": "200000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21464,
+        "eventId": 337,
+        "point": "210000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21465,
+        "eventId": 337,
+        "point": "220000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21466,
+        "eventId": 337,
+        "point": "230000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 21467,
+        "eventId": 337,
+        "point": "240000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21468,
+        "eventId": 337,
+        "point": "250000",
+        "rewardType": "practice_ticket",
+        "rewardId": 27,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21469,
+        "eventId": 337,
+        "point": "260000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21470,
+        "eventId": 337,
+        "point": "270000",
+        "rewardType": "item",
+        "rewardId": 3,
+        "rewardQuantity": 400,
+        "recommendFlg": false
+      },
+      {
+        "id": 21471,
+        "eventId": 337,
+        "point": "280000",
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21472,
+        "eventId": 337,
+        "point": "290000",
+        "rewardType": "item",
+        "rewardId": 7,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 21473,
+        "eventId": 337,
+        "point": "300000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21474,
+        "eventId": 337,
+        "point": "310000",
+        "rewardType": "item",
+        "rewardId": 11,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21475,
+        "eventId": 337,
+        "point": "320000",
+        "rewardType": "practice_ticket",
+        "rewardId": 3,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21476,
+        "eventId": 337,
+        "point": "330000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21477,
+        "eventId": 337,
+        "point": "340000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21478,
+        "eventId": 337,
+        "point": "350000",
+        "rewardType": "coin",
+        "rewardQuantity": 50000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21479,
+        "eventId": 337,
+        "point": "360000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21480,
+        "eventId": 337,
+        "point": "370000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21481,
+        "eventId": 337,
+        "point": "380000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21482,
+        "eventId": 337,
+        "point": "390000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21483,
+        "eventId": 337,
+        "point": "400000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21484,
+        "eventId": 337,
+        "point": "420000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21485,
+        "eventId": 337,
+        "point": "450000",
+        "rewardType": "coin",
+        "rewardQuantity": 100000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21486,
+        "eventId": 337,
+        "point": "500000",
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21487,
+        "eventId": 337,
+        "point": "550000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21488,
+        "eventId": 337,
+        "point": "625000",
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 21489,
+        "eventId": 337,
+        "point": "750000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21490,
+        "eventId": 337,
+        "point": "875000",
+        "rewardType": "coin",
+        "rewardQuantity": 100000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21491,
+        "eventId": 337,
+        "point": "1000000",
+        "rewardType": "item",
+        "rewardId": 11,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 21492,
+        "eventId": 337,
+        "point": "1125000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21493,
+        "eventId": 337,
+        "point": "1250000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 21494,
+        "eventId": 337,
+        "point": "1375000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21495,
+        "eventId": 337,
+        "point": "1500000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      }
+    ],
     null,
     null
   ],
@@ -1515,7 +2126,920 @@
       }
     ],
     null,
-    null,
+    [
+      {
+        "id": 35754,
+        "eventId": 337,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "degree",
+        "rewardId": 9770,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35755,
+        "eventId": 337,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "voice_stamp",
+        "rewardId": 597,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35756,
+        "eventId": 337,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 35757,
+        "eventId": 337,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 35758,
+        "eventId": 337,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 35759,
+        "eventId": 337,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 35760,
+        "eventId": 337,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "degree",
+        "rewardId": 9771,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35761,
+        "eventId": 337,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "voice_stamp",
+        "rewardId": 597,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35762,
+        "eventId": 337,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 35763,
+        "eventId": 337,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 35764,
+        "eventId": 337,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 35765,
+        "eventId": 337,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 35766,
+        "eventId": 337,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "degree",
+        "rewardId": 9772,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35767,
+        "eventId": 337,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "voice_stamp",
+        "rewardId": 597,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35768,
+        "eventId": 337,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 35769,
+        "eventId": 337,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 35770,
+        "eventId": 337,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 35771,
+        "eventId": 337,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 35772,
+        "eventId": 337,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "degree",
+        "rewardId": 9773,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35773,
+        "eventId": 337,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "voice_stamp",
+        "rewardId": 597,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35774,
+        "eventId": 337,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 35775,
+        "eventId": 337,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 35776,
+        "eventId": 337,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 35777,
+        "eventId": 337,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 35778,
+        "eventId": 337,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "degree",
+        "rewardId": 9774,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35779,
+        "eventId": 337,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "voice_stamp",
+        "rewardId": 597,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35780,
+        "eventId": 337,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 35781,
+        "eventId": 337,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 35782,
+        "eventId": 337,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 35783,
+        "eventId": 337,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 35784,
+        "eventId": 337,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "degree",
+        "rewardId": 9775,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35785,
+        "eventId": 337,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "voice_stamp",
+        "rewardId": 597,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35786,
+        "eventId": 337,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 35787,
+        "eventId": 337,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 35788,
+        "eventId": 337,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 35789,
+        "eventId": 337,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 35790,
+        "eventId": 337,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "degree",
+        "rewardId": 9776,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35791,
+        "eventId": 337,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "voice_stamp",
+        "rewardId": 597,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35792,
+        "eventId": 337,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 35793,
+        "eventId": 337,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 35794,
+        "eventId": 337,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 35795,
+        "eventId": 337,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 35796,
+        "eventId": 337,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "degree",
+        "rewardId": 9777,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35797,
+        "eventId": 337,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "voice_stamp",
+        "rewardId": 597,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35798,
+        "eventId": 337,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 35799,
+        "eventId": 337,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 35800,
+        "eventId": 337,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 35801,
+        "eventId": 337,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 35802,
+        "eventId": 337,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "degree",
+        "rewardId": 9778,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35803,
+        "eventId": 337,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "voice_stamp",
+        "rewardId": 597,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35804,
+        "eventId": 337,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 35805,
+        "eventId": 337,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 35806,
+        "eventId": 337,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 35807,
+        "eventId": 337,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 35808,
+        "eventId": 337,
+        "fromRank": 101,
+        "toRank": 500,
+        "rewardType": "degree",
+        "rewardId": 9782,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35809,
+        "eventId": 337,
+        "fromRank": 101,
+        "toRank": 500,
+        "rewardType": "voice_stamp",
+        "rewardId": 597,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35810,
+        "eventId": 337,
+        "fromRank": 101,
+        "toRank": 500,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 35811,
+        "eventId": 337,
+        "fromRank": 101,
+        "toRank": 500,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 35812,
+        "eventId": 337,
+        "fromRank": 101,
+        "toRank": 500,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 35813,
+        "eventId": 337,
+        "fromRank": 101,
+        "toRank": 500,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 35814,
+        "eventId": 337,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "voice_stamp",
+        "rewardId": 597,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 35815,
+        "eventId": 337,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 35816,
+        "eventId": 337,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 35817,
+        "eventId": 337,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 35818,
+        "eventId": 337,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 35819,
+        "eventId": 337,
+        "fromRank": 1001,
+        "toRank": 3000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 35820,
+        "eventId": 337,
+        "fromRank": 1001,
+        "toRank": 3000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 6,
+        "recommendFlg": false
+      },
+      {
+        "id": 35821,
+        "eventId": 337,
+        "fromRank": 1001,
+        "toRank": 3000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 35822,
+        "eventId": 337,
+        "fromRank": 1001,
+        "toRank": 3000,
+        "rewardType": "star",
+        "rewardQuantity": 250,
+        "recommendFlg": false
+      },
+      {
+        "id": 35823,
+        "eventId": 337,
+        "fromRank": 3001,
+        "toRank": 5000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 35824,
+        "eventId": 337,
+        "fromRank": 3001,
+        "toRank": 5000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 35825,
+        "eventId": 337,
+        "fromRank": 3001,
+        "toRank": 5000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 35826,
+        "eventId": 337,
+        "fromRank": 3001,
+        "toRank": 5000,
+        "rewardType": "star",
+        "rewardQuantity": 250,
+        "recommendFlg": false
+      },
+      {
+        "id": 35827,
+        "eventId": 337,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 35828,
+        "eventId": 337,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 35829,
+        "eventId": 337,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 35830,
+        "eventId": 337,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "star",
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 35831,
+        "eventId": 337,
+        "fromRank": 10001,
+        "toRank": 30000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 35832,
+        "eventId": 337,
+        "fromRank": 10001,
+        "toRank": 30000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 35833,
+        "eventId": 337,
+        "fromRank": 10001,
+        "toRank": 30000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 35834,
+        "eventId": 337,
+        "fromRank": 10001,
+        "toRank": 30000,
+        "rewardType": "star",
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 35835,
+        "eventId": 337,
+        "fromRank": 30001,
+        "toRank": 50000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 35836,
+        "eventId": 337,
+        "fromRank": 30001,
+        "toRank": 50000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 35837,
+        "eventId": 337,
+        "fromRank": 30001,
+        "toRank": 50000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 35838,
+        "eventId": 337,
+        "fromRank": 30001,
+        "toRank": 50000,
+        "rewardType": "star",
+        "rewardQuantity": 150,
+        "recommendFlg": false
+      },
+      {
+        "id": 35839,
+        "eventId": 337,
+        "fromRank": 50001,
+        "toRank": 75000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 35840,
+        "eventId": 337,
+        "fromRank": 50001,
+        "toRank": 75000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 35841,
+        "eventId": 337,
+        "fromRank": 50001,
+        "toRank": 75000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 35842,
+        "eventId": 337,
+        "fromRank": 50001,
+        "toRank": 75000,
+        "rewardType": "star",
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 35843,
+        "eventId": 337,
+        "fromRank": 75001,
+        "toRank": 100000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 35844,
+        "eventId": 337,
+        "fromRank": 75001,
+        "toRank": 100000,
+        "rewardType": "practice_ticket",
+        "rewardId": 3,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 35845,
+        "eventId": 337,
+        "fromRank": 75001,
+        "toRank": 100000,
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 35846,
+        "eventId": 337,
+        "fromRank": 75001,
+        "toRank": 100000,
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      }
+    ],
     null,
     null
   ],
@@ -1718,28 +3242,28 @@
       "caption": [
         "オープニング",
         null,
-        null,
+        "開場",
         null,
         null
       ],
       "title": [
         "『夢ノート』を開いて",
         null,
-        null,
+        "翻開『夢想筆記本』",
         null,
         null
       ],
       "synopsis": [
         "全国ツアーも終盤戦に差し掛かったある日。\n彩は久しぶりに『夢ノート』を開く。",
         null,
-        null,
+        "全國巡迴也進入尾聲的某一天。\n彩久違地翻開了『夢想筆記本』。",
         null,
         null
       ],
       "releaseConditions": [
         "オープニングシナリオ",
         null,
-        null,
+        "開場劇情",
         null,
         null
       ]
@@ -1763,28 +3287,28 @@
       "caption": [
         "第１話",
         null,
-        null,
+        "第１話",
         null,
         null
       ],
       "title": [
         "迫るツアーファイナル！",
         null,
-        null,
+        "即將到來的巡演最終場！",
         null,
         null
       ],
       "synopsis": [
         "宮城公演も大盛況で終えたパスパレ。\nそこでイヴが、思い出作りを提案し……",
         null,
-        null,
+        "Pastel＊Palettes的宮城公演也在盛況中落幕。\n這時伊芙提議一起創造回憶……",
         null,
         null
       ],
       "releaseConditions": [
         "3000イベントP達成",
         null,
-        null,
+        "達成3000活動P",
         null,
         null
       ]
@@ -1808,28 +3332,28 @@
       "caption": [
         "第２話",
         null,
-        null,
+        "第２話",
         null,
         null
       ],
       "title": [
         "たどり着いた場所",
         null,
-        null,
+        "抵達的地方",
         null,
         null
       ],
       "synopsis": [
         "ついに迎えた全国ツアーファイナル当日。\nメンバーたちもリハーサルに熱が入る。",
         null,
-        null,
+        "終於迎來全國Tour Final當天。\n成員也熱情投入彩排。",
         null,
         null
       ],
       "releaseConditions": [
         "8000イベントP達成",
         null,
-        null,
+        "達成8000活動P",
         null,
         null
       ]
@@ -1853,28 +3377,28 @@
       "caption": [
         "第３話",
         null,
-        null,
+        "第３話",
         null,
         null
       ],
       "title": [
         "『DREAM ROAD』",
         null,
-        null,
+        "『DREAM ROAD』",
         null,
         null
       ],
       "synopsis": [
         "メンバーも観客もボルテージは最高潮の中、\nツアーファイナルの幕が上がる――",
         null,
-        null,
+        "成員和觀眾的熱情都達到最高潮，\n巡演最終場的帷幕就此拉開――",
         null,
         null
       ],
       "releaseConditions": [
         "18000イベントP達成",
         null,
-        null,
+        "達成18000活動P",
         null,
         null
       ]
@@ -1898,28 +3422,28 @@
       "caption": [
         "第４話",
         null,
-        null,
+        "第４話",
         null,
         null
       ],
       "title": [
         "そして『夢』が叶って",
         null,
-        null,
+        "然後『夢想』實現了",
         null,
         null
       ],
       "synopsis": [
         "晴れて全国ツアーを完走したパスパレ。\nその興奮はまったく冷めやらず……",
         null,
-        null,
+        "順利完成全國巡演的Pastel＊Palettes。\n那份興奮完全沒有消退……",
         null,
         null
       ],
       "releaseConditions": [
         "35000イベントP達成",
         null,
-        null,
+        "達成35000活動P",
         null,
         null
       ]
@@ -1943,28 +3467,28 @@
       "caption": [
         "第５話",
         null,
-        null,
+        "第５話",
         null,
         null
       ],
       "title": [
         "雨上がりの空に",
         null,
-        null,
+        "在雨後的天空中",
         null,
         null
       ],
       "synopsis": [
         "ひとつの夢が叶ったことで生じた、\n新たな想い。千聖の言葉に、彩は――",
         null,
-        null,
+        "因為一個夢想實現而萌生的\n新心意。聽了千聖的話，彩――",
         null,
         null
       ],
       "releaseConditions": [
         "50000イベントP達成",
         null,
-        null,
+        "達成50000活動P",
         null,
         null
       ]
@@ -1988,28 +3512,28 @@
       "caption": [
         "エンディング",
         null,
-        null,
+        "結尾",
         null,
         null
       ],
       "title": [
         "私の『夢の先の夢』",
         null,
-        null,
+        "我的『夢想之後的夢想』",
         null,
         null
       ],
       "synopsis": [
         "武道館公演に向けて、改めて一致団結する\nパスパレ。そこで彩は『夢ノート』を開く。",
         null,
-        null,
+        "為了武道館公演，再次團結一心的\nPastel＊Palettes。這時彩翻開『夢想筆記本』。",
         null,
         null
       ],
       "releaseConditions": [
         "70000イベントP達成",
         null,
-        null,
+        "達成70000活動P",
         null,
         null
       ]
@@ -2550,21 +4074,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]30,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]30,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2573,21 +4097,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]100,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]100,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2596,21 +4120,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]150,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]150,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2619,21 +4143,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]200,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]200,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2642,21 +4166,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]250,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]250,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2665,21 +4189,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]300,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]300,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2688,21 +4212,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]400,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]400,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2711,21 +4235,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]600,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]600,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2734,21 +4258,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]750,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]750,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2757,21 +4281,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]900,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]900,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2780,21 +4304,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]1,200,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]1,200,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2803,21 +4327,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]1,400,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]1,400,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2826,21 +4350,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]1,600,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]1,600,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2849,21 +4373,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]1,800,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]1,800,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2872,21 +4396,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]2,000,000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]分數[-][FF3B72]2,000,000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2895,21 +4419,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]1[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]1[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2918,21 +4442,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]100[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]100[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2941,21 +4465,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]200[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]200[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2964,21 +4488,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]300[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]300[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -2987,21 +4511,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]400[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]400[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3010,21 +4534,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]500[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]500[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3033,21 +4557,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]600[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]600[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3056,21 +4580,21 @@
         "musicDescription": [
           "Pastel＊Palettesの楽曲",
           null,
-          null,
+          "Pastel＊Palettes的樂曲",
           null,
           null
         ],
         "difficultyDescription": [
           "HARD以上",
           null,
-          null,
+          "HARD以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]700[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]700[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3079,21 +4603,21 @@
         "musicDescription": [
           "Pastel＊Palettesの楽曲",
           null,
-          null,
+          "Pastel＊Palettes的樂曲",
           null,
           null
         ],
         "difficultyDescription": [
           "HARD以上",
           null,
-          null,
+          "HARD以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]800[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]800[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3102,21 +4626,21 @@
         "musicDescription": [
           "Pastel＊Palettesの楽曲",
           null,
-          null,
+          "Pastel＊Palettes的樂曲",
           null,
           null
         ],
         "difficultyDescription": [
           "HARD以上",
           null,
-          null,
+          "HARD以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]900[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]900[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3125,21 +4649,21 @@
         "musicDescription": [
           "Rainbow of Dreams",
           null,
-          null,
+          "Rainbow of Dreams",
           null,
           null
         ],
         "difficultyDescription": [
           "HARD以上",
           null,
-          null,
+          "HARD以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]1000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]1000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3148,21 +4672,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "25以上",
           null,
-          null,
+          "25以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]1000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]1000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3171,21 +4695,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "26以上",
           null,
-          null,
+          "26以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]1000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]1000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3194,21 +4718,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "27以上",
           null,
-          null,
+          "27以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]1000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]1000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3217,21 +4741,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "28以上",
           null,
-          null,
+          "28以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]1000[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]保持體力在[-][FF3B72]1000[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3240,21 +4764,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[505050]MAXコンボ[-][FF3B72]10[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]達到MAX Combo在[-][FF3B72]10[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3263,21 +4787,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[505050]MAXコンボ[-][FF3B72]20[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]達到MAX Combo在[-][FF3B72]20[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3286,21 +4810,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[505050]MAXコンボ[-][FF3B72]50[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]達到MAX Combo在[-][FF3B72]50[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3309,21 +4833,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[505050]MAXコンボ[-][FF3B72]100[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]達到MAX Combo在[-][FF3B72]100[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3332,21 +4856,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[505050]MAXコンボ[-][FF3B72]200[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]達到MAX Combo在[-][FF3B72]200[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3355,21 +4879,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "NORMAL以上",
           null,
-          null,
+          "NORMAL以上",
           null,
           null
         ],
         "description": [
           "[505050]フルコンボでクリア[-]",
           null,
-          null,
+          "[505050]Full Combo並達成通關[-]",
           null,
           null
         ]
@@ -3378,21 +4902,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[505050]MAXコンボ[-][FF3B72]250[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]達到MAX Combo在[-][FF3B72]250[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3401,21 +4925,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[505050]MAXコンボ[-][FF3B72]300[-][505050]以上でクリア[-]",
           null,
-          null,
+          "[505050]達到MAX Combo在[-][FF3B72]300[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3424,21 +4948,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "HARD以上",
           null,
-          null,
+          "HARD以上",
           null,
           null
         ],
         "description": [
           "[505050]フルコンボでクリア[-]",
           null,
-          null,
+          "[505050]Full Combo並達成通關[-]",
           null,
           null
         ]
@@ -3447,21 +4971,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "20以上",
           null,
-          null,
+          "20以上",
           null,
           null
         ],
         "description": [
           "[505050]フルコンボでクリア[-]",
           null,
-          null,
+          "[505050]Full Combo並達成通關[-]",
           null,
           null
         ]
@@ -3470,21 +4994,21 @@
         "musicDescription": [
           "Rainbow of Dreams",
           null,
-          null,
+          "Rainbow of Dreams",
           null,
           null
         ],
         "difficultyDescription": [
           "HARD以上",
           null,
-          null,
+          "HARD以上",
           null,
           null
         ],
         "description": [
           "[505050]フルコンボでクリア[-]",
           null,
-          null,
+          "[505050]Full Combo並達成通關[-]",
           null,
           null
         ]
@@ -3493,21 +5017,21 @@
         "musicDescription": [
           "Pastel＊Palettesの楽曲",
           null,
-          null,
+          "Pastel＊Palettes的樂曲",
           null,
           null
         ],
         "difficultyDescription": [
           "25以上",
           null,
-          null,
+          "25以上",
           null,
           null
         ],
         "description": [
           "[505050]フルコンボでクリア[-]",
           null,
-          null,
+          "[505050]Full Combo並達成通關[-]",
           null,
           null
         ]
@@ -3516,21 +5040,21 @@
         "musicDescription": [
           "Pastel＊Palettesの楽曲",
           null,
-          null,
+          "Pastel＊Palettes的樂曲",
           null,
           null
         ],
         "difficultyDescription": [
           "26以上",
           null,
-          null,
+          "26以上",
           null,
           null
         ],
         "description": [
           "[505050]フルコンボでクリア[-]",
           null,
-          null,
+          "[505050]Full Combo並達成通關[-]",
           null,
           null
         ]
@@ -3539,21 +5063,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "27以上",
           null,
-          null,
+          "27以上",
           null,
           null
         ],
         "description": [
           "[505050]フルコンボでクリア[-]",
           null,
-          null,
+          "[505050]Full Combo並達成通關[-]",
           null,
           null
         ]
@@ -3562,21 +5086,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "28以上",
           null,
-          null,
+          "28以上",
           null,
           null
         ],
         "description": [
           "[505050]フルコンボでクリア[-]",
           null,
-          null,
+          "[505050]Full Combo並達成通關[-]",
           null,
           null
         ]
@@ -3585,21 +5109,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]100[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]100[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3608,21 +5132,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]90[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]90[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3631,21 +5155,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]80[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]80[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3654,21 +5178,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]70[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]70[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3677,21 +5201,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "13以上",
           null,
-          null,
+          "13以上",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]70[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]70[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3700,21 +5224,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "14以上",
           null,
-          null,
+          "14以上",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]70[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]70[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3723,21 +5247,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "15以上",
           null,
-          null,
+          "15以上",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]70[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]70[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3746,21 +5270,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "17以上",
           null,
-          null,
+          "17以上",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]60[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]60[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3769,21 +5293,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "18以上",
           null,
-          null,
+          "18以上",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]50[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]50[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3792,21 +5316,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "20以上",
           null,
-          null,
+          "20以上",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]50[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]50[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3815,21 +5339,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "22以上",
           null,
-          null,
+          "22以上",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]40[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]40[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3838,21 +5362,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "25以上",
           null,
-          null,
+          "25以上",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]30[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]30[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3861,21 +5385,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "26以上",
           null,
-          null,
+          "26以上",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]20[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]20[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3884,21 +5408,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "27以上",
           null,
-          null,
+          "27以上",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]20[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]20[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3907,21 +5431,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "28以上",
           null,
-          null,
+          "28以上",
           null,
           null
         ],
         "description": [
           "[505050]GREAT以下を[-][FF3B72]30[-][505050]以内でクリア[-]",
           null,
-          null,
+          "[505050]GREAT以下判定在[-][FF3B72]30[-][505050]以內並達成通關[-]",
           null,
           null
         ]
@@ -3930,21 +5454,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]C[-][505050]ランク以上でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]C[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3953,21 +5477,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "7以上",
           null,
-          null,
+          "7以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]C[-][505050]ランク以上でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]C[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3976,21 +5500,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "10以上",
           null,
-          null,
+          "10以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]C[-][505050]ランク以上でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]C[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -3999,21 +5523,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]B[-][505050]ランク以上でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]B[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -4022,21 +5546,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "13以上",
           null,
-          null,
+          "13以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]B[-][505050]ランク以上でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]B[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -4045,21 +5569,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "14以上",
           null,
-          null,
+          "14以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]B[-][505050]ランク以上でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]B[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -4068,21 +5592,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]A[-][505050]ランク以上でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]A[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -4091,21 +5615,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "17以上",
           null,
-          null,
+          "17以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]A[-][505050]ランク以上でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]A[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -4114,21 +5638,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]S[-][505050]ランク以上でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]S[-][505050]以上並達成通關[-]",
           null,
           null
         ]
@@ -4137,21 +5661,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]S[-][505050]ランク以上を[-][FF3B72]スタンダードルーム以上[-][505050]でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]S[-][505050]以上並於[-][FF3B72]一般房間以上[-][505050]中通關[-]",
           null,
           null
         ]
@@ -4160,21 +5684,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "description": [
           "[FF3B72]SS[-][505050]ランク以上を[-][FF3B72]スタンダードルーム以上[-][505050]でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]SS[-][505050]以上並於[-][FF3B72]一般房間以上[-][505050]中通關[-]",
           null,
           null
         ]
@@ -4183,21 +5707,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "23以上",
           null,
-          null,
+          "23以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]SS[-][505050]ランク以上を[-][FF3B72]スタンダードルーム以上[-][505050]でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]SS[-][505050]以上並於[-][FF3B72]一般房間以上[-][505050]中通關[-]",
           null,
           null
         ]
@@ -4206,21 +5730,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "24以上",
           null,
-          null,
+          "24以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]SS[-][505050]ランク以上を[-][FF3B72]スタンダードルーム以上[-][505050]でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]SS[-][505050]以上並於[-][FF3B72]一般房間以上[-][505050]中通關[-]",
           null,
           null
         ]
@@ -4229,21 +5753,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "25以上",
           null,
-          null,
+          "25以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]SS[-][505050]ランク以上を[-][FF3B72]グランドルーム以上[-][505050]でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]SS[-][505050]以上並於[-][FF3B72]尊爵房間以上[-][505050]中通關[-]",
           null,
           null
         ]
@@ -4252,21 +5776,21 @@
         "musicDescription": [
           "-",
           null,
-          null,
+          "-",
           null,
           null
         ],
         "difficultyDescription": [
           "26以上",
           null,
-          null,
+          "26以上",
           null,
           null
         ],
         "description": [
           "[FF3B72]SS[-][505050]ランク以上を[-][FF3B72]グランドルーム以上[-][505050]でクリア[-]",
           null,
-          null,
+          "[505050]達到SCORE RANK[-][FF3B72]SS[-][505050]以上並於[-][FF3B72]尊爵房間以上[-][505050]中通關[-]",
           null,
           null
         ]
@@ -5600,7 +7124,133 @@
       }
     },
     null,
-    null,
+    {
+      "entries": {
+        "normal": {
+          "entries": {
+            "1": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 1,
+              "resourceType": "practice_ticket",
+              "resourceId": 4,
+              "quantity": 1
+            },
+            "2": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 2,
+              "resourceType": "item",
+              "resourceId": 15,
+              "quantity": 1
+            },
+            "3": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 3,
+              "resourceType": "live_boost_recovery_item",
+              "resourceId": 2,
+              "quantity": 1
+            },
+            "4": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 4,
+              "resourceType": "coin",
+              "quantity": 50000
+            },
+            "5": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 5,
+              "resourceType": "practice_ticket",
+              "resourceId": 27,
+              "quantity": 1
+            },
+            "6": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 6,
+              "resourceType": "practice_ticket",
+              "resourceId": 6,
+              "quantity": 3
+            },
+            "7": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 7,
+              "resourceType": "item",
+              "resourceId": 15,
+              "quantity": 1
+            },
+            "8": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 8,
+              "resourceType": "practice_ticket",
+              "resourceId": 6,
+              "quantity": 3
+            },
+            "9": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 9,
+              "resourceType": "practice_ticket",
+              "resourceId": 7,
+              "quantity": 1
+            },
+            "10": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 10,
+              "resourceType": "degree",
+              "resourceId": 9795,
+              "quantity": 1
+            }
+          }
+        },
+        "extra": {
+          "entries": {
+            "1": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "extra",
+              "level": 1,
+              "resourceType": "coin",
+              "quantity": 100000
+            },
+            "2": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "extra",
+              "level": 2,
+              "resourceType": "coin",
+              "quantity": 150000
+            },
+            "3": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "extra",
+              "level": 3,
+              "resourceType": "coin",
+              "quantity": 200000
+            },
+            "4": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "extra",
+              "level": 4,
+              "resourceType": "coin",
+              "quantity": 250000
+            },
+            "5": {
+              "eventId": 337,
+              "liveTryMissionDifficultyType": "extra",
+              "level": 5,
+              "resourceType": "degree",
+              "resourceId": 9796,
+              "quantity": 1
+            }
+          }
+        }
+      }
+    },
     null,
     null
   ],
