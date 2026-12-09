@@ -117203,6 +117203,241 @@
       }
     }
   },
+  "2571": {
+    "characterId": 14,
+    "rarity": 5,
+    "attribute": "pure",
+    "levelLimit": 50,
+    "resourceSetName": "res014092",
+    "prefix": [
+      "空に描く世界",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1796882400000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 87,
+    "type": "special",
+    "stat": {
+      "1": {
+        "performance": 3366,
+        "technique": 4085,
+        "visual": 3239
+      },
+      "60": {
+        "performance": 10033,
+        "technique": 12173,
+        "visual": 9646
+      },
+      "episodes": [
+        {
+          "performance": 250,
+          "technique": 250,
+          "visual": 250
+        },
+        {
+          "performance": 600,
+          "technique": 600,
+          "visual": 600
+        }
+      ],
+      "training": {
+        "levelLimit": 10,
+        "performance": 400,
+        "technique": 400,
+        "visual": 400
+      }
+    }
+  },
+  "2572": {
+    "characterId": 15,
+    "rarity": 5,
+    "attribute": "pure",
+    "levelLimit": 50,
+    "resourceSetName": "res015092",
+    "prefix": [
+      "変わった世界で共に",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1796882400000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 68,
+    "type": "special",
+    "stat": {
+      "1": {
+        "performance": 3122,
+        "technique": 4011,
+        "visual": 3662
+      },
+      "60": {
+        "performance": 9303,
+        "technique": 11953,
+        "visual": 10915
+      },
+      "episodes": [
+        {
+          "performance": 250,
+          "technique": 250,
+          "visual": 250
+        },
+        {
+          "performance": 600,
+          "technique": 600,
+          "visual": 600
+        }
+      ],
+      "training": {
+        "levelLimit": 10,
+        "performance": 400,
+        "technique": 400,
+        "visual": 400
+      }
+    }
+  },
+  "2573": {
+    "characterId": 11,
+    "rarity": 3,
+    "attribute": "happy",
+    "levelLimit": 40,
+    "resourceSetName": "res011096",
+    "prefix": [
+      "絵本大作戦！",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1796882400000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 9,
+    "type": "event",
+    "stat": {
+      "1": {
+        "performance": 3773,
+        "technique": 2910,
+        "visual": 3114
+      },
+      "50": {
+        "performance": 11242,
+        "technique": 8673,
+        "visual": 9280
+      },
+      "training": {
+        "levelLimit": 10,
+        "performance": 300,
+        "technique": 300,
+        "visual": 300
+      }
+    }
+  },
+  "2574": {
+    "characterId": 13,
+    "rarity": 2,
+    "attribute": "powerful",
+    "levelLimit": 30,
+    "resourceSetName": "res013089",
+    "prefix": [
+      "ラッキーチャーム",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1796882400000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 23,
+    "type": "event",
+    "stat": {
+      "1": {
+        "performance": 1962,
+        "technique": 1955,
+        "visual": 2492
+      },
+      "30": {
+        "performance": 4924,
+        "technique": 4906,
+        "visual": 6255
+      }
+    }
+  },
+  "2575": {
+    "characterId": 12,
+    "rarity": 4,
+    "attribute": "pure",
+    "levelLimit": 50,
+    "resourceSetName": "res012093",
+    "prefix": [
+      "ふたりの怪盗",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1796882400000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 26,
+    "type": "special",
+    "stat": {
+      "1": {
+        "performance": 3921,
+        "technique": 3226,
+        "visual": 3034
+      },
+      "60": {
+        "performance": 11683,
+        "technique": 9613,
+        "visual": 9044
+      },
+      "episodes": [
+        {
+          "performance": 250,
+          "technique": 250,
+          "visual": 250
+        },
+        {
+          "performance": 600,
+          "technique": 600,
+          "visual": 600
+        }
+      ],
+      "training": {
+        "levelLimit": 10,
+        "performance": 400,
+        "technique": 400,
+        "visual": 400
+      }
+    }
+  },
   "5001": {
     "characterId": 1,
     "rarity": 2,

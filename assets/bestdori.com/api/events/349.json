@@ -68,7 +68,7 @@
     null
   ],
   "exchangeEndAt": [
-    null,
+    "1796731199000",
     null,
     null,
     null,
@@ -77,614 +77,404 @@
   "pointRewards": [
     [
       {
-        "id": 22200,
-        "eventId": 349,
         "point": "1000",
         "rewardType": "star",
-        "rewardQuantity": 50,
-        "recommendFlg": false
+        "rewardQuantity": 50
       },
       {
-        "id": 22201,
-        "eventId": 349,
         "point": "2000",
         "rewardType": "coin",
-        "rewardQuantity": 3000,
-        "recommendFlg": false
+        "rewardQuantity": 3000
       },
       {
-        "id": 22202,
-        "eventId": 349,
         "point": "3000",
         "rewardType": "practice_ticket",
         "rewardId": 2,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 22203,
-        "eventId": 349,
         "point": "4000",
         "rewardType": "item",
         "rewardId": 4,
-        "rewardQuantity": 200,
-        "recommendFlg": false
+        "rewardQuantity": 200
       },
       {
-        "id": 22204,
-        "eventId": 349,
         "point": "5000",
         "rewardType": "coin",
-        "rewardQuantity": 3000,
-        "recommendFlg": false
+        "rewardQuantity": 3000
       },
       {
-        "id": 22205,
-        "eventId": 349,
         "point": "6500",
         "rewardType": "item",
         "rewardId": 8,
-        "rewardQuantity": 100,
-        "recommendFlg": false
+        "rewardQuantity": 100
       },
       {
-        "id": 22206,
-        "eventId": 349,
         "point": "8000",
         "rewardType": "practice_ticket",
         "rewardId": 5,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 22207,
-        "eventId": 349,
         "point": "10000",
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 2,
-        "recommendFlg": false
+        "rewardQuantity": 2
       },
       {
-        "id": 22208,
-        "eventId": 349,
         "point": "12000",
         "rewardType": "item",
         "rewardId": 12,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 22209,
-        "eventId": 349,
         "point": "15000",
         "rewardType": "star",
-        "rewardQuantity": 50,
-        "recommendFlg": false
+        "rewardQuantity": 50
       },
       {
-        "id": 22210,
-        "eventId": 349,
         "point": "18000",
         "rewardType": "costume_3d_making_item",
         "rewardId": 1,
-        "rewardQuantity": 20,
-        "recommendFlg": false
+        "rewardQuantity": 20
       },
       {
-        "id": 22211,
-        "eventId": 349,
         "point": "21000",
         "rewardType": "practice_ticket",
         "rewardId": 5,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 22212,
-        "eventId": 349,
         "point": "24000",
         "rewardType": "item",
         "rewardId": 14,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 22213,
-        "eventId": 349,
         "point": "27000",
         "rewardType": "star",
-        "rewardQuantity": 50,
-        "recommendFlg": false
+        "rewardQuantity": 50
       },
       {
-        "id": 22214,
-        "eventId": 349,
         "point": "30000",
         "rewardType": "situation",
         "rewardId": 2562,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 22215,
-        "eventId": 349,
         "point": "35000",
         "rewardType": "practice_ticket",
         "rewardId": 2,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 22216,
-        "eventId": 349,
         "point": "40000",
         "rewardType": "coin",
-        "rewardQuantity": 5000,
-        "recommendFlg": false
+        "rewardQuantity": 5000
       },
       {
-        "id": 22217,
-        "eventId": 349,
         "point": "45000",
         "rewardType": "costume_3d_making_item",
         "rewardId": 1,
-        "rewardQuantity": 20,
-        "recommendFlg": false
+        "rewardQuantity": 20
       },
       {
-        "id": 22218,
-        "eventId": 349,
         "point": "50000",
         "rewardType": "stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 22219,
-        "eventId": 349,
         "point": "55000",
         "rewardType": "star",
-        "rewardQuantity": 50,
-        "recommendFlg": false
+        "rewardQuantity": 50
       },
       {
-        "id": 22220,
-        "eventId": 349,
         "point": "60000",
         "rewardType": "item",
         "rewardId": 14,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 22221,
-        "eventId": 349,
         "point": "65000",
         "rewardType": "coin",
-        "rewardQuantity": 10000,
-        "recommendFlg": false
+        "rewardQuantity": 10000
       },
       {
-        "id": 22222,
-        "eventId": 349,
         "point": "70000",
         "rewardType": "costume_3d_making_item",
         "rewardId": 1,
-        "rewardQuantity": 20,
-        "recommendFlg": false
+        "rewardQuantity": 20
       },
       {
-        "id": 22223,
-        "eventId": 349,
         "point": "75000",
         "rewardType": "practice_ticket",
         "rewardId": 6,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 22224,
-        "eventId": 349,
         "point": "80000",
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 2,
-        "recommendFlg": false
+        "rewardQuantity": 2
       },
       {
-        "id": 22225,
-        "eventId": 349,
         "point": "85000",
         "rewardType": "item",
         "rewardId": 4,
-        "rewardQuantity": 400,
-        "recommendFlg": false
+        "rewardQuantity": 400
       },
       {
-        "id": 22226,
-        "eventId": 349,
         "point": "90000",
         "rewardType": "practice_ticket",
         "rewardId": 2,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 22227,
-        "eventId": 349,
         "point": "100000",
         "rewardType": "practice_ticket",
         "rewardId": 6,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 22228,
-        "eventId": 349,
         "point": "110000",
         "rewardType": "star",
-        "rewardQuantity": 50,
-        "recommendFlg": false
+        "rewardQuantity": 50
       },
       {
-        "id": 22229,
-        "eventId": 349,
         "point": "120000",
         "rewardType": "item",
         "rewardId": 8,
-        "rewardQuantity": 150,
-        "recommendFlg": false
+        "rewardQuantity": 150
       },
       {
-        "id": 22230,
-        "eventId": 349,
         "point": "130000",
         "rewardType": "coin",
-        "rewardQuantity": 30000,
-        "recommendFlg": false
+        "rewardQuantity": 30000
       },
       {
-        "id": 22231,
-        "eventId": 349,
         "point": "140000",
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 2,
-        "recommendFlg": false
+        "rewardQuantity": 2
       },
       {
-        "id": 22232,
-        "eventId": 349,
         "point": "150000",
         "rewardType": "situation",
         "rewardId": 2561,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 22233,
-        "eventId": 349,
         "point": "160000",
         "rewardType": "practice_ticket",
         "rewardId": 2,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 22234,
-        "eventId": 349,
         "point": "170000",
         "rewardType": "item",
         "rewardId": 12,
-        "rewardQuantity": 20,
-        "recommendFlg": false
+        "rewardQuantity": 20
       },
       {
-        "id": 22235,
-        "eventId": 349,
         "point": "180000",
         "rewardType": "practice_ticket",
         "rewardId": 6,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 22236,
-        "eventId": 349,
         "point": "190000",
         "rewardType": "costume_3d_making_item",
         "rewardId": 1,
-        "rewardQuantity": 20,
-        "recommendFlg": false
+        "rewardQuantity": 20
       },
       {
-        "id": 22237,
-        "eventId": 349,
         "point": "200000",
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 2,
-        "recommendFlg": false
+        "rewardQuantity": 2
       },
       {
-        "id": 22238,
-        "eventId": 349,
         "point": "210000",
         "rewardType": "costume_3d_making_item",
         "rewardId": 1,
-        "rewardQuantity": 20,
-        "recommendFlg": false
+        "rewardQuantity": 20
       },
       {
-        "id": 22239,
-        "eventId": 349,
         "point": "220000",
         "rewardType": "star",
-        "rewardQuantity": 50,
-        "recommendFlg": false
+        "rewardQuantity": 50
       },
       {
-        "id": 22240,
-        "eventId": 349,
         "point": "230000",
         "rewardType": "practice_ticket",
         "rewardId": 6,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 22241,
-        "eventId": 349,
         "point": "240000",
         "rewardType": "costume_3d_making_item",
         "rewardId": 1,
-        "rewardQuantity": 20,
-        "recommendFlg": false
+        "rewardQuantity": 20
       },
       {
-        "id": 22242,
-        "eventId": 349,
         "point": "250000",
         "rewardType": "practice_ticket",
         "rewardId": 26,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 22243,
-        "eventId": 349,
         "point": "260000",
         "rewardType": "star",
-        "rewardQuantity": 50,
-        "recommendFlg": false
+        "rewardQuantity": 50
       },
       {
-        "id": 22244,
-        "eventId": 349,
         "point": "270000",
         "rewardType": "item",
         "rewardId": 4,
-        "rewardQuantity": 400,
-        "recommendFlg": false
+        "rewardQuantity": 400
       },
       {
-        "id": 22245,
-        "eventId": 349,
         "point": "280000",
         "rewardType": "practice_ticket",
         "rewardId": 7,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 22246,
-        "eventId": 349,
         "point": "290000",
         "rewardType": "item",
         "rewardId": 8,
-        "rewardQuantity": 100,
-        "recommendFlg": false
+        "rewardQuantity": 100
       },
       {
-        "id": 22247,
-        "eventId": 349,
         "point": "300000",
         "rewardType": "star",
-        "rewardQuantity": 50,
-        "recommendFlg": false
+        "rewardQuantity": 50
       },
       {
-        "id": 22248,
-        "eventId": 349,
         "point": "310000",
         "rewardType": "item",
         "rewardId": 12,
-        "rewardQuantity": 20,
-        "recommendFlg": false
+        "rewardQuantity": 20
       },
       {
-        "id": 22249,
-        "eventId": 349,
         "point": "320000",
         "rewardType": "practice_ticket",
         "rewardId": 3,
-        "rewardQuantity": 2,
-        "recommendFlg": false
+        "rewardQuantity": 2
       },
       {
-        "id": 22250,
-        "eventId": 349,
         "point": "330000",
         "rewardType": "item",
         "rewardId": 14,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 22251,
-        "eventId": 349,
         "point": "340000",
         "rewardType": "costume_3d_making_item",
         "rewardId": 1,
-        "rewardQuantity": 20,
-        "recommendFlg": false
+        "rewardQuantity": 20
       },
       {
-        "id": 22252,
-        "eventId": 349,
         "point": "350000",
         "rewardType": "coin",
-        "rewardQuantity": 50000,
-        "recommendFlg": false
+        "rewardQuantity": 50000
       },
       {
-        "id": 22253,
-        "eventId": 349,
         "point": "360000",
         "rewardType": "star",
-        "rewardQuantity": 50,
-        "recommendFlg": false
+        "rewardQuantity": 50
       },
       {
-        "id": 22254,
-        "eventId": 349,
         "point": "370000",
         "rewardType": "costume_3d_making_item",
         "rewardId": 1,
-        "rewardQuantity": 20,
-        "recommendFlg": false
+        "rewardQuantity": 20
       },
       {
-        "id": 22255,
-        "eventId": 349,
         "point": "380000",
         "rewardType": "item",
         "rewardId": 14,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 22256,
-        "eventId": 349,
         "point": "390000",
         "rewardType": "star",
-        "rewardQuantity": 50,
-        "recommendFlg": false
+        "rewardQuantity": 50
       },
       {
-        "id": 22257,
-        "eventId": 349,
         "point": "400000",
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 2,
-        "recommendFlg": false
+        "rewardQuantity": 2
       },
       {
-        "id": 22258,
-        "eventId": 349,
         "point": "420000",
         "rewardType": "costume_3d_making_item",
         "rewardId": 1,
-        "rewardQuantity": 20,
-        "recommendFlg": false
+        "rewardQuantity": 20
       },
       {
-        "id": 22259,
-        "eventId": 349,
         "point": "450000",
         "rewardType": "coin",
-        "rewardQuantity": 100000,
-        "recommendFlg": false
+        "rewardQuantity": 100000
       },
       {
-        "id": 22260,
-        "eventId": 349,
         "point": "500000",
         "rewardType": "practice_ticket",
         "rewardId": 7,
-        "rewardQuantity": 2,
-        "recommendFlg": false
+        "rewardQuantity": 2
       },
       {
-        "id": 22261,
-        "eventId": 349,
         "point": "550000",
         "rewardType": "item",
         "rewardId": 14,
-        "rewardQuantity": 2,
-        "recommendFlg": false
+        "rewardQuantity": 2
       },
       {
-        "id": 22262,
-        "eventId": 349,
         "point": "625000",
         "rewardType": "practice_ticket",
         "rewardId": 7,
-        "rewardQuantity": 3,
-        "recommendFlg": false
+        "rewardQuantity": 3
       },
       {
-        "id": 22263,
-        "eventId": 349,
         "point": "750000",
         "rewardType": "star",
-        "rewardQuantity": 50,
-        "recommendFlg": false
+        "rewardQuantity": 50
       },
       {
-        "id": 22264,
-        "eventId": 349,
         "point": "875000",
         "rewardType": "coin",
-        "rewardQuantity": 100000,
-        "recommendFlg": false
+        "rewardQuantity": 100000
       },
       {
-        "id": 22265,
-        "eventId": 349,
         "point": "1000000",
         "rewardType": "item",
         "rewardId": 12,
-        "rewardQuantity": 100,
-        "recommendFlg": false
+        "rewardQuantity": 100
       },
       {
-        "id": 22266,
-        "eventId": 349,
         "point": "1125000",
         "rewardType": "costume_3d_making_item",
         "rewardId": 1,
-        "rewardQuantity": 20,
-        "recommendFlg": false
+        "rewardQuantity": 20
       },
       {
-        "id": 22267,
-        "eventId": 349,
         "point": "1250000",
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 3,
-        "recommendFlg": false
+        "rewardQuantity": 3
       },
       {
-        "id": 22268,
-        "eventId": 349,
         "point": "1375000",
         "rewardType": "item",
         "rewardId": 14,
-        "rewardQuantity": 2,
-        "recommendFlg": false
+        "rewardQuantity": 2
       },
       {
-        "id": 22269,
-        "eventId": 349,
         "point": "1500000",
         "rewardType": "star",
-        "rewardQuantity": 50,
-        "recommendFlg": false
+        "rewardQuantity": 50
       }
     ],
     null,
@@ -695,1486 +485,1033 @@
   "rankingRewards": [
     [
       {
-        "id": 37566,
-        "eventId": 349,
         "fromRank": 1,
         "toRank": 1,
         "rewardType": "degree",
         "rewardId": 10344,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37567,
-        "eventId": 349,
         "fromRank": 1,
         "toRank": 1,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37568,
-        "eventId": 349,
         "fromRank": 1,
         "toRank": 1,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37569,
-        "eventId": 349,
         "fromRank": 1,
         "toRank": 1,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37570,
-        "eventId": 349,
         "fromRank": 1,
         "toRank": 1,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 37571,
-        "eventId": 349,
         "fromRank": 1,
         "toRank": 1,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37572,
-        "eventId": 349,
         "fromRank": 2,
         "toRank": 2,
         "rewardType": "degree",
         "rewardId": 10345,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37573,
-        "eventId": 349,
         "fromRank": 2,
         "toRank": 2,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37574,
-        "eventId": 349,
         "fromRank": 2,
         "toRank": 2,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37575,
-        "eventId": 349,
         "fromRank": 2,
         "toRank": 2,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37576,
-        "eventId": 349,
         "fromRank": 2,
         "toRank": 2,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 37577,
-        "eventId": 349,
         "fromRank": 2,
         "toRank": 2,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37578,
-        "eventId": 349,
         "fromRank": 3,
         "toRank": 3,
         "rewardType": "degree",
         "rewardId": 10346,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37579,
-        "eventId": 349,
         "fromRank": 3,
         "toRank": 3,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37580,
-        "eventId": 349,
         "fromRank": 3,
         "toRank": 3,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37581,
-        "eventId": 349,
         "fromRank": 3,
         "toRank": 3,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37582,
-        "eventId": 349,
         "fromRank": 3,
         "toRank": 3,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 37583,
-        "eventId": 349,
         "fromRank": 3,
         "toRank": 3,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37584,
-        "eventId": 349,
         "fromRank": 4,
         "toRank": 10,
         "rewardType": "degree",
         "rewardId": 10347,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37585,
-        "eventId": 349,
         "fromRank": 4,
         "toRank": 10,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37586,
-        "eventId": 349,
         "fromRank": 4,
         "toRank": 10,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37587,
-        "eventId": 349,
         "fromRank": 4,
         "toRank": 10,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37588,
-        "eventId": 349,
         "fromRank": 4,
         "toRank": 10,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 37589,
-        "eventId": 349,
         "fromRank": 4,
         "toRank": 10,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37590,
-        "eventId": 349,
         "fromRank": 11,
         "toRank": 20,
         "rewardType": "degree",
         "rewardId": 10348,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37591,
-        "eventId": 349,
         "fromRank": 11,
         "toRank": 20,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37592,
-        "eventId": 349,
         "fromRank": 11,
         "toRank": 20,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37593,
-        "eventId": 349,
         "fromRank": 11,
         "toRank": 20,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37594,
-        "eventId": 349,
         "fromRank": 11,
         "toRank": 20,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 37595,
-        "eventId": 349,
         "fromRank": 11,
         "toRank": 20,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37596,
-        "eventId": 349,
         "fromRank": 21,
         "toRank": 30,
         "rewardType": "degree",
         "rewardId": 10349,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37597,
-        "eventId": 349,
         "fromRank": 21,
         "toRank": 30,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37598,
-        "eventId": 349,
         "fromRank": 21,
         "toRank": 30,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37599,
-        "eventId": 349,
         "fromRank": 21,
         "toRank": 30,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37600,
-        "eventId": 349,
         "fromRank": 21,
         "toRank": 30,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 37601,
-        "eventId": 349,
         "fromRank": 21,
         "toRank": 30,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37602,
-        "eventId": 349,
         "fromRank": 31,
         "toRank": 40,
         "rewardType": "degree",
         "rewardId": 10350,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37603,
-        "eventId": 349,
         "fromRank": 31,
         "toRank": 40,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37604,
-        "eventId": 349,
         "fromRank": 31,
         "toRank": 40,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37605,
-        "eventId": 349,
         "fromRank": 31,
         "toRank": 40,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37606,
-        "eventId": 349,
         "fromRank": 31,
         "toRank": 40,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 37607,
-        "eventId": 349,
         "fromRank": 31,
         "toRank": 40,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37608,
-        "eventId": 349,
         "fromRank": 41,
         "toRank": 50,
         "rewardType": "degree",
         "rewardId": 10351,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37609,
-        "eventId": 349,
         "fromRank": 41,
         "toRank": 50,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37610,
-        "eventId": 349,
         "fromRank": 41,
         "toRank": 50,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37611,
-        "eventId": 349,
         "fromRank": 41,
         "toRank": 50,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37612,
-        "eventId": 349,
         "fromRank": 41,
         "toRank": 50,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 37613,
-        "eventId": 349,
         "fromRank": 41,
         "toRank": 50,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37614,
-        "eventId": 349,
         "fromRank": 51,
         "toRank": 100,
         "rewardType": "degree",
         "rewardId": 10352,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37615,
-        "eventId": 349,
         "fromRank": 51,
         "toRank": 100,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37616,
-        "eventId": 349,
         "fromRank": 51,
         "toRank": 100,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37617,
-        "eventId": 349,
         "fromRank": 51,
         "toRank": 100,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37618,
-        "eventId": 349,
         "fromRank": 51,
         "toRank": 100,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 37619,
-        "eventId": 349,
         "fromRank": 51,
         "toRank": 100,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37620,
-        "eventId": 349,
         "fromRank": 101,
         "toRank": 200,
         "rewardType": "degree",
         "rewardId": 10353,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37621,
-        "eventId": 349,
         "fromRank": 101,
         "toRank": 200,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37622,
-        "eventId": 349,
         "fromRank": 101,
         "toRank": 200,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37623,
-        "eventId": 349,
         "fromRank": 101,
         "toRank": 200,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37624,
-        "eventId": 349,
         "fromRank": 101,
         "toRank": 200,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 4,
-        "recommendFlg": false
+        "rewardQuantity": 4
       },
       {
-        "id": 37625,
-        "eventId": 349,
         "fromRank": 101,
         "toRank": 200,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37626,
-        "eventId": 349,
         "fromRank": 201,
         "toRank": 300,
         "rewardType": "degree",
         "rewardId": 10354,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37627,
-        "eventId": 349,
         "fromRank": 201,
         "toRank": 300,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37628,
-        "eventId": 349,
         "fromRank": 201,
         "toRank": 300,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37629,
-        "eventId": 349,
         "fromRank": 201,
         "toRank": 300,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37630,
-        "eventId": 349,
         "fromRank": 201,
         "toRank": 300,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 4,
-        "recommendFlg": false
+        "rewardQuantity": 4
       },
       {
-        "id": 37631,
-        "eventId": 349,
         "fromRank": 201,
         "toRank": 300,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37632,
-        "eventId": 349,
         "fromRank": 301,
         "toRank": 400,
         "rewardType": "degree",
         "rewardId": 10355,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37633,
-        "eventId": 349,
         "fromRank": 301,
         "toRank": 400,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37634,
-        "eventId": 349,
         "fromRank": 301,
         "toRank": 400,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37635,
-        "eventId": 349,
         "fromRank": 301,
         "toRank": 400,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37636,
-        "eventId": 349,
         "fromRank": 301,
         "toRank": 400,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 4,
-        "recommendFlg": false
+        "rewardQuantity": 4
       },
       {
-        "id": 37637,
-        "eventId": 349,
         "fromRank": 301,
         "toRank": 400,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37638,
-        "eventId": 349,
         "fromRank": 401,
         "toRank": 500,
         "rewardType": "degree",
         "rewardId": 10356,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37639,
-        "eventId": 349,
         "fromRank": 401,
         "toRank": 500,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37640,
-        "eventId": 349,
         "fromRank": 401,
         "toRank": 500,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37641,
-        "eventId": 349,
         "fromRank": 401,
         "toRank": 500,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37642,
-        "eventId": 349,
         "fromRank": 401,
         "toRank": 500,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 4,
-        "recommendFlg": false
+        "rewardQuantity": 4
       },
       {
-        "id": 37643,
-        "eventId": 349,
         "fromRank": 401,
         "toRank": 500,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37644,
-        "eventId": 349,
         "fromRank": 501,
         "toRank": 1000,
         "rewardType": "degree",
         "rewardId": 10357,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37645,
-        "eventId": 349,
         "fromRank": 501,
         "toRank": 1000,
         "rewardType": "voice_stamp",
         "rewardId": 629,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37646,
-        "eventId": 349,
         "fromRank": 501,
         "toRank": 1000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37647,
-        "eventId": 349,
         "fromRank": 501,
         "toRank": 1000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37648,
-        "eventId": 349,
         "fromRank": 501,
         "toRank": 1000,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 4,
-        "recommendFlg": false
+        "rewardQuantity": 4
       },
       {
-        "id": 37649,
-        "eventId": 349,
         "fromRank": 501,
         "toRank": 1000,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37650,
-        "eventId": 349,
         "fromRank": 1001,
         "toRank": 2000,
         "rewardType": "degree",
         "rewardId": 10358,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37651,
-        "eventId": 349,
         "fromRank": 1001,
         "toRank": 2000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 10,
-        "recommendFlg": false
+        "rewardQuantity": 10
       },
       {
-        "id": 37652,
-        "eventId": 349,
         "fromRank": 1001,
         "toRank": 2000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37653,
-        "eventId": 349,
         "fromRank": 1001,
         "toRank": 2000,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 3,
-        "recommendFlg": false
+        "rewardQuantity": 3
       },
       {
-        "id": 37654,
-        "eventId": 349,
         "fromRank": 1001,
         "toRank": 2000,
         "rewardType": "star",
-        "rewardQuantity": 500,
-        "recommendFlg": false
+        "rewardQuantity": 500
       },
       {
-        "id": 37655,
-        "eventId": 349,
         "fromRank": 2001,
         "toRank": 3000,
         "rewardType": "degree",
         "rewardId": 10359,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37656,
-        "eventId": 349,
         "fromRank": 2001,
         "toRank": 3000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37657,
-        "eventId": 349,
         "fromRank": 2001,
         "toRank": 3000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 6,
-        "recommendFlg": false
+        "rewardQuantity": 6
       },
       {
-        "id": 37658,
-        "eventId": 349,
         "fromRank": 2001,
         "toRank": 3000,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 3,
-        "recommendFlg": false
+        "rewardQuantity": 3
       },
       {
-        "id": 37659,
-        "eventId": 349,
         "fromRank": 2001,
         "toRank": 3000,
         "rewardType": "star",
-        "rewardQuantity": 250,
-        "recommendFlg": false
+        "rewardQuantity": 250
       },
       {
-        "id": 37660,
-        "eventId": 349,
         "fromRank": 3001,
         "toRank": 4000,
         "rewardType": "degree",
         "rewardId": 10360,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37661,
-        "eventId": 349,
         "fromRank": 3001,
         "toRank": 4000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37662,
-        "eventId": 349,
         "fromRank": 3001,
         "toRank": 4000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 6,
-        "recommendFlg": false
+        "rewardQuantity": 6
       },
       {
-        "id": 37663,
-        "eventId": 349,
         "fromRank": 3001,
         "toRank": 4000,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 3,
-        "recommendFlg": false
+        "rewardQuantity": 3
       },
       {
-        "id": 37664,
-        "eventId": 349,
         "fromRank": 3001,
         "toRank": 4000,
         "rewardType": "star",
-        "rewardQuantity": 250,
-        "recommendFlg": false
+        "rewardQuantity": 250
       },
       {
-        "id": 37665,
-        "eventId": 349,
         "fromRank": 4001,
         "toRank": 5000,
         "rewardType": "degree",
         "rewardId": 10361,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37666,
-        "eventId": 349,
         "fromRank": 4001,
         "toRank": 5000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37667,
-        "eventId": 349,
         "fromRank": 4001,
         "toRank": 5000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 6,
-        "recommendFlg": false
+        "rewardQuantity": 6
       },
       {
-        "id": 37668,
-        "eventId": 349,
         "fromRank": 4001,
         "toRank": 5000,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 3,
-        "recommendFlg": false
+        "rewardQuantity": 3
       },
       {
-        "id": 37669,
-        "eventId": 349,
         "fromRank": 4001,
         "toRank": 5000,
         "rewardType": "star",
-        "rewardQuantity": 250,
-        "recommendFlg": false
+        "rewardQuantity": 250
       },
       {
-        "id": 37670,
-        "eventId": 349,
         "fromRank": 5001,
         "toRank": 10000,
         "rewardType": "degree",
         "rewardId": 10362,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37671,
-        "eventId": 349,
         "fromRank": 5001,
         "toRank": 10000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 7,
-        "recommendFlg": false
+        "rewardQuantity": 7
       },
       {
-        "id": 37672,
-        "eventId": 349,
         "fromRank": 5001,
         "toRank": 10000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 6,
-        "recommendFlg": false
+        "rewardQuantity": 6
       },
       {
-        "id": 37673,
-        "eventId": 349,
         "fromRank": 5001,
         "toRank": 10000,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 3,
-        "recommendFlg": false
+        "rewardQuantity": 3
       },
       {
-        "id": 37674,
-        "eventId": 349,
         "fromRank": 5001,
         "toRank": 10000,
         "rewardType": "star",
-        "rewardQuantity": 250,
-        "recommendFlg": false
+        "rewardQuantity": 250
       },
       {
-        "id": 37675,
-        "eventId": 349,
         "fromRank": 10001,
         "toRank": 20000,
         "rewardType": "degree",
         "rewardId": 10363,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37676,
-        "eventId": 349,
         "fromRank": 10001,
         "toRank": 20000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 37677,
-        "eventId": 349,
         "fromRank": 10001,
         "toRank": 20000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 37678,
-        "eventId": 349,
         "fromRank": 10001,
         "toRank": 20000,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 2,
-        "recommendFlg": false
+        "rewardQuantity": 2
       },
       {
-        "id": 37679,
-        "eventId": 349,
         "fromRank": 10001,
         "toRank": 20000,
         "rewardType": "star",
-        "rewardQuantity": 250,
-        "recommendFlg": false
+        "rewardQuantity": 250
       },
       {
-        "id": 37680,
-        "eventId": 349,
         "fromRank": 20001,
         "toRank": 30000,
         "rewardType": "degree",
         "rewardId": 10364,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37681,
-        "eventId": 349,
         "fromRank": 20001,
         "toRank": 30000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 4,
-        "recommendFlg": false
+        "rewardQuantity": 4
       },
       {
-        "id": 37682,
-        "eventId": 349,
         "fromRank": 20001,
         "toRank": 30000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 4,
-        "recommendFlg": false
+        "rewardQuantity": 4
       },
       {
-        "id": 37683,
-        "eventId": 349,
         "fromRank": 20001,
         "toRank": 30000,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 37684,
-        "eventId": 349,
         "fromRank": 20001,
         "toRank": 30000,
         "rewardType": "star",
-        "rewardQuantity": 200,
-        "recommendFlg": false
+        "rewardQuantity": 200
       },
       {
-        "id": 37685,
-        "eventId": 349,
         "fromRank": 30001,
         "toRank": 40000,
         "rewardType": "degree",
         "rewardId": 10365,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37686,
-        "eventId": 349,
         "fromRank": 30001,
         "toRank": 40000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 4,
-        "recommendFlg": false
+        "rewardQuantity": 4
       },
       {
-        "id": 37687,
-        "eventId": 349,
         "fromRank": 30001,
         "toRank": 40000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 4,
-        "recommendFlg": false
+        "rewardQuantity": 4
       },
       {
-        "id": 37688,
-        "eventId": 349,
         "fromRank": 30001,
         "toRank": 40000,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 37689,
-        "eventId": 349,
         "fromRank": 30001,
         "toRank": 40000,
         "rewardType": "star",
-        "rewardQuantity": 200,
-        "recommendFlg": false
+        "rewardQuantity": 200
       },
       {
-        "id": 37690,
-        "eventId": 349,
         "fromRank": 40001,
         "toRank": 50000,
         "rewardType": "degree",
         "rewardId": 10366,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37691,
-        "eventId": 349,
         "fromRank": 40001,
         "toRank": 50000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 4,
-        "recommendFlg": false
+        "rewardQuantity": 4
       },
       {
-        "id": 37692,
-        "eventId": 349,
         "fromRank": 40001,
         "toRank": 50000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 4,
-        "recommendFlg": false
+        "rewardQuantity": 4
       },
       {
-        "id": 37693,
-        "eventId": 349,
         "fromRank": 40001,
         "toRank": 50000,
         "rewardType": "practice_ticket",
         "rewardId": 8,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 37694,
-        "eventId": 349,
         "fromRank": 40001,
         "toRank": 50000,
         "rewardType": "star",
-        "rewardQuantity": 200,
-        "recommendFlg": false
+        "rewardQuantity": 200
       },
       {
-        "id": 37695,
-        "eventId": 349,
         "fromRank": 50001,
         "toRank": 70000,
         "rewardType": "degree",
         "rewardId": 10367,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37696,
-        "eventId": 349,
         "fromRank": 50001,
         "toRank": 70000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 3,
-        "recommendFlg": false
+        "rewardQuantity": 3
       },
       {
-        "id": 37697,
-        "eventId": 349,
         "fromRank": 50001,
         "toRank": 70000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 3,
-        "recommendFlg": false
+        "rewardQuantity": 3
       },
       {
-        "id": 37698,
-        "eventId": 349,
         "fromRank": 50001,
         "toRank": 70000,
         "rewardType": "practice_ticket",
         "rewardId": 7,
-        "rewardQuantity": 5,
-        "recommendFlg": false
+        "rewardQuantity": 5
       },
       {
-        "id": 37699,
-        "eventId": 349,
         "fromRank": 50001,
         "toRank": 70000,
         "rewardType": "star",
-        "rewardQuantity": 200,
-        "recommendFlg": false
+        "rewardQuantity": 200
       },
       {
-        "id": 37700,
-        "eventId": 349,
         "fromRank": 70001,
         "toRank": 100000,
         "rewardType": "degree",
         "rewardId": 10368,
-        "rewardQuantity": 1,
-        "recommendFlg": true
+        "rewardQuantity": 1
       },
       {
-        "id": 37701,
-        "eventId": 349,
         "fromRank": 70001,
         "toRank": 100000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 3,
-        "recommendFlg": false
+        "rewardQuantity": 3
       },
       {
-        "id": 37702,
-        "eventId": 349,
         "fromRank": 70001,
         "toRank": 100000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 3,
-        "recommendFlg": false
+        "rewardQuantity": 3
       },
       {
-        "id": 37703,
-        "eventId": 349,
         "fromRank": 70001,
         "toRank": 100000,
         "rewardType": "practice_ticket",
         "rewardId": 7,
-        "rewardQuantity": 3,
-        "recommendFlg": false
+        "rewardQuantity": 3
       },
       {
-        "id": 37704,
-        "eventId": 349,
         "fromRank": 70001,
         "toRank": 100000,
         "rewardType": "star",
-        "rewardQuantity": 200,
-        "recommendFlg": false
+        "rewardQuantity": 200
       },
       {
-        "id": 37705,
-        "eventId": 349,
         "fromRank": 100001,
         "toRank": 300000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 2,
-        "recommendFlg": false
+        "rewardQuantity": 2
       },
       {
-        "id": 37706,
-        "eventId": 349,
         "fromRank": 100001,
         "toRank": 300000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 2,
-        "recommendFlg": false
+        "rewardQuantity": 2
       },
       {
-        "id": 37707,
-        "eventId": 349,
         "fromRank": 100001,
         "toRank": 300000,
         "rewardType": "practice_ticket",
         "rewardId": 7,
-        "rewardQuantity": 3,
-        "recommendFlg": false
+        "rewardQuantity": 3
       },
       {
-        "id": 37708,
-        "eventId": 349,
         "fromRank": 100001,
         "toRank": 300000,
         "rewardType": "star",
-        "rewardQuantity": 150,
-        "recommendFlg": false
+        "rewardQuantity": 150
       },
       {
-        "id": 37709,
-        "eventId": 349,
         "fromRank": 300001,
         "toRank": 500000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 37710,
-        "eventId": 349,
         "fromRank": 300001,
         "toRank": 500000,
         "rewardType": "practice_ticket",
         "rewardId": 4,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 37711,
-        "eventId": 349,
         "fromRank": 300001,
         "toRank": 500000,
         "rewardType": "practice_ticket",
         "rewardId": 7,
-        "rewardQuantity": 2,
-        "recommendFlg": false
+        "rewardQuantity": 2
       },
       {
-        "id": 37712,
-        "eventId": 349,
         "fromRank": 300001,
         "toRank": 500000,
         "rewardType": "star",
-        "rewardQuantity": 100,
-        "recommendFlg": false
+        "rewardQuantity": 100
       },
       {
-        "id": 37713,
-        "eventId": 349,
         "fromRank": 500001,
         "toRank": 1000000,
         "rewardType": "item",
         "rewardId": 15,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 37714,
-        "eventId": 349,
         "fromRank": 500001,
         "toRank": 1000000,
         "rewardType": "practice_ticket",
         "rewardId": 3,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 37715,
-        "eventId": 349,
         "fromRank": 500001,
         "toRank": 1000000,
         "rewardType": "practice_ticket",
         "rewardId": 7,
-        "rewardQuantity": 1,
-        "recommendFlg": false
+        "rewardQuantity": 1
       },
       {
-        "id": 37716,
-        "eventId": 349,
         "fromRank": 500001,
         "toRank": 1000000,
         "rewardType": "star",
-        "rewardQuantity": 50,
-        "recommendFlg": false
+        "rewardQuantity": 50
       }
     ],
     null,
@@ -2184,45 +1521,33 @@
   ],
   "attributes": [
     {
-      "eventId": 349,
       "attribute": "pure",
       "percent": 10
     }
   ],
   "characters": [
     {
-      "eventId": 349,
       "characterId": 16,
-      "percent": 20,
-      "seq": 4
+      "percent": 20
     },
     {
-      "eventId": 349,
       "characterId": 17,
-      "percent": 20,
-      "seq": 2
+      "percent": 20
     },
     {
-      "eventId": 349,
       "characterId": 18,
-      "percent": 20,
-      "seq": 3
+      "percent": 20
     },
     {
-      "eventId": 349,
       "characterId": 19,
-      "percent": 20,
-      "seq": 5
+      "percent": 20
     },
     {
-      "eventId": 349,
       "characterId": 20,
-      "percent": 20,
-      "seq": 1
+      "percent": 20
     }
   ],
   "eventAttributeAndCharacterBonus": {
-    "eventId": 349,
     "pointPercent": 20,
     "parameterPercent": 0
   },
@@ -2381,17 +1706,11 @@
       "releasePt": "0",
       "rewards": [
         {
-          "id": 5240,
-          "eventId": 349,
-          "seq": 0,
           "rewardType": "item",
           "rewardId": 13,
           "rewardQuantity": 1
         },
         {
-          "id": 5241,
-          "eventId": 349,
-          "seq": 0,
           "rewardType": "star",
           "rewardQuantity": 50
         }
@@ -2432,17 +1751,11 @@
       "releasePt": "3000",
       "rewards": [
         {
-          "id": 5242,
-          "eventId": 349,
-          "seq": 1,
           "rewardType": "item",
           "rewardId": 13,
           "rewardQuantity": 1
         },
         {
-          "id": 5243,
-          "eventId": 349,
-          "seq": 1,
           "rewardType": "star",
           "rewardQuantity": 50
         }
@@ -2483,17 +1796,11 @@
       "releasePt": "8000",
       "rewards": [
         {
-          "id": 5244,
-          "eventId": 349,
-          "seq": 2,
           "rewardType": "item",
           "rewardId": 13,
           "rewardQuantity": 1
         },
         {
-          "id": 5245,
-          "eventId": 349,
-          "seq": 2,
           "rewardType": "star",
           "rewardQuantity": 50
         }
@@ -2534,17 +1841,11 @@
       "releasePt": "18000",
       "rewards": [
         {
-          "id": 5246,
-          "eventId": 349,
-          "seq": 3,
           "rewardType": "item",
           "rewardId": 13,
           "rewardQuantity": 1
         },
         {
-          "id": 5247,
-          "eventId": 349,
-          "seq": 3,
           "rewardType": "star",
           "rewardQuantity": 50
         }
@@ -2585,17 +1886,11 @@
       "releasePt": "35000",
       "rewards": [
         {
-          "id": 5248,
-          "eventId": 349,
-          "seq": 4,
           "rewardType": "item",
           "rewardId": 13,
           "rewardQuantity": 1
         },
         {
-          "id": 5249,
-          "eventId": 349,
-          "seq": 4,
           "rewardType": "star",
           "rewardQuantity": 50
         }
@@ -2636,17 +1931,11 @@
       "releasePt": "50000",
       "rewards": [
         {
-          "id": 5250,
-          "eventId": 349,
-          "seq": 5,
           "rewardType": "item",
           "rewardId": 13,
           "rewardQuantity": 1
         },
         {
-          "id": 5251,
-          "eventId": 349,
-          "seq": 5,
           "rewardType": "star",
           "rewardQuantity": 50
         }
@@ -2687,17 +1976,11 @@
       "releasePt": "70000",
       "rewards": [
         {
-          "id": 5252,
-          "eventId": 349,
-          "seq": 6,
           "rewardType": "item",
           "rewardId": 13,
           "rewardQuantity": 1
         },
         {
-          "id": 5253,
-          "eventId": 349,
-          "seq": 6,
           "rewardType": "star",
           "rewardQuantity": 50
         }
@@ -2735,7 +2018,6 @@
   "masterLiveTryMissionMap": {
     "entries": {
       "6031": {
-        "eventId": 349,
         "liveTryMissionId": 6031,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "normal",
@@ -2743,7 +2025,6 @@
         "liveTryMissionDetailId": 6031
       },
       "6032": {
-        "eventId": 349,
         "liveTryMissionId": 6032,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "normal",
@@ -2751,7 +2032,6 @@
         "liveTryMissionDetailId": 6032
       },
       "6033": {
-        "eventId": 349,
         "liveTryMissionId": 6033,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "normal",
@@ -2759,7 +2039,6 @@
         "liveTryMissionDetailId": 6033
       },
       "6034": {
-        "eventId": 349,
         "liveTryMissionId": 6034,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "normal",
@@ -2767,7 +2046,6 @@
         "liveTryMissionDetailId": 6034
       },
       "6035": {
-        "eventId": 349,
         "liveTryMissionId": 6035,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "normal",
@@ -2775,7 +2053,6 @@
         "liveTryMissionDetailId": 6035
       },
       "6036": {
-        "eventId": 349,
         "liveTryMissionId": 6036,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "normal",
@@ -2783,7 +2060,6 @@
         "liveTryMissionDetailId": 6036
       },
       "6037": {
-        "eventId": 349,
         "liveTryMissionId": 6037,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "normal",
@@ -2791,7 +2067,6 @@
         "liveTryMissionDetailId": 6037
       },
       "6038": {
-        "eventId": 349,
         "liveTryMissionId": 6038,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "normal",
@@ -2799,7 +2074,6 @@
         "liveTryMissionDetailId": 6038
       },
       "6039": {
-        "eventId": 349,
         "liveTryMissionId": 6039,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "normal",
@@ -2807,7 +2081,6 @@
         "liveTryMissionDetailId": 6039
       },
       "6040": {
-        "eventId": 349,
         "liveTryMissionId": 6040,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "normal",
@@ -2815,7 +2088,6 @@
         "liveTryMissionDetailId": 6040
       },
       "6041": {
-        "eventId": 349,
         "liveTryMissionId": 6041,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "extra",
@@ -2823,7 +2095,6 @@
         "liveTryMissionDetailId": 6041
       },
       "6042": {
-        "eventId": 349,
         "liveTryMissionId": 6042,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "extra",
@@ -2831,7 +2102,6 @@
         "liveTryMissionDetailId": 6042
       },
       "6043": {
-        "eventId": 349,
         "liveTryMissionId": 6043,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "extra",
@@ -2839,7 +2109,6 @@
         "liveTryMissionDetailId": 6043
       },
       "6044": {
-        "eventId": 349,
         "liveTryMissionId": 6044,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "extra",
@@ -2847,7 +2116,6 @@
         "liveTryMissionDetailId": 6044
       },
       "6045": {
-        "eventId": 349,
         "liveTryMissionId": 6045,
         "liveTryMissionType": "score",
         "liveTryMissionDifficultyType": "extra",
@@ -2855,7 +2123,6 @@
         "liveTryMissionDetailId": 6045
       },
       "6046": {
-        "eventId": 349,
         "liveTryMissionId": 6046,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "normal",
@@ -2863,7 +2130,6 @@
         "liveTryMissionDetailId": 6046
       },
       "6047": {
-        "eventId": 349,
         "liveTryMissionId": 6047,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "normal",
@@ -2871,7 +2137,6 @@
         "liveTryMissionDetailId": 6047
       },
       "6048": {
-        "eventId": 349,
         "liveTryMissionId": 6048,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "normal",
@@ -2879,7 +2144,6 @@
         "liveTryMissionDetailId": 6048
       },
       "6049": {
-        "eventId": 349,
         "liveTryMissionId": 6049,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "normal",
@@ -2887,7 +2151,6 @@
         "liveTryMissionDetailId": 6049
       },
       "6050": {
-        "eventId": 349,
         "liveTryMissionId": 6050,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "normal",
@@ -2895,7 +2158,6 @@
         "liveTryMissionDetailId": 6050
       },
       "6051": {
-        "eventId": 349,
         "liveTryMissionId": 6051,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "normal",
@@ -2903,7 +2165,6 @@
         "liveTryMissionDetailId": 6051
       },
       "6052": {
-        "eventId": 349,
         "liveTryMissionId": 6052,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "normal",
@@ -2911,7 +2172,6 @@
         "liveTryMissionDetailId": 6052
       },
       "6053": {
-        "eventId": 349,
         "liveTryMissionId": 6053,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "normal",
@@ -2919,7 +2179,6 @@
         "liveTryMissionDetailId": 6053
       },
       "6054": {
-        "eventId": 349,
         "liveTryMissionId": 6054,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "normal",
@@ -2927,7 +2186,6 @@
         "liveTryMissionDetailId": 6054
       },
       "6055": {
-        "eventId": 349,
         "liveTryMissionId": 6055,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "normal",
@@ -2935,7 +2193,6 @@
         "liveTryMissionDetailId": 6055
       },
       "6056": {
-        "eventId": 349,
         "liveTryMissionId": 6056,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "extra",
@@ -2943,7 +2200,6 @@
         "liveTryMissionDetailId": 6056
       },
       "6057": {
-        "eventId": 349,
         "liveTryMissionId": 6057,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "extra",
@@ -2951,7 +2207,6 @@
         "liveTryMissionDetailId": 6057
       },
       "6058": {
-        "eventId": 349,
         "liveTryMissionId": 6058,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "extra",
@@ -2959,7 +2214,6 @@
         "liveTryMissionDetailId": 6058
       },
       "6059": {
-        "eventId": 349,
         "liveTryMissionId": 6059,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "extra",
@@ -2967,7 +2221,6 @@
         "liveTryMissionDetailId": 6059
       },
       "6060": {
-        "eventId": 349,
         "liveTryMissionId": 6060,
         "liveTryMissionType": "life",
         "liveTryMissionDifficultyType": "extra",
@@ -2975,7 +2228,6 @@
         "liveTryMissionDetailId": 6060
       },
       "6061": {
-        "eventId": 349,
         "liveTryMissionId": 6061,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "normal",
@@ -2983,7 +2235,6 @@
         "liveTryMissionDetailId": 6061
       },
       "6062": {
-        "eventId": 349,
         "liveTryMissionId": 6062,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "normal",
@@ -2991,7 +2242,6 @@
         "liveTryMissionDetailId": 6062
       },
       "6063": {
-        "eventId": 349,
         "liveTryMissionId": 6063,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "normal",
@@ -2999,7 +2249,6 @@
         "liveTryMissionDetailId": 6063
       },
       "6064": {
-        "eventId": 349,
         "liveTryMissionId": 6064,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "normal",
@@ -3007,7 +2256,6 @@
         "liveTryMissionDetailId": 6064
       },
       "6065": {
-        "eventId": 349,
         "liveTryMissionId": 6065,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "normal",
@@ -3015,7 +2263,6 @@
         "liveTryMissionDetailId": 6065
       },
       "6066": {
-        "eventId": 349,
         "liveTryMissionId": 6066,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "normal",
@@ -3023,7 +2270,6 @@
         "liveTryMissionDetailId": 6066
       },
       "6067": {
-        "eventId": 349,
         "liveTryMissionId": 6067,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "normal",
@@ -3031,7 +2277,6 @@
         "liveTryMissionDetailId": 6067
       },
       "6068": {
-        "eventId": 349,
         "liveTryMissionId": 6068,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "normal",
@@ -3039,7 +2284,6 @@
         "liveTryMissionDetailId": 6068
       },
       "6069": {
-        "eventId": 349,
         "liveTryMissionId": 6069,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "normal",
@@ -3047,7 +2291,6 @@
         "liveTryMissionDetailId": 6069
       },
       "6070": {
-        "eventId": 349,
         "liveTryMissionId": 6070,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "normal",
@@ -3055,7 +2298,6 @@
         "liveTryMissionDetailId": 6070
       },
       "6071": {
-        "eventId": 349,
         "liveTryMissionId": 6071,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "extra",
@@ -3063,7 +2305,6 @@
         "liveTryMissionDetailId": 6071
       },
       "6072": {
-        "eventId": 349,
         "liveTryMissionId": 6072,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "extra",
@@ -3071,7 +2312,6 @@
         "liveTryMissionDetailId": 6072
       },
       "6073": {
-        "eventId": 349,
         "liveTryMissionId": 6073,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "extra",
@@ -3079,7 +2319,6 @@
         "liveTryMissionDetailId": 6073
       },
       "6074": {
-        "eventId": 349,
         "liveTryMissionId": 6074,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "extra",
@@ -3087,7 +2326,6 @@
         "liveTryMissionDetailId": 6074
       },
       "6075": {
-        "eventId": 349,
         "liveTryMissionId": 6075,
         "liveTryMissionType": "combo",
         "liveTryMissionDifficultyType": "extra",
@@ -3095,7 +2333,6 @@
         "liveTryMissionDetailId": 6075
       },
       "6076": {
-        "eventId": 349,
         "liveTryMissionId": 6076,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "normal",
@@ -3103,7 +2340,6 @@
         "liveTryMissionDetailId": 6076
       },
       "6077": {
-        "eventId": 349,
         "liveTryMissionId": 6077,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "normal",
@@ -3111,7 +2347,6 @@
         "liveTryMissionDetailId": 6077
       },
       "6078": {
-        "eventId": 349,
         "liveTryMissionId": 6078,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "normal",
@@ -3119,7 +2354,6 @@
         "liveTryMissionDetailId": 6078
       },
       "6079": {
-        "eventId": 349,
         "liveTryMissionId": 6079,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "normal",
@@ -3127,7 +2361,6 @@
         "liveTryMissionDetailId": 6079
       },
       "6080": {
-        "eventId": 349,
         "liveTryMissionId": 6080,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "normal",
@@ -3135,7 +2368,6 @@
         "liveTryMissionDetailId": 6080
       },
       "6081": {
-        "eventId": 349,
         "liveTryMissionId": 6081,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "normal",
@@ -3143,7 +2375,6 @@
         "liveTryMissionDetailId": 6081
       },
       "6082": {
-        "eventId": 349,
         "liveTryMissionId": 6082,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "normal",
@@ -3151,7 +2382,6 @@
         "liveTryMissionDetailId": 6082
       },
       "6083": {
-        "eventId": 349,
         "liveTryMissionId": 6083,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "normal",
@@ -3159,7 +2389,6 @@
         "liveTryMissionDetailId": 6083
       },
       "6084": {
-        "eventId": 349,
         "liveTryMissionId": 6084,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "normal",
@@ -3167,7 +2396,6 @@
         "liveTryMissionDetailId": 6084
       },
       "6085": {
-        "eventId": 349,
         "liveTryMissionId": 6085,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "normal",
@@ -3175,7 +2403,6 @@
         "liveTryMissionDetailId": 6085
       },
       "6086": {
-        "eventId": 349,
         "liveTryMissionId": 6086,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "extra",
@@ -3183,7 +2410,6 @@
         "liveTryMissionDetailId": 6086
       },
       "6087": {
-        "eventId": 349,
         "liveTryMissionId": 6087,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "extra",
@@ -3191,7 +2417,6 @@
         "liveTryMissionDetailId": 6087
       },
       "6088": {
-        "eventId": 349,
         "liveTryMissionId": 6088,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "extra",
@@ -3199,7 +2424,6 @@
         "liveTryMissionDetailId": 6088
       },
       "6089": {
-        "eventId": 349,
         "liveTryMissionId": 6089,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "extra",
@@ -3207,7 +2431,6 @@
         "liveTryMissionDetailId": 6089
       },
       "6090": {
-        "eventId": 349,
         "liveTryMissionId": 6090,
         "liveTryMissionType": "judge",
         "liveTryMissionDifficultyType": "extra",
@@ -3215,7 +2438,6 @@
         "liveTryMissionDetailId": 6090
       },
       "6091": {
-        "eventId": 349,
         "liveTryMissionId": 6091,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "normal",
@@ -3223,7 +2445,6 @@
         "liveTryMissionDetailId": 6091
       },
       "6092": {
-        "eventId": 349,
         "liveTryMissionId": 6092,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "normal",
@@ -3231,7 +2452,6 @@
         "liveTryMissionDetailId": 6092
       },
       "6093": {
-        "eventId": 349,
         "liveTryMissionId": 6093,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "normal",
@@ -3239,7 +2459,6 @@
         "liveTryMissionDetailId": 6093
       },
       "6094": {
-        "eventId": 349,
         "liveTryMissionId": 6094,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "normal",
@@ -3247,7 +2466,6 @@
         "liveTryMissionDetailId": 6094
       },
       "6095": {
-        "eventId": 349,
         "liveTryMissionId": 6095,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "normal",
@@ -3255,7 +2473,6 @@
         "liveTryMissionDetailId": 6095
       },
       "6096": {
-        "eventId": 349,
         "liveTryMissionId": 6096,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "normal",
@@ -3263,7 +2480,6 @@
         "liveTryMissionDetailId": 6096
       },
       "6097": {
-        "eventId": 349,
         "liveTryMissionId": 6097,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "normal",
@@ -3271,7 +2487,6 @@
         "liveTryMissionDetailId": 6097
       },
       "6098": {
-        "eventId": 349,
         "liveTryMissionId": 6098,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "normal",
@@ -3279,7 +2494,6 @@
         "liveTryMissionDetailId": 6098
       },
       "6099": {
-        "eventId": 349,
         "liveTryMissionId": 6099,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "normal",
@@ -3287,7 +2501,6 @@
         "liveTryMissionDetailId": 6099
       },
       "6100": {
-        "eventId": 349,
         "liveTryMissionId": 6100,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "normal",
@@ -3295,7 +2508,6 @@
         "liveTryMissionDetailId": 6100
       },
       "6101": {
-        "eventId": 349,
         "liveTryMissionId": 6101,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "extra",
@@ -3303,7 +2515,6 @@
         "liveTryMissionDetailId": 6101
       },
       "6102": {
-        "eventId": 349,
         "liveTryMissionId": 6102,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "extra",
@@ -3311,7 +2522,6 @@
         "liveTryMissionDetailId": 6102
       },
       "6103": {
-        "eventId": 349,
         "liveTryMissionId": 6103,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "extra",
@@ -3319,7 +2529,6 @@
         "liveTryMissionDetailId": 6103
       },
       "6104": {
-        "eventId": 349,
         "liveTryMissionId": 6104,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "extra",
@@ -3327,7 +2536,6 @@
         "liveTryMissionDetailId": 6104
       },
       "6105": {
-        "eventId": 349,
         "liveTryMissionId": 6105,
         "liveTryMissionType": "multi",
         "liveTryMissionDifficultyType": "extra",
@@ -5079,17 +4287,13 @@
       "6031": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6031,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6031,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5099,17 +4303,13 @@
       "6032": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6032,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6032,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5119,17 +4319,13 @@
       "6033": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6033,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6033,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5139,17 +4335,13 @@
       "6034": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6034,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6034,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5159,17 +4351,13 @@
       "6035": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6035,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6035,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5179,17 +4367,13 @@
       "6036": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6036,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6036,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -5199,17 +4383,13 @@
       "6037": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6037,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6037,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -5219,17 +4399,13 @@
       "6038": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6038,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6038,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -5239,17 +4415,13 @@
       "6039": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6039,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6039,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -5259,17 +4431,13 @@
       "6040": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6040,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 2000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6040,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 100
@@ -5279,17 +4447,13 @@
       "6041": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6041,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 3000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6041,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5299,17 +4463,13 @@
       "6042": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6042,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 3500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6042,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5319,17 +4479,13 @@
       "6043": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6043,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 4000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6043,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5339,17 +4495,13 @@
       "6044": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6044,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 4500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6044,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5359,17 +4511,13 @@
       "6045": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6045,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 5000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6045,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5379,17 +4527,13 @@
       "6046": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6046,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6046,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5399,17 +4543,13 @@
       "6047": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6047,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6047,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5419,17 +4559,13 @@
       "6048": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6048,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6048,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5439,17 +4575,13 @@
       "6049": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6049,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6049,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5459,17 +4591,13 @@
       "6050": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6050,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6050,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5479,17 +4607,13 @@
       "6051": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6051,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6051,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -5499,17 +4623,13 @@
       "6052": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6052,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6052,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -5519,17 +4639,13 @@
       "6053": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6053,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6053,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -5539,17 +4655,13 @@
       "6054": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6054,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6054,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -5559,17 +4671,13 @@
       "6055": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6055,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 2000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6055,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 100
@@ -5579,17 +4687,13 @@
       "6056": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6056,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 3000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6056,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5599,17 +4703,13 @@
       "6057": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6057,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 3500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6057,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5619,17 +4719,13 @@
       "6058": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6058,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 4000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6058,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5639,17 +4735,13 @@
       "6059": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6059,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 4500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6059,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5659,17 +4751,13 @@
       "6060": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6060,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 5000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6060,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5679,17 +4767,13 @@
       "6061": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6061,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6061,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5699,17 +4783,13 @@
       "6062": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6062,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6062,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5719,17 +4799,13 @@
       "6063": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6063,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6063,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5739,17 +4815,13 @@
       "6064": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6064,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6064,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5759,17 +4831,13 @@
       "6065": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6065,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6065,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5779,17 +4847,13 @@
       "6066": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6066,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6066,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -5799,17 +4863,13 @@
       "6067": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6067,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6067,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -5819,17 +4879,13 @@
       "6068": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6068,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6068,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -5839,17 +4895,13 @@
       "6069": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6069,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6069,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -5859,17 +4911,13 @@
       "6070": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6070,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 2000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6070,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 100
@@ -5879,17 +4927,13 @@
       "6071": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6071,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 3000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6071,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5899,17 +4943,13 @@
       "6072": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6072,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 3500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6072,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5919,17 +4959,13 @@
       "6073": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6073,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 4000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6073,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5939,17 +4975,13 @@
       "6074": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6074,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 4500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6074,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5959,17 +4991,13 @@
       "6075": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6075,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 5000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6075,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -5979,17 +5007,13 @@
       "6076": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6076,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6076,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -5999,17 +5023,13 @@
       "6077": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6077,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6077,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -6019,17 +5039,13 @@
       "6078": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6078,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6078,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -6039,17 +5055,13 @@
       "6079": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6079,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6079,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -6059,17 +5071,13 @@
       "6080": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6080,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6080,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -6079,17 +5087,13 @@
       "6081": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6081,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6081,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -6099,17 +5103,13 @@
       "6082": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6082,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6082,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -6119,17 +5119,13 @@
       "6083": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6083,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6083,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -6139,17 +5135,13 @@
       "6084": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6084,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6084,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -6159,17 +5151,13 @@
       "6085": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6085,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 2000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6085,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 100
@@ -6179,17 +5167,13 @@
       "6086": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6086,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 3000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6086,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -6199,17 +5183,13 @@
       "6087": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6087,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 3500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6087,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -6219,17 +5199,13 @@
       "6088": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6088,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 4000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6088,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -6239,17 +5215,13 @@
       "6089": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6089,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 4500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6089,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -6259,17 +5231,13 @@
       "6090": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6090,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 5000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6090,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -6279,17 +5247,13 @@
       "6091": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6091,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6091,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -6299,17 +5263,13 @@
       "6092": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6092,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6092,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -6319,17 +5279,13 @@
       "6093": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6093,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6093,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -6339,17 +5295,13 @@
       "6094": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6094,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6094,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -6359,17 +5311,13 @@
       "6095": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6095,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6095,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 50
@@ -6379,17 +5327,13 @@
       "6096": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6096,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6096,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -6399,17 +5343,13 @@
       "6097": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6097,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6097,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -6419,17 +5359,13 @@
       "6098": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6098,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6098,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -6439,17 +5375,13 @@
       "6099": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6099,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 1500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6099,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 70
@@ -6459,17 +5391,13 @@
       "6100": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6100,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 2000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6100,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 100
@@ -6479,17 +5407,13 @@
       "6101": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6101,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 3000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6101,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -6499,17 +5423,13 @@
       "6102": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6102,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 3500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6102,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -6519,17 +5439,13 @@
       "6103": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6103,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 4000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6103,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -6539,17 +5455,13 @@
       "6104": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6104,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 4500
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6104,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -6559,17 +5471,13 @@
       "6105": {
         "entries": [
           {
-            "eventId": 349,
             "liveTryMissionId": 6105,
-            "seq": 1,
             "resourceType": "event_point",
             "resourceId": 31,
             "quantity": 5000
           },
           {
-            "eventId": 349,
             "liveTryMissionId": 6105,
-            "seq": 2,
             "resourceType": "event_item",
             "resourceId": 24,
             "quantity": 150
@@ -6584,7 +5492,6 @@
         "normal": {
           "entries": {
             "1": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "normal",
               "level": 1,
               "resourceType": "practice_ticket",
@@ -6592,7 +5499,6 @@
               "quantity": 1
             },
             "2": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "normal",
               "level": 2,
               "resourceType": "item",
@@ -6600,7 +5506,6 @@
               "quantity": 1
             },
             "3": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "normal",
               "level": 3,
               "resourceType": "live_boost_recovery_item",
@@ -6608,14 +5513,12 @@
               "quantity": 1
             },
             "4": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "normal",
               "level": 4,
               "resourceType": "coin",
               "quantity": 50000
             },
             "5": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "normal",
               "level": 5,
               "resourceType": "practice_ticket",
@@ -6623,7 +5526,6 @@
               "quantity": 1
             },
             "6": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "normal",
               "level": 6,
               "resourceType": "practice_ticket",
@@ -6631,7 +5533,6 @@
               "quantity": 3
             },
             "7": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "normal",
               "level": 7,
               "resourceType": "item",
@@ -6639,7 +5540,6 @@
               "quantity": 1
             },
             "8": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "normal",
               "level": 8,
               "resourceType": "practice_ticket",
@@ -6647,7 +5547,6 @@
               "quantity": 3
             },
             "9": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "normal",
               "level": 9,
               "resourceType": "practice_ticket",
@@ -6655,7 +5554,6 @@
               "quantity": 1
             },
             "10": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "normal",
               "level": 10,
               "resourceType": "degree",
@@ -6667,35 +5565,30 @@
         "extra": {
           "entries": {
             "1": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "extra",
               "level": 1,
               "resourceType": "coin",
               "quantity": 100000
             },
             "2": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "extra",
               "level": 2,
               "resourceType": "coin",
               "quantity": 150000
             },
             "3": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "extra",
               "level": 3,
               "resourceType": "coin",
               "quantity": 200000
             },
             "4": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "extra",
               "level": 4,
               "resourceType": "coin",
               "quantity": 250000
             },
             "5": {
-              "eventId": 349,
               "liveTryMissionDifficultyType": "extra",
               "level": 5,
               "resourceType": "degree",

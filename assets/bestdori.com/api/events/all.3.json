@@ -9099,6 +9099,32 @@
       null
     ]
   },
+  "351": {
+    "eventType": "mission_live",
+    "eventName": [
+      "紡ぐえがおの物語",
+      null,
+      null,
+      null,
+      null
+    ],
+    "assetBundleName": "tsumugu_egao",
+    "bannerAssetBundleName": "banner_event351",
+    "startAt": [
+      "1796882400000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "endAt": [
+      "1797595199000",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
   "5001": {
     "eventType": "mission_live",
     "eventName": [
