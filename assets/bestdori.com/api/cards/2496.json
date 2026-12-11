@@ -44,7 +44,7 @@
         "title": [
           "とろけそうな日に　前編",
           null,
-          null,
+          "在快要融化的日子　前篇",
           null,
           null
         ],
@@ -93,7 +93,7 @@
         "title": [
           "とろけそうな日に　後編",
           null,
-          null,
+          "在快要融化的日子　後篇",
           null,
           null
         ],
@@ -105,28 +105,28 @@
   "gachaText": [
     "（……なんか、こういうのも\n夏っぽいって言うのかな）",
     null,
-    null,
+    "(……總覺得，這種事應該\n就叫做有夏天感吧)",
     null,
     null
   ],
   "prefix": [
     "夏、氷が溶けるまで",
     null,
-    null,
+    "夏天，直到冰塊融化為止",
     null,
     null
   ],
   "releasedAt": [
     "1785477600000",
     null,
-    null,
+    "1797058800000",
     null,
     null
   ],
   "skillName": [
     "シロップの魔法",
     null,
-    null,
+    "糖漿的魔法",
     null,
     null
   ],

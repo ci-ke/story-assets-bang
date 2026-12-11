@@ -8479,7 +8479,7 @@
     "eventType": "mission_live",
     "eventName": [
       "黎明のスタン・バイ",
-      "Standby at Daybreak ",
+      "Standby at the Break of Dawn",
       "黎明 Stand By",
       "黎明的Stand By",
       null
@@ -8488,14 +8488,14 @@
     "bannerAssetBundleName": "banner_event327",
     "startAt": [
       "1775800800000",
-      null,
+      "1797037200000",
       "1789282800000",
       "1792990800000",
       null
     ],
     "endAt": [
       "1776513599000",
-      null,
+      "1797577199000",
       "1789909199000",
       "1793717999000",
       null
@@ -8766,7 +8766,7 @@
     "eventName": [
       "Let's Drive and Sea!",
       null,
-      null,
+      "Let's Drive and Sea!",
       null,
       null
     ],
@@ -8775,14 +8775,14 @@
     "startAt": [
       "1785477600000",
       null,
-      null,
+      "1797145200000",
       null,
       null
     ],
     "endAt": [
       "1786276799000",
       null,
-      null,
+      "1797685199000",
       null,
       null
     ]

@@ -44,7 +44,7 @@
         "title": [
           "我が道邁進中！　前編",
           null,
-          null,
+          "在自己的路上邁進中！　前篇",
           null,
           null
         ],
@@ -93,7 +93,7 @@
         "title": [
           "我が道邁進中！　後編",
           null,
-          null,
+          "在自己的路上邁進中！　後篇",
           null,
           null
         ],
@@ -105,28 +105,28 @@
   "gachaText": [
     "……２９、３０！\nはぁ～っ！　３セット終わり！",
     null,
-    null,
+    "……29、30！\n呼～！3組做完了！",
     null,
     null
   ],
   "prefix": [
     "夢中の天才",
     null,
-    null,
+    "全神貫注的天才",
     null,
     null
   ],
   "releasedAt": [
     "1785477600000",
     null,
-    null,
+    "1797058800000",
     null,
     null
   ],
   "skillName": [
     "ラストスパート！",
     null,
-    null,
+    "最後衝刺！",
     null,
     null
   ],

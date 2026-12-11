@@ -2,7 +2,7 @@
   "eventType": "mission_live",
   "eventName": [
     "黎明のスタン・バイ",
-    "Standby at Daybreak ",
+    "Standby at the Break of Dawn",
     "黎明 Stand By",
     "黎明的Stand By",
     null
@@ -11,14 +11,14 @@
   "bannerAssetBundleName": "banner_event327",
   "startAt": [
     "1775800800000",
-    null,
+    "1797037200000",
     "1789282800000",
     "1792990800000",
     null
   ],
   "endAt": [
     "1776513599000",
-    null,
+    "1797577199000",
     "1789909199000",
     "1793717999000",
     null
@@ -32,28 +32,28 @@
   ],
   "publicStartAt": [
     "1775800800000",
-    null,
+    "1797037200000",
     "1789282800000",
     "1792990800000",
     null
   ],
   "publicEndAt": [
     "1776664799000",
-    null,
+    "1797728399000",
     "1790060399000",
     "1793854799000",
     null
   ],
   "distributionStartAt": [
     "1776564000000",
-    null,
+    "1797627600000",
     "1789963200000",
     "1793761199000",
     null
   ],
   "distributionEndAt": [
     "1777820400000",
-    null,
+    "1798884000000",
     "1791219600000",
     "1795017659000",
     null
@@ -62,7 +62,7 @@
   "bgmFileName": "16_Romeo_top",
   "aggregateEndAt": [
     "1776515399000",
-    null,
+    "1797578999000",
     "1789909799000",
     "1793718599000",
     null
@@ -477,7 +477,618 @@
         "rewardQuantity": 50
       }
     ],
-    null,
+    [
+      {
+        "id": 21085,
+        "eventId": 327,
+        "point": "1000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21086,
+        "eventId": 327,
+        "point": "2000",
+        "rewardType": "coin",
+        "rewardQuantity": 3000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21087,
+        "eventId": 327,
+        "point": "3000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21088,
+        "eventId": 327,
+        "point": "4000",
+        "rewardType": "item",
+        "rewardId": 1,
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 21089,
+        "eventId": 327,
+        "point": "5000",
+        "rewardType": "coin",
+        "rewardQuantity": 3000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21090,
+        "eventId": 327,
+        "point": "6500",
+        "rewardType": "item",
+        "rewardId": 5,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 21091,
+        "eventId": 327,
+        "point": "8000",
+        "rewardType": "practice_ticket",
+        "rewardId": 5,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 21092,
+        "eventId": 327,
+        "point": "10000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21093,
+        "eventId": 327,
+        "point": "12000",
+        "rewardType": "item",
+        "rewardId": 9,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 21094,
+        "eventId": 327,
+        "point": "15000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21095,
+        "eventId": 327,
+        "point": "18000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21096,
+        "eventId": 327,
+        "point": "21000",
+        "rewardType": "practice_ticket",
+        "rewardId": 5,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 21097,
+        "eventId": 327,
+        "point": "24000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21098,
+        "eventId": 327,
+        "point": "27000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21099,
+        "eventId": 327,
+        "point": "30000",
+        "rewardType": "situation",
+        "rewardId": 2433,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21100,
+        "eventId": 327,
+        "point": "35000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21101,
+        "eventId": 327,
+        "point": "40000",
+        "rewardType": "coin",
+        "rewardQuantity": 5000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21102,
+        "eventId": 327,
+        "point": "45000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21103,
+        "eventId": 327,
+        "point": "50000",
+        "rewardType": "stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21104,
+        "eventId": 327,
+        "point": "55000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21105,
+        "eventId": 327,
+        "point": "60000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21106,
+        "eventId": 327,
+        "point": "65000",
+        "rewardType": "coin",
+        "rewardQuantity": 10000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21107,
+        "eventId": 327,
+        "point": "70000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21108,
+        "eventId": 327,
+        "point": "75000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 21109,
+        "eventId": 327,
+        "point": "80000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21110,
+        "eventId": 327,
+        "point": "85000",
+        "rewardType": "item",
+        "rewardId": 1,
+        "rewardQuantity": 400,
+        "recommendFlg": false
+      },
+      {
+        "id": 21111,
+        "eventId": 327,
+        "point": "90000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21112,
+        "eventId": 327,
+        "point": "100000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 21113,
+        "eventId": 327,
+        "point": "110000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21114,
+        "eventId": 327,
+        "point": "120000",
+        "rewardType": "item",
+        "rewardId": 5,
+        "rewardQuantity": 150,
+        "recommendFlg": false
+      },
+      {
+        "id": 21115,
+        "eventId": 327,
+        "point": "130000",
+        "rewardType": "coin",
+        "rewardQuantity": 30000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21116,
+        "eventId": 327,
+        "point": "140000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21117,
+        "eventId": 327,
+        "point": "150000",
+        "rewardType": "situation",
+        "rewardId": 2432,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21118,
+        "eventId": 327,
+        "point": "160000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21119,
+        "eventId": 327,
+        "point": "170000",
+        "rewardType": "item",
+        "rewardId": 9,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21120,
+        "eventId": 327,
+        "point": "180000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 21121,
+        "eventId": 327,
+        "point": "190000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21122,
+        "eventId": 327,
+        "point": "200000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21123,
+        "eventId": 327,
+        "point": "210000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21124,
+        "eventId": 327,
+        "point": "220000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21125,
+        "eventId": 327,
+        "point": "230000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 21126,
+        "eventId": 327,
+        "point": "240000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21127,
+        "eventId": 327,
+        "point": "250000",
+        "rewardType": "practice_ticket",
+        "rewardId": 27,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21128,
+        "eventId": 327,
+        "point": "260000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21129,
+        "eventId": 327,
+        "point": "270000",
+        "rewardType": "item",
+        "rewardId": 1,
+        "rewardQuantity": 400,
+        "recommendFlg": false
+      },
+      {
+        "id": 21130,
+        "eventId": 327,
+        "point": "280000",
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21131,
+        "eventId": 327,
+        "point": "290000",
+        "rewardType": "item",
+        "rewardId": 5,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 21132,
+        "eventId": 327,
+        "point": "300000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21133,
+        "eventId": 327,
+        "point": "310000",
+        "rewardType": "item",
+        "rewardId": 9,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21134,
+        "eventId": 327,
+        "point": "320000",
+        "rewardType": "practice_ticket",
+        "rewardId": 3,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21135,
+        "eventId": 327,
+        "point": "330000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21136,
+        "eventId": 327,
+        "point": "340000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21137,
+        "eventId": 327,
+        "point": "350000",
+        "rewardType": "coin",
+        "rewardQuantity": 50000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21138,
+        "eventId": 327,
+        "point": "360000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21139,
+        "eventId": 327,
+        "point": "370000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21140,
+        "eventId": 327,
+        "point": "380000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21141,
+        "eventId": 327,
+        "point": "390000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21142,
+        "eventId": 327,
+        "point": "400000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21143,
+        "eventId": 327,
+        "point": "420000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21144,
+        "eventId": 327,
+        "point": "450000",
+        "rewardType": "coin",
+        "rewardQuantity": 100000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21145,
+        "eventId": 327,
+        "point": "500000",
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21146,
+        "eventId": 327,
+        "point": "550000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21147,
+        "eventId": 327,
+        "point": "625000",
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 21148,
+        "eventId": 327,
+        "point": "750000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21149,
+        "eventId": 327,
+        "point": "875000",
+        "rewardType": "coin",
+        "rewardQuantity": 100000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21150,
+        "eventId": 327,
+        "point": "1000000",
+        "rewardType": "item",
+        "rewardId": 9,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 21151,
+        "eventId": 327,
+        "point": "1125000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21152,
+        "eventId": 327,
+        "point": "1250000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 21153,
+        "eventId": 327,
+        "point": "1375000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21154,
+        "eventId": 327,
+        "point": "1500000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      }
+    ],
     [
       {
         "point": "1000",
@@ -2316,7 +2927,1235 @@
         "rewardQuantity": 50
       }
     ],
-    null,
+    [
+      {
+        "id": 28015,
+        "eventId": 327,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "degree",
+        "rewardId": 9383,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28016,
+        "eventId": 327,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28017,
+        "eventId": 327,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28018,
+        "eventId": 327,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28019,
+        "eventId": 327,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28020,
+        "eventId": 327,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28021,
+        "eventId": 327,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "degree",
+        "rewardId": 9384,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28022,
+        "eventId": 327,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28023,
+        "eventId": 327,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28024,
+        "eventId": 327,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28025,
+        "eventId": 327,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28026,
+        "eventId": 327,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28027,
+        "eventId": 327,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "degree",
+        "rewardId": 9385,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28028,
+        "eventId": 327,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28029,
+        "eventId": 327,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28030,
+        "eventId": 327,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28031,
+        "eventId": 327,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28032,
+        "eventId": 327,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28033,
+        "eventId": 327,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "degree",
+        "rewardId": 9386,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28034,
+        "eventId": 327,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28035,
+        "eventId": 327,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28036,
+        "eventId": 327,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28037,
+        "eventId": 327,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28038,
+        "eventId": 327,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28039,
+        "eventId": 327,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "degree",
+        "rewardId": 9387,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28040,
+        "eventId": 327,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28041,
+        "eventId": 327,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28042,
+        "eventId": 327,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28043,
+        "eventId": 327,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28044,
+        "eventId": 327,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28045,
+        "eventId": 327,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "degree",
+        "rewardId": 9388,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28046,
+        "eventId": 327,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28047,
+        "eventId": 327,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28048,
+        "eventId": 327,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28049,
+        "eventId": 327,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28050,
+        "eventId": 327,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28051,
+        "eventId": 327,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "degree",
+        "rewardId": 9389,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28052,
+        "eventId": 327,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28053,
+        "eventId": 327,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28054,
+        "eventId": 327,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28055,
+        "eventId": 327,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28056,
+        "eventId": 327,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28057,
+        "eventId": 327,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "degree",
+        "rewardId": 9390,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28058,
+        "eventId": 327,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28059,
+        "eventId": 327,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28060,
+        "eventId": 327,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28061,
+        "eventId": 327,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28062,
+        "eventId": 327,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28063,
+        "eventId": 327,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "degree",
+        "rewardId": 9391,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28064,
+        "eventId": 327,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28065,
+        "eventId": 327,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28066,
+        "eventId": 327,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28067,
+        "eventId": 327,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28068,
+        "eventId": 327,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28069,
+        "eventId": 327,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "degree",
+        "rewardId": 9392,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28070,
+        "eventId": 327,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28071,
+        "eventId": 327,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28072,
+        "eventId": 327,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28073,
+        "eventId": 327,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28074,
+        "eventId": 327,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28075,
+        "eventId": 327,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "degree",
+        "rewardId": 9393,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28076,
+        "eventId": 327,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28077,
+        "eventId": 327,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28078,
+        "eventId": 327,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28079,
+        "eventId": 327,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28080,
+        "eventId": 327,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28081,
+        "eventId": 327,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "degree",
+        "rewardId": 9394,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28082,
+        "eventId": 327,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28083,
+        "eventId": 327,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28084,
+        "eventId": 327,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28085,
+        "eventId": 327,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28086,
+        "eventId": 327,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28087,
+        "eventId": 327,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "degree",
+        "rewardId": 9395,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28088,
+        "eventId": 327,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28089,
+        "eventId": 327,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28090,
+        "eventId": 327,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28091,
+        "eventId": 327,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28092,
+        "eventId": 327,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28093,
+        "eventId": 327,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "degree",
+        "rewardId": 9396,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28094,
+        "eventId": 327,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "voice_stamp",
+        "rewardId": 567,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28095,
+        "eventId": 327,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28096,
+        "eventId": 327,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28097,
+        "eventId": 327,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28098,
+        "eventId": 327,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28099,
+        "eventId": 327,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "degree",
+        "rewardId": 9397,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28100,
+        "eventId": 327,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28101,
+        "eventId": 327,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28102,
+        "eventId": 327,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 28103,
+        "eventId": 327,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28104,
+        "eventId": 327,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "degree",
+        "rewardId": 9398,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28105,
+        "eventId": 327,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28106,
+        "eventId": 327,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 6,
+        "recommendFlg": false
+      },
+      {
+        "id": 28107,
+        "eventId": 327,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 28108,
+        "eventId": 327,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "star",
+        "rewardQuantity": 250,
+        "recommendFlg": false
+      },
+      {
+        "id": 28109,
+        "eventId": 327,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "degree",
+        "rewardId": 9399,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28110,
+        "eventId": 327,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28111,
+        "eventId": 327,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 6,
+        "recommendFlg": false
+      },
+      {
+        "id": 28112,
+        "eventId": 327,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 28113,
+        "eventId": 327,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "star",
+        "rewardQuantity": 250,
+        "recommendFlg": false
+      },
+      {
+        "id": 28114,
+        "eventId": 327,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "degree",
+        "rewardId": 9400,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28115,
+        "eventId": 327,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28116,
+        "eventId": 327,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 6,
+        "recommendFlg": false
+      },
+      {
+        "id": 28117,
+        "eventId": 327,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 28118,
+        "eventId": 327,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "star",
+        "rewardQuantity": 250,
+        "recommendFlg": false
+      },
+      {
+        "id": 28119,
+        "eventId": 327,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "degree",
+        "rewardId": 9401,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28120,
+        "eventId": 327,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28121,
+        "eventId": 327,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28122,
+        "eventId": 327,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28123,
+        "eventId": 327,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "star",
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 28124,
+        "eventId": 327,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 3,
+        "recommendFlg": true
+      },
+      {
+        "id": 28125,
+        "eventId": 327,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 28126,
+        "eventId": 327,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 28127,
+        "eventId": 327,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "rewardType": "star",
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 28128,
+        "eventId": 327,
+        "fromRank": 10001,
+        "toRank": 50000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 28129,
+        "eventId": 327,
+        "fromRank": 20001,
+        "toRank": 50000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 2,
+        "recommendFlg": true
+      },
+      {
+        "id": 28130,
+        "eventId": 327,
+        "fromRank": 20001,
+        "toRank": 50000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 28131,
+        "eventId": 327,
+        "fromRank": 20001,
+        "toRank": 50000,
+        "rewardType": "star",
+        "rewardQuantity": 150,
+        "recommendFlg": false
+      },
+      {
+        "id": 28132,
+        "eventId": 327,
+        "fromRank": 20001,
+        "toRank": 100000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 28133,
+        "eventId": 327,
+        "fromRank": 20001,
+        "toRank": 100000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 28134,
+        "eventId": 327,
+        "fromRank": 30001,
+        "toRank": 100000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28135,
+        "eventId": 327,
+        "fromRank": 30001,
+        "toRank": 100000,
+        "rewardType": "star",
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 28136,
+        "eventId": 327,
+        "fromRank": 30001,
+        "toRank": 200000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 28137,
+        "eventId": 327,
+        "fromRank": 30001,
+        "toRank": 200000,
+        "rewardType": "practice_ticket",
+        "rewardId": 3,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 28138,
+        "eventId": 327,
+        "fromRank": 30001,
+        "toRank": 200000,
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 28139,
+        "eventId": 327,
+        "fromRank": 40001,
+        "toRank": 200000,
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": true
+      }
+    ],
     [
       {
         "fromRank": 1,
@@ -4525,28 +6364,28 @@
       ],
       "caption": [
         "オープニング",
-        null,
+        "Opening",
         "開場",
         "序章",
         null
       ],
       "title": [
         "光を見た日",
-        null,
+        "The Day I Saw the Light",
         "見到光芒的那一天",
         "看见光芒的那天",
         null
       ],
       "synopsis": [
         "幼い日に観た舞台、あの眩しさを忘れない。\n薫と千聖の、夢への挑戦が幕を開ける。",
-        null,
+        "She'll never forget the dazzling stage she saw as a child.\nKaoru and Chisato's challenge toward their dream begins.",
         "忘不了幼年時所看見的舞台，那道耀眼的光芒。\n薰與千聖朝向夢想挑戰的故事，就此揭開序幕。",
         "儿时看过的舞台，那道耀眼的光芒始终无法忘怀。\n薰与千圣追寻梦想的挑战，就此拉开帷幕。",
         null
       ],
       "releaseConditions": [
         "オープニングシナリオ",
-        null,
+        "Opening Scene",
         "開場劇情",
         "序章故事",
         null
@@ -4570,28 +6409,28 @@
       ],
       "caption": [
         "第１話",
-        null,
+        "Chapter 1",
         "第１話",
         "第１话",
         null
       ],
       "title": [
         "決意の輪郭",
-        null,
+        "The Shape of Resolve",
         "決心的輪廓",
         "决心的轮廓",
         null
       ],
       "synopsis": [
         "顔合わせの中、候補者たちが想いを語る。\n千聖の順番が来て、彼女が語るのは――",
-        null,
+        "During the meet-and-greet, the candidates share their thoughts.\nWhen it's Chisato's turn, what she talks about is...",
         "在見面會中，候選者們訴說著各自的心意。\n輪到千聖時，他所說出的話是――",
         "见面会上，候选人们纷纷诉说自己的心声。\n轮到千圣时，她所讲述的是——",
         null
       ],
       "releaseConditions": [
         "3000イベントP達成",
-        null,
+        "3000 Event Pts Cleared",
         "達成3000活動P",
         "3000活动点数加成",
         null
@@ -4615,28 +6454,28 @@
       ],
       "caption": [
         "第２話",
-        null,
+        "Chapter 2",
         "第２話",
         "第２话",
         null
       ],
       "title": [
         "公園のパ・ド・ドゥ",
-        null,
+        "A Pas de Deux in the Park",
         "公園裡的雙人舞",
         "公园里的双人舞",
         null
       ],
       "synopsis": [
         "公園で稽古をする薫と千聖。\nそこに、小さな観客がやってくる。",
-        null,
+        "Kaoru and Chisato practice in the park.\nThere, a small audience arrives.",
         "薰與千聖在公園裡排練。\n就在這時，一位小小的觀眾來到了現場。",
         "薰和千圣在公园里排练。\n这时，一位小小的观众来到了她们身边。",
         null
       ],
       "releaseConditions": [
         "6000イベントP達成",
-        null,
+        "6000 Event Pts Cleared",
         "達成6000活動P",
         "6000活动点数加成",
         null
@@ -4660,28 +6499,28 @@
       ],
       "caption": [
         "第３話",
-        null,
+        "Chapter 3",
         "第３話",
         "第３话",
         null
       ],
       "title": [
         "見守る人たち",
-        null,
+        "Those Who Watch Over",
         "守望的人們",
         "守护着的人们",
         null
       ],
       "synopsis": [
         "稽古の合間、ハロハピ会議で一息つく薫。\nそんな薫に向け、花音がほほ笑む。",
-        null,
+        "Between practices, Kaoru takes a breather at a Hello, Happy World! meeting.\nKanon smiles at her.",
         "排練的空檔，薰在 HelloHappy會議中稍作休息。\n此時，花音對薰露出了微笑。",
         "排练间隙，薰趁着Hello Happy会议稍稍喘了口气。\n花音望着这样的薰，露出了微笑。",
         null
       ],
       "releaseConditions": [
         "15000イベントP達成",
-        null,
+        "15000 Event Pts Cleared",
         "達成15000活動P",
         "15000活动点数加成",
         null
@@ -4705,28 +6544,28 @@
       ],
       "caption": [
         "第４話",
-        null,
+        "Chapter 4",
         "第４話",
         "第４话",
         null
       ],
       "title": [
         "違う顔。違う名前。同じ心。",
-        null,
+        "New Face. New Name. Same Heart.",
         "不同面貌，不同名字，相同的心。",
         "不同的面孔。不同的名字。同样的心。",
         null
       ],
       "synopsis": [
         "かおちゃんとちーちゃん。薫と千聖。\n安定した稽古の中で、千聖が立ち止まる。",
-        null,
+        "Kao-chan and Chii-chan. Kaoru and Chisato.\nAmid their steady practice, Chisato comes to a stop.",
         "小薰與小千。薰與千聖。\n在穩定進行的排練中，千聖停下了腳步。",
         "小薰和小千。薰和千圣。\n在平稳的排练中，千圣突然停下了脚步。",
         null
       ],
       "releaseConditions": [
         "28000イベントP達成",
-        null,
+        "28000 Event Pts Cleared",
         "達成28000活動P",
         "28000活动点数加成",
         null
@@ -4750,28 +6589,28 @@
       ],
       "caption": [
         "第５話",
-        null,
+        "Chapter 5",
         "第５話",
         "第５话",
         null
       ],
       "title": [
         "沸々",
-        null,
+        "Seething",
         "沸騰",
         "渐渐沸腾",
         null
       ],
       "synopsis": [
         "ふたりきりの稽古場。ふたりきりの会話。\n秘めていた熱が、沸点を超える。",
-        null,
+        "A rehearsal room, just the two of them. A conversation, just the two of them.\nThe passion they'd kept hidden crosses its boiling point.",
         "只有兩人的排練場。只有兩人的對話。\n一直深藏心中的熱情，終於突破了沸點。",
         "只有两个人的排练场。只有两个人的对话。\n那一度深藏的热情，终于冲破了沸点。",
         null
       ],
       "releaseConditions": [
         "40000イベントP達成",
-        null,
+        "40000 Event Pts Cleared",
         "達成40000活動P",
         "40000活动点数加成",
         null
@@ -4795,28 +6634,28 @@
       ],
       "caption": [
         "エンディング",
-        null,
+        "Ending",
         "結尾",
         "终章",
         null
       ],
       "title": [
         "まだ名前のない夜明けたち",
-        null,
+        "Dawns Yet Unnamed",
         "尚未命名的黎明",
         "尚未命名的黎明",
         null
       ],
       "synopsis": [
         "そして幕は下りる。\nけれど彼女たちは。",
-        null,
+        "And so the curtain falls.\nBut as for them...",
         "然後帷幕落下。\n然而他們卻――",
         "随后，幕布落下。\n然而她们——",
         null
       ],
       "releaseConditions": [
         "55000イベントP達成",
-        null,
+        "55000 Event Pts Cleared",
         "達成55000活動P",
         "55000活动点数加成",
         null

@@ -44,7 +44,7 @@
         "title": [
           "感じる視線",
           null,
-          null,
+          "感受到的視線",
           null,
           null
         ],
@@ -93,7 +93,7 @@
         "title": [
           "エスコート免許皆伝",
           null,
-          null,
+          "Escort盡得真傳",
           null,
           null
         ],
@@ -105,28 +105,28 @@
   "gachaText": [
     "さあ、どうぞ乗っておくれ、\n子猫ちゃん。",
     null,
-    null,
+    "來，請上車吧，\n小貓咪。",
     null,
     null
   ],
   "prefix": [
     "儚いドライブへの誘い",
     null,
-    null,
+    "虛幻兜風的邀請",
     null,
     null
   ],
   "releasedAt": [
     "1785477600000",
     null,
-    null,
+    "1797058800000",
     null,
     null
   ],
   "skillName": [
     "ときめきエスコート",
     null,
-    null,
+    "心動護送",
     null,
     null
   ],

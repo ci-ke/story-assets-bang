@@ -43,7 +43,7 @@
         },
         "title": [
           "あなたの熱を包むように",
-          null,
+          "As if Wrapping Up Your Passion",
           "彷彿包覆著那份熱情",
           "像要包裹住你的热情",
           null
@@ -92,7 +92,7 @@
         },
         "title": [
           "だから私にできることを",
-          null,
+          "So Here's What I Can Do",
           "所以，做我力所能及的事",
           "所以我会做力所能及的事",
           null
@@ -104,28 +104,28 @@
   "costumeId": 2353,
   "gachaText": [
     "それって運命だけじゃ\nないと思うな",
-    "I don't think this is just about fate",
+    "I don't think that's just fate, you know.",
     "我覺得，那不只是命運而已",
     "我觉得那不只是\n命运的安排哦",
     null
   ],
   "prefix": [
     "ほほえむ体温",
-    "The Warmth in Her Smile",
+    "A Smiling Warmth",
     "微笑的溫度",
     "微笑的温度",
     null
   ],
   "releasedAt": [
     "1775800800000",
-    null,
+    "1797037200000",
     "1789196400000",
     "1792990800000",
     null
   ],
   "skillName": [
     "あたたかなそよ風",
-    "A Gentle, Pleasant Breeze",
+    "A Warm, Gentle Breeze",
     "溫暖的微風",
     "温暖的微风",
     null
