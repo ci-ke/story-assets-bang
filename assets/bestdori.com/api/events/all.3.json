@@ -8611,7 +8611,7 @@
       "これからも迎える朝は",
       "These Mornings That will Continue to Come",
       "今後迎來的每一個清晨",
-      null,
+      "此后亦将迎来的清晨",
       null
     ],
     "assetBundleName": "popipa_wedding_2026",
@@ -8620,14 +8620,14 @@
       "1780207200000",
       null,
       "1792911600000",
-      null,
+      "1797224400000",
       null
     ],
     "endAt": [
       "1780919999000",
       null,
       "1793451599000",
-      null,
+      "1797951599000",
       null
     ]
   },

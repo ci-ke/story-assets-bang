@@ -45,7 +45,7 @@
           "大人になりたい！　前編",
           null,
           "好想快點長大！　前篇",
-          null,
+          "好想变成大人！前篇",
           null
         ],
         "characterId": 24
@@ -94,7 +94,7 @@
           "大人になりたい！　後編",
           null,
           "好想快點長大！　後篇",
-          null,
+          "好想变成大人！后篇",
           null
         ],
         "characterId": 24
@@ -106,28 +106,28 @@
     "あこが大人になったら……？",
     null,
     "如果亞子長大以後……？",
-    null,
+    "等亚子长大了……？",
     null
   ],
   "prefix": [
     "NEAR FUTURE",
     null,
     "NEAR FUTURE",
-    null,
+    "NEAR FUTURE",
     null
   ],
   "releasedAt": [
     "1780207200000",
     null,
     "1792825200000",
-    null,
+    "1797224400000",
     null
   ],
   "skillName": [
     "立派なレディの心得",
     null,
     "成為出色淑女的心得",
-    null,
+    "优秀淑女的修养",
     null
   ],
   "skillId": 77,
