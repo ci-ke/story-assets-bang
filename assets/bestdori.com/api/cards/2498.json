@@ -44,7 +44,7 @@
         "title": [
           "旅の備えは誰のため",
           null,
-          null,
+          "旅行準備是為了誰",
           null,
           null
         ],
@@ -93,7 +93,7 @@
         "title": [
           "だってあいつは無敵の",
           null,
-          null,
+          "因為那傢伙是無敵的",
           null,
           null
         ],
@@ -105,28 +105,28 @@
   "gachaText": [
     "お前が転んだら、\nRASはなくなんのかよ？",
     null,
-    null,
+    "要是你倒下了，\nRAS就會沒了嗎？",
     null,
     null
   ],
   "prefix": [
     "やってやろうぜ",
     null,
-    null,
+    "來幹一場吧",
     null,
     null
   ],
   "releasedAt": [
     "1786428000000",
     null,
-    null,
+    "1797750000000",
     null,
     null
   ],
   "skillName": [
     "響かせろシンガポール！",
     null,
-    null,
+    "響徹吧新加坡！",
     null,
     null
   ],

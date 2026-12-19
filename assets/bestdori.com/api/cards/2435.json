@@ -43,7 +43,7 @@
         },
         "title": [
           "飛んで火にいる",
-          null,
+          "A Moth to the Flame",
           "飛蛾撲火",
           "飞蛾扑火",
           null
@@ -92,7 +92,7 @@
         },
         "title": [
           "それぞれの『らしさ』",
-          null,
+          "True to Ourselves",
           "各自的『風格』",
           "各自的『本色』",
           null
@@ -104,28 +104,28 @@
   "costumeId": 2354,
   "gachaText": [
     "なんか、ひまりって\nやっぱりリーダーだね",
-    "In the end, Himari really is our leader, huh?",
+    "You really are our leader, Himari.",
     "總覺得，緋瑪麗\n果然很有隊長的樣子呢",
     "总觉得，绯玛丽\n不愧是队长呢",
     null
   ],
   "prefix": [
     "小指を交わして",
-    "Our Pinkies, Intertwined",
+    "Locking Pinkies",
     "勾起小指",
     "勾指起誓",
     null
   ],
   "releasedAt": [
     "1776664800000",
-    null,
+    "1797728400000",
     "1789974000000",
     "1793854800000",
     null
   ],
   "skillName": [
     "温かな小指",
-    "Warm Little Fingers",
+    "A Warm Pinky",
     "溫暖的小指",
     "温暖的小指",
     null

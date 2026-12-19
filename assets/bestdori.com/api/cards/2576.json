@@ -1,0 +1,456 @@
+{
+  "characterId": 5,
+  "rarity": 5,
+  "attribute": "cool",
+  "levelLimit": 50,
+  "resourceSetName": "res005095",
+  "sdResourceName": "sd005095",
+  "episodes": {
+    "entries": [
+      {
+        "episodeId": 3957,
+        "episodeType": "standard",
+        "situationId": 2576,
+        "scenarioId": "episode2576",
+        "appendPerformance": 250,
+        "appendTechnique": 250,
+        "appendVisual": 250,
+        "releaseLevel": 1,
+        "costs": {
+          "entries": [
+            {
+              "resourceId": 2,
+              "resourceType": "item",
+              "quantity": 500,
+              "lbBonus": 1
+            },
+            {
+              "resourceId": 6,
+              "resourceType": "item",
+              "quantity": 300,
+              "lbBonus": 1
+            }
+          ]
+        },
+        "rewards": {
+          "entries": [
+            {
+              "resourceType": "star",
+              "quantity": 25,
+              "lbBonus": 1
+            }
+          ]
+        },
+        "title": [
+          "５人なら寒さだって",
+          null,
+          null,
+          null,
+          null
+        ],
+        "characterId": 5
+      },
+      {
+        "episodeId": 3958,
+        "episodeType": "memorial",
+        "situationId": 2576,
+        "scenarioId": "memorial2576",
+        "appendPerformance": 600,
+        "appendTechnique": 600,
+        "appendVisual": 600,
+        "releaseLevel": 60,
+        "costs": {
+          "entries": [
+            {
+              "resourceId": 2,
+              "resourceType": "item",
+              "quantity": 2400,
+              "lbBonus": 1
+            },
+            {
+              "resourceId": 6,
+              "resourceType": "item",
+              "quantity": 1600,
+              "lbBonus": 1
+            },
+            {
+              "resourceId": 10,
+              "resourceType": "item",
+              "quantity": 400,
+              "lbBonus": 1
+            }
+          ]
+        },
+        "rewards": {
+          "entries": [
+            {
+              "resourceType": "star",
+              "quantity": 50,
+              "lbBonus": 1
+            }
+          ]
+        },
+        "title": [
+          "決意と共に",
+          null,
+          null,
+          null,
+          null
+        ],
+        "characterId": 5
+      }
+    ]
+  },
+  "costumeId": 2495,
+  "gachaText": [
+    "（うん……\nやっぱりいいな、こういうの）",
+    null,
+    null,
+    null,
+    null
+  ],
+  "prefix": [
+    "５人で１つ",
+    null,
+    null,
+    null,
+    null
+  ],
+  "releasedAt": [
+    "1797746400000",
+    null,
+    null,
+    null,
+    null
+  ],
+  "skillName": [
+    "私たちのつながり",
+    null,
+    null,
+    null,
+    null
+  ],
+  "skillId": 67,
+  "source": null,
+  "type": "special",
+  "stat": {
+    "1": {
+      "performance": 3863,
+      "technique": 3905,
+      "visual": 3027
+    },
+    "2": {
+      "performance": 3903,
+      "technique": 3945,
+      "visual": 3058
+    },
+    "3": {
+      "performance": 3944,
+      "technique": 3987,
+      "visual": 3090
+    },
+    "4": {
+      "performance": 3987,
+      "technique": 4030,
+      "visual": 3124
+    },
+    "5": {
+      "performance": 4032,
+      "technique": 4075,
+      "visual": 3159
+    },
+    "6": {
+      "performance": 4078,
+      "technique": 4122,
+      "visual": 3195
+    },
+    "7": {
+      "performance": 4126,
+      "technique": 4170,
+      "visual": 3232
+    },
+    "8": {
+      "performance": 4175,
+      "technique": 4220,
+      "visual": 3271
+    },
+    "9": {
+      "performance": 4226,
+      "technique": 4272,
+      "visual": 3311
+    },
+    "10": {
+      "performance": 4279,
+      "technique": 4325,
+      "visual": 3352
+    },
+    "11": {
+      "performance": 4333,
+      "technique": 4380,
+      "visual": 3394
+    },
+    "12": {
+      "performance": 4389,
+      "technique": 4436,
+      "visual": 3438
+    },
+    "13": {
+      "performance": 4446,
+      "technique": 4494,
+      "visual": 3483
+    },
+    "14": {
+      "performance": 4505,
+      "technique": 4554,
+      "visual": 3529
+    },
+    "15": {
+      "performance": 4566,
+      "technique": 4615,
+      "visual": 3576
+    },
+    "16": {
+      "performance": 4628,
+      "technique": 4678,
+      "visual": 3625
+    },
+    "17": {
+      "performance": 4692,
+      "technique": 4742,
+      "visual": 3675
+    },
+    "18": {
+      "performance": 4757,
+      "technique": 4808,
+      "visual": 3726
+    },
+    "19": {
+      "performance": 4824,
+      "technique": 4876,
+      "visual": 3778
+    },
+    "20": {
+      "performance": 4892,
+      "technique": 4945,
+      "visual": 3832
+    },
+    "21": {
+      "performance": 4962,
+      "technique": 5016,
+      "visual": 3887
+    },
+    "22": {
+      "performance": 5034,
+      "technique": 5088,
+      "visual": 3943
+    },
+    "23": {
+      "performance": 5107,
+      "technique": 5162,
+      "visual": 4000
+    },
+    "24": {
+      "performance": 5182,
+      "technique": 5238,
+      "visual": 4059
+    },
+    "25": {
+      "performance": 5258,
+      "technique": 5315,
+      "visual": 4119
+    },
+    "26": {
+      "performance": 5336,
+      "technique": 5394,
+      "visual": 4180
+    },
+    "27": {
+      "performance": 5416,
+      "technique": 5475,
+      "visual": 4242
+    },
+    "28": {
+      "performance": 5497,
+      "technique": 5557,
+      "visual": 4306
+    },
+    "29": {
+      "performance": 5580,
+      "technique": 5641,
+      "visual": 4371
+    },
+    "30": {
+      "performance": 5664,
+      "technique": 5726,
+      "visual": 4437
+    },
+    "31": {
+      "performance": 5750,
+      "technique": 5813,
+      "visual": 4504
+    },
+    "32": {
+      "performance": 5838,
+      "technique": 5902,
+      "visual": 4573
+    },
+    "33": {
+      "performance": 5927,
+      "technique": 5992,
+      "visual": 4643
+    },
+    "34": {
+      "performance": 6018,
+      "technique": 6084,
+      "visual": 4714
+    },
+    "35": {
+      "performance": 6110,
+      "technique": 6177,
+      "visual": 4786
+    },
+    "36": {
+      "performance": 6204,
+      "technique": 6272,
+      "visual": 4860
+    },
+    "37": {
+      "performance": 6300,
+      "technique": 6369,
+      "visual": 4935
+    },
+    "38": {
+      "performance": 6397,
+      "technique": 6467,
+      "visual": 5011
+    },
+    "39": {
+      "performance": 6496,
+      "technique": 6567,
+      "visual": 5088
+    },
+    "40": {
+      "performance": 6596,
+      "technique": 6668,
+      "visual": 5167
+    },
+    "41": {
+      "performance": 6698,
+      "technique": 6771,
+      "visual": 5247
+    },
+    "42": {
+      "performance": 6802,
+      "technique": 6876,
+      "visual": 5328
+    },
+    "43": {
+      "performance": 6907,
+      "technique": 6982,
+      "visual": 5410
+    },
+    "44": {
+      "performance": 7014,
+      "technique": 7090,
+      "visual": 5494
+    },
+    "45": {
+      "performance": 7122,
+      "technique": 7199,
+      "visual": 5579
+    },
+    "46": {
+      "performance": 7232,
+      "technique": 7310,
+      "visual": 5665
+    },
+    "47": {
+      "performance": 7343,
+      "technique": 7423,
+      "visual": 5752
+    },
+    "48": {
+      "performance": 7456,
+      "technique": 7537,
+      "visual": 5841
+    },
+    "49": {
+      "performance": 7571,
+      "technique": 7653,
+      "visual": 5931
+    },
+    "50": {
+      "performance": 7687,
+      "technique": 7771,
+      "visual": 6022
+    },
+    "51": {
+      "performance": 7899,
+      "technique": 7985,
+      "visual": 6188
+    },
+    "52": {
+      "performance": 8149,
+      "technique": 8237,
+      "visual": 6384
+    },
+    "53": {
+      "performance": 8437,
+      "technique": 8528,
+      "visual": 6609
+    },
+    "54": {
+      "performance": 8763,
+      "technique": 8857,
+      "visual": 6864
+    },
+    "55": {
+      "performance": 9127,
+      "technique": 9224,
+      "visual": 7149
+    },
+    "56": {
+      "performance": 9528,
+      "technique": 9630,
+      "visual": 7463
+    },
+    "57": {
+      "performance": 9967,
+      "technique": 10074,
+      "visual": 7807
+    },
+    "58": {
+      "performance": 10444,
+      "technique": 10556,
+      "visual": 8181
+    },
+    "59": {
+      "performance": 10959,
+      "technique": 11077,
+      "visual": 8585
+    },
+    "60": {
+      "performance": 11512,
+      "technique": 11636,
+      "visual": 9018
+    },
+    "episodes": [
+      {
+        "performance": 250,
+        "technique": 250,
+        "visual": 250
+      },
+      {
+        "performance": 600,
+        "technique": 600,
+        "visual": 600
+      }
+    ],
+    "training": {
+      "levelLimit": 10,
+      "performance": 400,
+      "technique": 400,
+      "visual": 400
+    }
+  }
+}

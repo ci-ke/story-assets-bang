@@ -44,7 +44,7 @@
         "title": [
           "Let's packing！",
           null,
-          null,
+          "Let's packing！",
           null,
           null
         ],
@@ -93,7 +93,7 @@
         "title": [
           "きっとここが世界で一番",
           null,
-          null,
+          "這裡一定是世界上最",
           null,
           null
         ],
@@ -105,28 +105,28 @@
   "gachaText": [
     "でもチリクラブ、\n本当に美味しかったです～！",
     null,
-    null,
+    "不過辣椒螃蟹，\n真的很好吃～！",
     null,
     null
   ],
   "prefix": [
     "魅惑のエスニック",
     null,
-    null,
+    "魅惑的異國風情",
     null,
     null
   ],
   "releasedAt": [
     "1786428000000",
     null,
-    null,
+    "1797750000000",
     null,
     null
   ],
   "skillName": [
     "腹が減ってはライブはできぬ",
     null,
-    null,
+    "肚子餓了就無法進行 LIVE",
     null,
     null
   ],

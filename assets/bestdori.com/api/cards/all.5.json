@@ -110753,14 +110753,14 @@
     "resourceSetName": "res006090",
     "prefix": [
       "小指を交わして",
-      "Our Pinkies, Intertwined",
+      "Locking Pinkies",
       "勾起小指",
       "勾指起誓",
       null
     ],
     "releasedAt": [
       "1776664800000",
-      null,
+      "1797728400000",
       "1789974000000",
       "1793854800000",
       null
@@ -110806,14 +110806,14 @@
     "resourceSetName": "res008083",
     "prefix": [
       "夕暮れ時の約束",
-      "Our Promise, At Sunset",
+      "A Promise at Dusk",
       "黃昏時分的約定",
       "傍晚时的约定",
       null
     ],
     "releasedAt": [
       "1776664800000",
-      null,
+      "1797728400000",
       "1789974000000",
       "1793854800000",
       null
@@ -110859,14 +110859,14 @@
     "resourceSetName": "res009081",
     "prefix": [
       "鮮やかな手さばき",
-      "The Skills of an Experienced Master",
+      "Deft Handiwork",
       "俐落的手法",
       "利落的手法",
       null
     ],
     "releasedAt": [
       "1776664800000",
-      null,
+      "1797728400000",
       "1789974000000",
       "1793854800000",
       null
@@ -110900,14 +110900,14 @@
     "resourceSetName": "res010084",
     "prefix": [
       "爽風マリンスタイル",
-      "Refreshing Marine Style",
+      "Breezy Marine Style",
       "清爽海洋風",
       "清爽水手风",
       null
     ],
     "releasedAt": [
       "1776664800000",
-      null,
+      "1797728400000",
       "1789974000000",
       "1793854800000",
       null
@@ -110935,14 +110935,14 @@
     "resourceSetName": "res007081",
     "prefix": [
       "真剣なダメ出し？",
-      "A Legitimate Critique?",
+      "A Serious Critique?",
       "認真的指正？",
       "认真的指正？",
       null
     ],
     "releasedAt": [
       "1776664800000",
-      null,
+      "1797728400000",
       "1789974000000",
       "1793854800000",
       null
@@ -113763,14 +113763,14 @@
     "prefix": [
       "やってやろうぜ",
       null,
-      null,
+      "來幹一場吧",
       null,
       null
     ],
     "releasedAt": [
       "1786428000000",
       null,
-      null,
+      "1797750000000",
       null,
       null
     ],
@@ -113816,14 +113816,14 @@
     "prefix": [
       "一番近くて遠いひと",
       null,
-      null,
+      "最近卻也最遙遠的人",
       null,
       null
     ],
     "releasedAt": [
       "1786428000000",
       null,
-      null,
+      "1797750000000",
       null,
       null
     ],
@@ -113869,14 +113869,14 @@
     "prefix": [
       "Don't wake up！",
       null,
-      null,
+      "Don't wake up！",
       null,
       null
     ],
     "releasedAt": [
       "1786428000000",
       null,
-      null,
+      "1797750000000",
       null,
       null
     ],
@@ -113910,14 +113910,14 @@
     "prefix": [
       "乙女のひみつルーム",
       null,
-      null,
+      "少女的祕密房間",
       null,
       null
     ],
     "releasedAt": [
       "1786428000000",
       null,
-      null,
+      "1797750000000",
       null,
       null
     ],
@@ -113945,14 +113945,14 @@
     "prefix": [
       "魅惑のエスニック",
       null,
-      null,
+      "魅惑的異國風情",
       null,
       null
     ],
     "releasedAt": [
       "1786428000000",
       null,
-      null,
+      "1797750000000",
       null,
       null
     ],
@@ -117417,6 +117417,241 @@
         "performance": 11683,
         "technique": 9613,
         "visual": 9044
+      },
+      "episodes": [
+        {
+          "performance": 250,
+          "technique": 250,
+          "visual": 250
+        },
+        {
+          "performance": 600,
+          "technique": 600,
+          "visual": 600
+        }
+      ],
+      "training": {
+        "levelLimit": 10,
+        "performance": 400,
+        "technique": 400,
+        "visual": 400
+      }
+    }
+  },
+  "2576": {
+    "characterId": 5,
+    "rarity": 5,
+    "attribute": "cool",
+    "levelLimit": 50,
+    "resourceSetName": "res005095",
+    "prefix": [
+      "５人で１つ",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1797746400000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 67,
+    "type": "special",
+    "stat": {
+      "1": {
+        "performance": 3863,
+        "technique": 3905,
+        "visual": 3027
+      },
+      "60": {
+        "performance": 11512,
+        "technique": 11636,
+        "visual": 9018
+      },
+      "episodes": [
+        {
+          "performance": 250,
+          "technique": 250,
+          "visual": 250
+        },
+        {
+          "performance": 600,
+          "technique": 600,
+          "visual": 600
+        }
+      ],
+      "training": {
+        "levelLimit": 10,
+        "performance": 400,
+        "technique": 400,
+        "visual": 400
+      }
+    }
+  },
+  "2577": {
+    "characterId": 4,
+    "rarity": 5,
+    "attribute": "cool",
+    "levelLimit": 50,
+    "resourceSetName": "res004083",
+    "prefix": [
+      "夕陽にきらめくお守り",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1797746400000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 85,
+    "type": "special",
+    "stat": {
+      "1": {
+        "performance": 3069,
+        "technique": 3927,
+        "visual": 3694
+      },
+      "60": {
+        "performance": 9146,
+        "technique": 11701,
+        "visual": 11008
+      },
+      "episodes": [
+        {
+          "performance": 250,
+          "technique": 250,
+          "visual": 250
+        },
+        {
+          "performance": 600,
+          "technique": 600,
+          "visual": 600
+        }
+      ],
+      "training": {
+        "levelLimit": 10,
+        "performance": 400,
+        "technique": 400,
+        "visual": 400
+      }
+    }
+  },
+  "2578": {
+    "characterId": 1,
+    "rarity": 3,
+    "attribute": "happy",
+    "levelLimit": 40,
+    "resourceSetName": "res001104",
+    "prefix": [
+      "絵馬に懸ける想い",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1797746400000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 6,
+    "type": "event",
+    "stat": {
+      "1": {
+        "performance": 3560,
+        "technique": 2774,
+        "visual": 3172
+      },
+      "50": {
+        "performance": 10750,
+        "technique": 8377,
+        "visual": 9578
+      },
+      "training": {
+        "levelLimit": 10,
+        "performance": 300,
+        "technique": 300,
+        "visual": 300
+      }
+    }
+  },
+  "2579": {
+    "characterId": 2,
+    "rarity": 2,
+    "attribute": "pure",
+    "levelLimit": 30,
+    "resourceSetName": "res002085",
+    "prefix": [
+      "スターリィナイト",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1797746400000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 8,
+    "type": "event",
+    "stat": {
+      "1": {
+        "performance": 2106,
+        "technique": 1962,
+        "visual": 2538
+      },
+      "30": {
+        "performance": 5243,
+        "technique": 4885,
+        "visual": 6317
+      }
+    }
+  },
+  "2580": {
+    "characterId": 3,
+    "rarity": 4,
+    "attribute": "cool",
+    "levelLimit": 50,
+    "resourceSetName": "res003083",
+    "prefix": [
+      "お菓子の楽園",
+      null,
+      null,
+      null,
+      null
+    ],
+    "releasedAt": [
+      "1797746400000",
+      null,
+      null,
+      null,
+      null
+    ],
+    "skillId": 18,
+    "type": "special",
+    "stat": {
+      "1": {
+        "performance": 3044,
+        "technique": 3105,
+        "visual": 4032
+      },
+      "60": {
+        "performance": 9071,
+        "technique": 9253,
+        "visual": 12014
       },
       "episodes": [
         {

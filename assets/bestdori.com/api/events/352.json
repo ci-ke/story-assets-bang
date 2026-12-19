@@ -1,0 +1,6718 @@
+{
+  "eventType": "live_try",
+  "eventName": [
+    "Stars in my heart",
+    null,
+    null,
+    null,
+    null
+  ],
+  "assetBundleName": "stars_in_my_heart",
+  "bannerAssetBundleName": "banner_event352",
+  "startAt": [
+    "1797746400000",
+    null,
+    null,
+    null,
+    null
+  ],
+  "endAt": [
+    "1798545599000",
+    null,
+    null,
+    null,
+    null
+  ],
+  "enableFlag": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "publicStartAt": [
+    "1797746400000",
+    null,
+    null,
+    null,
+    null
+  ],
+  "publicEndAt": [
+    "1798696799000",
+    null,
+    null,
+    null,
+    null
+  ],
+  "distributionStartAt": [
+    "1798596000000",
+    null,
+    null,
+    null,
+    null
+  ],
+  "distributionEndAt": [
+    "1799852400000",
+    null,
+    null,
+    null,
+    null
+  ],
+  "bgmAssetBundleName": "musicscore/836",
+  "bgmFileName": "bgm836_chorus",
+  "aggregateEndAt": [
+    "1798547399000",
+    null,
+    null,
+    null,
+    null
+  ],
+  "exchangeEndAt": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "pointRewards": [
+    [
+      {
+        "id": 22410,
+        "eventId": 352,
+        "point": "1000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 22411,
+        "eventId": 352,
+        "point": "2000",
+        "rewardType": "coin",
+        "rewardQuantity": 3000,
+        "recommendFlg": false
+      },
+      {
+        "id": 22412,
+        "eventId": 352,
+        "point": "3000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 22413,
+        "eventId": 352,
+        "point": "4000",
+        "rewardType": "item",
+        "rewardId": 2,
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 22414,
+        "eventId": 352,
+        "point": "5000",
+        "rewardType": "coin",
+        "rewardQuantity": 3000,
+        "recommendFlg": false
+      },
+      {
+        "id": 22415,
+        "eventId": 352,
+        "point": "6500",
+        "rewardType": "item",
+        "rewardId": 6,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 22416,
+        "eventId": 352,
+        "point": "8000",
+        "rewardType": "practice_ticket",
+        "rewardId": 5,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 22417,
+        "eventId": 352,
+        "point": "10000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 22418,
+        "eventId": 352,
+        "point": "12000",
+        "rewardType": "item",
+        "rewardId": 10,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 22419,
+        "eventId": 352,
+        "point": "15000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 22420,
+        "eventId": 352,
+        "point": "18000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 22421,
+        "eventId": 352,
+        "point": "21000",
+        "rewardType": "practice_ticket",
+        "rewardId": 5,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 22422,
+        "eventId": 352,
+        "point": "24000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 22423,
+        "eventId": 352,
+        "point": "27000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 22424,
+        "eventId": 352,
+        "point": "30000",
+        "rewardType": "situation",
+        "rewardId": 2579,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 22425,
+        "eventId": 352,
+        "point": "35000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 22426,
+        "eventId": 352,
+        "point": "40000",
+        "rewardType": "coin",
+        "rewardQuantity": 5000,
+        "recommendFlg": false
+      },
+      {
+        "id": 22427,
+        "eventId": 352,
+        "point": "45000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 22428,
+        "eventId": 352,
+        "point": "50000",
+        "rewardType": "stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 22429,
+        "eventId": 352,
+        "point": "55000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 22430,
+        "eventId": 352,
+        "point": "60000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 22431,
+        "eventId": 352,
+        "point": "65000",
+        "rewardType": "coin",
+        "rewardQuantity": 10000,
+        "recommendFlg": false
+      },
+      {
+        "id": 22432,
+        "eventId": 352,
+        "point": "70000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 22433,
+        "eventId": 352,
+        "point": "75000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 22434,
+        "eventId": 352,
+        "point": "80000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 22435,
+        "eventId": 352,
+        "point": "85000",
+        "rewardType": "item",
+        "rewardId": 2,
+        "rewardQuantity": 400,
+        "recommendFlg": false
+      },
+      {
+        "id": 22436,
+        "eventId": 352,
+        "point": "90000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 22437,
+        "eventId": 352,
+        "point": "100000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 22438,
+        "eventId": 352,
+        "point": "110000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 22439,
+        "eventId": 352,
+        "point": "120000",
+        "rewardType": "item",
+        "rewardId": 6,
+        "rewardQuantity": 150,
+        "recommendFlg": false
+      },
+      {
+        "id": 22440,
+        "eventId": 352,
+        "point": "130000",
+        "rewardType": "coin",
+        "rewardQuantity": 30000,
+        "recommendFlg": false
+      },
+      {
+        "id": 22441,
+        "eventId": 352,
+        "point": "140000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 22442,
+        "eventId": 352,
+        "point": "150000",
+        "rewardType": "situation",
+        "rewardId": 2578,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 22443,
+        "eventId": 352,
+        "point": "160000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 22444,
+        "eventId": 352,
+        "point": "170000",
+        "rewardType": "item",
+        "rewardId": 10,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 22445,
+        "eventId": 352,
+        "point": "180000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 22446,
+        "eventId": 352,
+        "point": "190000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 22447,
+        "eventId": 352,
+        "point": "200000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 22448,
+        "eventId": 352,
+        "point": "210000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 22449,
+        "eventId": 352,
+        "point": "220000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 22450,
+        "eventId": 352,
+        "point": "230000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 22451,
+        "eventId": 352,
+        "point": "240000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 22452,
+        "eventId": 352,
+        "point": "250000",
+        "rewardType": "practice_ticket",
+        "rewardId": 9,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 22453,
+        "eventId": 352,
+        "point": "260000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 22454,
+        "eventId": 352,
+        "point": "270000",
+        "rewardType": "item",
+        "rewardId": 2,
+        "rewardQuantity": 400,
+        "recommendFlg": false
+      },
+      {
+        "id": 22455,
+        "eventId": 352,
+        "point": "280000",
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 22456,
+        "eventId": 352,
+        "point": "290000",
+        "rewardType": "item",
+        "rewardId": 6,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 22457,
+        "eventId": 352,
+        "point": "300000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 22458,
+        "eventId": 352,
+        "point": "310000",
+        "rewardType": "item",
+        "rewardId": 10,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 22459,
+        "eventId": 352,
+        "point": "320000",
+        "rewardType": "practice_ticket",
+        "rewardId": 3,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 22460,
+        "eventId": 352,
+        "point": "330000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 22461,
+        "eventId": 352,
+        "point": "340000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 22462,
+        "eventId": 352,
+        "point": "350000",
+        "rewardType": "coin",
+        "rewardQuantity": 50000,
+        "recommendFlg": false
+      },
+      {
+        "id": 22463,
+        "eventId": 352,
+        "point": "360000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 22464,
+        "eventId": 352,
+        "point": "370000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 22465,
+        "eventId": 352,
+        "point": "380000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 22466,
+        "eventId": 352,
+        "point": "390000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 22467,
+        "eventId": 352,
+        "point": "400000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 22468,
+        "eventId": 352,
+        "point": "420000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 22469,
+        "eventId": 352,
+        "point": "450000",
+        "rewardType": "coin",
+        "rewardQuantity": 100000,
+        "recommendFlg": false
+      },
+      {
+        "id": 22470,
+        "eventId": 352,
+        "point": "500000",
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 22471,
+        "eventId": 352,
+        "point": "550000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 22472,
+        "eventId": 352,
+        "point": "625000",
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 22473,
+        "eventId": 352,
+        "point": "750000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 22474,
+        "eventId": 352,
+        "point": "875000",
+        "rewardType": "coin",
+        "rewardQuantity": 100000,
+        "recommendFlg": false
+      },
+      {
+        "id": 22475,
+        "eventId": 352,
+        "point": "1000000",
+        "rewardType": "item",
+        "rewardId": 10,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 22476,
+        "eventId": 352,
+        "point": "1125000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 22477,
+        "eventId": 352,
+        "point": "1250000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 22478,
+        "eventId": 352,
+        "point": "1375000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 22479,
+        "eventId": 352,
+        "point": "1500000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      }
+    ],
+    null,
+    null,
+    null,
+    null
+  ],
+  "rankingRewards": [
+    [
+      {
+        "id": 38019,
+        "eventId": 352,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "degree",
+        "rewardId": 10447,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38020,
+        "eventId": 352,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38021,
+        "eventId": 352,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38022,
+        "eventId": 352,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38023,
+        "eventId": 352,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 38024,
+        "eventId": 352,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38025,
+        "eventId": 352,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "degree",
+        "rewardId": 10448,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38026,
+        "eventId": 352,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38027,
+        "eventId": 352,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38028,
+        "eventId": 352,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38029,
+        "eventId": 352,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 38030,
+        "eventId": 352,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38031,
+        "eventId": 352,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "degree",
+        "rewardId": 10449,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38032,
+        "eventId": 352,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38033,
+        "eventId": 352,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38034,
+        "eventId": 352,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38035,
+        "eventId": 352,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 38036,
+        "eventId": 352,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38037,
+        "eventId": 352,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "degree",
+        "rewardId": 10450,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38038,
+        "eventId": 352,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38039,
+        "eventId": 352,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38040,
+        "eventId": 352,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38041,
+        "eventId": 352,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 38042,
+        "eventId": 352,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38043,
+        "eventId": 352,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "degree",
+        "rewardId": 10451,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38044,
+        "eventId": 352,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38045,
+        "eventId": 352,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38046,
+        "eventId": 352,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38047,
+        "eventId": 352,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 38048,
+        "eventId": 352,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38049,
+        "eventId": 352,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "degree",
+        "rewardId": 10452,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38050,
+        "eventId": 352,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38051,
+        "eventId": 352,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38052,
+        "eventId": 352,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38053,
+        "eventId": 352,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 38054,
+        "eventId": 352,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38055,
+        "eventId": 352,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "degree",
+        "rewardId": 10453,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38056,
+        "eventId": 352,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38057,
+        "eventId": 352,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38058,
+        "eventId": 352,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38059,
+        "eventId": 352,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 38060,
+        "eventId": 352,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38061,
+        "eventId": 352,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "degree",
+        "rewardId": 10454,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38062,
+        "eventId": 352,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38063,
+        "eventId": 352,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38064,
+        "eventId": 352,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38065,
+        "eventId": 352,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 38066,
+        "eventId": 352,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38067,
+        "eventId": 352,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "degree",
+        "rewardId": 10455,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38068,
+        "eventId": 352,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38069,
+        "eventId": 352,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38070,
+        "eventId": 352,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38071,
+        "eventId": 352,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 38072,
+        "eventId": 352,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38073,
+        "eventId": 352,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "degree",
+        "rewardId": 10456,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38074,
+        "eventId": 352,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38075,
+        "eventId": 352,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38076,
+        "eventId": 352,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38077,
+        "eventId": 352,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 38078,
+        "eventId": 352,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38079,
+        "eventId": 352,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "degree",
+        "rewardId": 10457,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38080,
+        "eventId": 352,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38081,
+        "eventId": 352,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38082,
+        "eventId": 352,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38083,
+        "eventId": 352,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 38084,
+        "eventId": 352,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38085,
+        "eventId": 352,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "degree",
+        "rewardId": 10458,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38086,
+        "eventId": 352,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38087,
+        "eventId": 352,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38088,
+        "eventId": 352,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38089,
+        "eventId": 352,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 38090,
+        "eventId": 352,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38091,
+        "eventId": 352,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "degree",
+        "rewardId": 10459,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38092,
+        "eventId": 352,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38093,
+        "eventId": 352,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38094,
+        "eventId": 352,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38095,
+        "eventId": 352,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 38096,
+        "eventId": 352,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38097,
+        "eventId": 352,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "degree",
+        "rewardId": 10460,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38098,
+        "eventId": 352,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "voice_stamp",
+        "rewardId": 632,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38099,
+        "eventId": 352,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38100,
+        "eventId": 352,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38101,
+        "eventId": 352,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 38102,
+        "eventId": 352,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38103,
+        "eventId": 352,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "degree",
+        "rewardId": 10461,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38104,
+        "eventId": 352,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 38105,
+        "eventId": 352,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38106,
+        "eventId": 352,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 38107,
+        "eventId": 352,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 38108,
+        "eventId": 352,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "degree",
+        "rewardId": 10462,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38109,
+        "eventId": 352,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38110,
+        "eventId": 352,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 6,
+        "recommendFlg": false
+      },
+      {
+        "id": 38111,
+        "eventId": 352,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 38112,
+        "eventId": 352,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "star",
+        "rewardQuantity": 250,
+        "recommendFlg": false
+      },
+      {
+        "id": 38113,
+        "eventId": 352,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "degree",
+        "rewardId": 10463,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38114,
+        "eventId": 352,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38115,
+        "eventId": 352,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 6,
+        "recommendFlg": false
+      },
+      {
+        "id": 38116,
+        "eventId": 352,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 38117,
+        "eventId": 352,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "star",
+        "rewardQuantity": 250,
+        "recommendFlg": false
+      },
+      {
+        "id": 38118,
+        "eventId": 352,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "degree",
+        "rewardId": 10464,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38119,
+        "eventId": 352,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38120,
+        "eventId": 352,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 6,
+        "recommendFlg": false
+      },
+      {
+        "id": 38121,
+        "eventId": 352,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 38122,
+        "eventId": 352,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "star",
+        "rewardQuantity": 250,
+        "recommendFlg": false
+      },
+      {
+        "id": 38123,
+        "eventId": 352,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "degree",
+        "rewardId": 10465,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38124,
+        "eventId": 352,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 38125,
+        "eventId": 352,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 6,
+        "recommendFlg": false
+      },
+      {
+        "id": 38126,
+        "eventId": 352,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 38127,
+        "eventId": 352,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "star",
+        "rewardQuantity": 250,
+        "recommendFlg": false
+      },
+      {
+        "id": 38128,
+        "eventId": 352,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "rewardType": "degree",
+        "rewardId": 10466,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38129,
+        "eventId": 352,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 38130,
+        "eventId": 352,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 38131,
+        "eventId": 352,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 38132,
+        "eventId": 352,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "rewardType": "star",
+        "rewardQuantity": 250,
+        "recommendFlg": false
+      },
+      {
+        "id": 38133,
+        "eventId": 352,
+        "fromRank": 20001,
+        "toRank": 30000,
+        "rewardType": "degree",
+        "rewardId": 10467,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38134,
+        "eventId": 352,
+        "fromRank": 20001,
+        "toRank": 30000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 38135,
+        "eventId": 352,
+        "fromRank": 20001,
+        "toRank": 30000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 38136,
+        "eventId": 352,
+        "fromRank": 20001,
+        "toRank": 30000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 38137,
+        "eventId": 352,
+        "fromRank": 20001,
+        "toRank": 30000,
+        "rewardType": "star",
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 38138,
+        "eventId": 352,
+        "fromRank": 30001,
+        "toRank": 40000,
+        "rewardType": "degree",
+        "rewardId": 10468,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38139,
+        "eventId": 352,
+        "fromRank": 30001,
+        "toRank": 40000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 38140,
+        "eventId": 352,
+        "fromRank": 30001,
+        "toRank": 40000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 38141,
+        "eventId": 352,
+        "fromRank": 30001,
+        "toRank": 40000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 38142,
+        "eventId": 352,
+        "fromRank": 30001,
+        "toRank": 40000,
+        "rewardType": "star",
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 38143,
+        "eventId": 352,
+        "fromRank": 40001,
+        "toRank": 50000,
+        "rewardType": "degree",
+        "rewardId": 10469,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38144,
+        "eventId": 352,
+        "fromRank": 40001,
+        "toRank": 50000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 38145,
+        "eventId": 352,
+        "fromRank": 40001,
+        "toRank": 50000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 38146,
+        "eventId": 352,
+        "fromRank": 40001,
+        "toRank": 50000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 38147,
+        "eventId": 352,
+        "fromRank": 40001,
+        "toRank": 50000,
+        "rewardType": "star",
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 38148,
+        "eventId": 352,
+        "fromRank": 50001,
+        "toRank": 70000,
+        "rewardType": "degree",
+        "rewardId": 10470,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38149,
+        "eventId": 352,
+        "fromRank": 50001,
+        "toRank": 70000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 38150,
+        "eventId": 352,
+        "fromRank": 50001,
+        "toRank": 70000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 38151,
+        "eventId": 352,
+        "fromRank": 50001,
+        "toRank": 70000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 38152,
+        "eventId": 352,
+        "fromRank": 50001,
+        "toRank": 70000,
+        "rewardType": "star",
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 38153,
+        "eventId": 352,
+        "fromRank": 70001,
+        "toRank": 100000,
+        "rewardType": "degree",
+        "rewardId": 10471,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 38154,
+        "eventId": 352,
+        "fromRank": 70001,
+        "toRank": 100000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 38155,
+        "eventId": 352,
+        "fromRank": 70001,
+        "toRank": 100000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 38156,
+        "eventId": 352,
+        "fromRank": 70001,
+        "toRank": 100000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 38157,
+        "eventId": 352,
+        "fromRank": 70001,
+        "toRank": 100000,
+        "rewardType": "star",
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 38158,
+        "eventId": 352,
+        "fromRank": 100001,
+        "toRank": 300000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 38159,
+        "eventId": 352,
+        "fromRank": 100001,
+        "toRank": 300000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 38160,
+        "eventId": 352,
+        "fromRank": 100001,
+        "toRank": 300000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 38161,
+        "eventId": 352,
+        "fromRank": 100001,
+        "toRank": 300000,
+        "rewardType": "star",
+        "rewardQuantity": 150,
+        "recommendFlg": false
+      },
+      {
+        "id": 38162,
+        "eventId": 352,
+        "fromRank": 300001,
+        "toRank": 500000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 38163,
+        "eventId": 352,
+        "fromRank": 300001,
+        "toRank": 500000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 38164,
+        "eventId": 352,
+        "fromRank": 300001,
+        "toRank": 500000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 38165,
+        "eventId": 352,
+        "fromRank": 300001,
+        "toRank": 500000,
+        "rewardType": "star",
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 38166,
+        "eventId": 352,
+        "fromRank": 500001,
+        "toRank": 1000000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 38167,
+        "eventId": 352,
+        "fromRank": 500001,
+        "toRank": 1000000,
+        "rewardType": "practice_ticket",
+        "rewardId": 3,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 38168,
+        "eventId": 352,
+        "fromRank": 500001,
+        "toRank": 1000000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 38169,
+        "eventId": 352,
+        "fromRank": 500001,
+        "toRank": 1000000,
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      }
+    ],
+    null,
+    null,
+    null,
+    null
+  ],
+  "attributes": [
+    {
+      "eventId": 352,
+      "attribute": "cool",
+      "percent": 10
+    }
+  ],
+  "characters": [
+    {
+      "eventId": 352,
+      "characterId": 1,
+      "percent": 20,
+      "seq": 3
+    },
+    {
+      "eventId": 352,
+      "characterId": 2,
+      "percent": 20,
+      "seq": 4
+    },
+    {
+      "eventId": 352,
+      "characterId": 3,
+      "percent": 20,
+      "seq": 5
+    },
+    {
+      "eventId": 352,
+      "characterId": 4,
+      "percent": 20,
+      "seq": 2
+    },
+    {
+      "eventId": 352,
+      "characterId": 5,
+      "percent": 20,
+      "seq": 1
+    }
+  ],
+  "eventAttributeAndCharacterBonus": {
+    "eventId": 352,
+    "pointPercent": 20,
+    "parameterPercent": 0
+  },
+  "members": [
+    {
+      "eventId": 352,
+      "situationId": 2576,
+      "percent": 20,
+      "seq": 1
+    },
+    {
+      "eventId": 352,
+      "situationId": 2577,
+      "percent": 20,
+      "seq": 2
+    },
+    {
+      "eventId": 352,
+      "situationId": 2580,
+      "percent": 20,
+      "seq": 3
+    }
+  ],
+  "limitBreaks": [
+    {
+      "rarity": 1,
+      "rank": 0,
+      "percent": 0
+    },
+    {
+      "rarity": 1,
+      "rank": 1,
+      "percent": 0.20000000298023224
+    },
+    {
+      "rarity": 1,
+      "rank": 2,
+      "percent": 0.30000001192092896
+    },
+    {
+      "rarity": 1,
+      "rank": 3,
+      "percent": 0.4000000059604645
+    },
+    {
+      "rarity": 1,
+      "rank": 4,
+      "percent": 0.5
+    },
+    {
+      "rarity": 2,
+      "rank": 0,
+      "percent": 0
+    },
+    {
+      "rarity": 2,
+      "rank": 1,
+      "percent": 0.4000000059604645
+    },
+    {
+      "rarity": 2,
+      "rank": 2,
+      "percent": 0.6000000238418579
+    },
+    {
+      "rarity": 2,
+      "rank": 3,
+      "percent": 0.800000011920929
+    },
+    {
+      "rarity": 2,
+      "rank": 4,
+      "percent": 1
+    },
+    {
+      "rarity": 3,
+      "rank": 0,
+      "percent": 0
+    },
+    {
+      "rarity": 3,
+      "rank": 1,
+      "percent": 1
+    },
+    {
+      "rarity": 3,
+      "rank": 2,
+      "percent": 2
+    },
+    {
+      "rarity": 3,
+      "rank": 3,
+      "percent": 3
+    },
+    {
+      "rarity": 3,
+      "rank": 4,
+      "percent": 4
+    },
+    {
+      "rarity": 4,
+      "rank": 0,
+      "percent": 0
+    },
+    {
+      "rarity": 4,
+      "rank": 1,
+      "percent": 3
+    },
+    {
+      "rarity": 4,
+      "rank": 2,
+      "percent": 4
+    },
+    {
+      "rarity": 4,
+      "rank": 3,
+      "percent": 5
+    },
+    {
+      "rarity": 4,
+      "rank": 4,
+      "percent": 6
+    },
+    {
+      "rarity": 5,
+      "rank": 0,
+      "percent": 0
+    },
+    {
+      "rarity": 5,
+      "rank": 1,
+      "percent": 12
+    },
+    {
+      "rarity": 5,
+      "rank": 2,
+      "percent": 13
+    },
+    {
+      "rarity": 5,
+      "rank": 3,
+      "percent": 14
+    },
+    {
+      "rarity": 5,
+      "rank": 4,
+      "percent": 15
+    }
+  ],
+  "stories": [
+    {
+      "scenarioId": "event352-01",
+      "coverImage": "352_0",
+      "backgroundImage": "0",
+      "releasePt": "0",
+      "rewards": [
+        {
+          "id": 5282,
+          "eventId": 352,
+          "seq": 0,
+          "rewardType": "item",
+          "rewardId": 13,
+          "rewardQuantity": 1
+        },
+        {
+          "id": 5283,
+          "eventId": 352,
+          "seq": 0,
+          "rewardType": "star",
+          "rewardQuantity": 50
+        }
+      ],
+      "caption": [
+        "オープニング",
+        null,
+        null,
+        null,
+        null
+      ],
+      "title": [
+        "ちょっと特別なこと",
+        null,
+        null,
+        null,
+        null
+      ],
+      "synopsis": [
+        "大学の願書の申し込みが始まり、ポピパは\nそれぞれの志望校について話し合う。",
+        null,
+        null,
+        null,
+        null
+      ],
+      "releaseConditions": [
+        "オープニングシナリオ",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "scenarioId": "event352-02",
+      "coverImage": "352_1",
+      "backgroundImage": "0",
+      "releasePt": "3000",
+      "rewards": [
+        {
+          "id": 5284,
+          "eventId": 352,
+          "seq": 1,
+          "rewardType": "item",
+          "rewardId": 13,
+          "rewardQuantity": 1
+        },
+        {
+          "id": 5285,
+          "eventId": 352,
+          "seq": 1,
+          "rewardType": "star",
+          "rewardQuantity": 50
+        }
+      ],
+      "caption": [
+        "第１話",
+        null,
+        null,
+        null,
+        null
+      ],
+      "title": [
+        "さみしさを吹き飛ばせ！",
+        null,
+        null,
+        null,
+        null
+      ],
+      "synopsis": [
+        "５人で小旅行に行くことになったポピパ。\n道中でも相変わらずにぎやかなようで……？",
+        null,
+        null,
+        null,
+        null
+      ],
+      "releaseConditions": [
+        "3000イベントP達成",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "scenarioId": "event352-03",
+      "coverImage": "352_2",
+      "backgroundImage": "0",
+      "releasePt": "8000",
+      "rewards": [
+        {
+          "id": 5286,
+          "eventId": 352,
+          "seq": 2,
+          "rewardType": "item",
+          "rewardId": 13,
+          "rewardQuantity": 1
+        },
+        {
+          "id": 5287,
+          "eventId": 352,
+          "seq": 2,
+          "rewardType": "star",
+          "rewardQuantity": 50
+        }
+      ],
+      "caption": [
+        "第２話",
+        null,
+        null,
+        null,
+        null
+      ],
+      "title": [
+        "歴史ゆかしい城下町",
+        null,
+        null,
+        null,
+        null
+      ],
+      "synopsis": [
+        "無事、目的地に到着したポピパ。\n目に映るもの全てが新鮮で――",
+        null,
+        null,
+        null,
+        null
+      ],
+      "releaseConditions": [
+        "8000イベントP達成",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "scenarioId": "event352-04",
+      "coverImage": "352_3",
+      "backgroundImage": "0",
+      "releasePt": "18000",
+      "rewards": [
+        {
+          "id": 5288,
+          "eventId": 352,
+          "seq": 3,
+          "rewardType": "item",
+          "rewardId": 13,
+          "rewardQuantity": 1
+        },
+        {
+          "id": 5289,
+          "eventId": 352,
+          "seq": 3,
+          "rewardType": "star",
+          "rewardQuantity": 50
+        }
+      ],
+      "caption": [
+        "第３話",
+        null,
+        null,
+        null,
+        null
+      ],
+      "title": [
+        "挑戦！　うさぎちゃんパンケーキ",
+        null,
+        null,
+        null,
+        null
+      ],
+      "synopsis": [
+        "街歩きを終えて、一休み。どれを頼もうかと\n話す一同の目に留まったのは――",
+        null,
+        null,
+        null,
+        null
+      ],
+      "releaseConditions": [
+        "18000イベントP達成",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "scenarioId": "event352-05",
+      "coverImage": "352_4",
+      "backgroundImage": "0",
+      "releasePt": "35000",
+      "rewards": [
+        {
+          "id": 5290,
+          "eventId": 352,
+          "seq": 4,
+          "rewardType": "item",
+          "rewardId": 13,
+          "rewardQuantity": 1
+        },
+        {
+          "id": 5291,
+          "eventId": 352,
+          "seq": 4,
+          "rewardType": "star",
+          "rewardQuantity": 50
+        }
+      ],
+      "caption": [
+        "第４話",
+        null,
+        null,
+        null,
+        null
+      ],
+      "title": [
+        "上の空の理由は",
+        null,
+        null,
+        null,
+        null
+      ],
+      "synopsis": [
+        "激闘を終え、食休み中の有咲と沙綾。\n沙綾は気になっていたことを有咲に尋ねる。",
+        null,
+        null,
+        null,
+        null
+      ],
+      "releaseConditions": [
+        "35000イベントP達成",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "scenarioId": "event352-06",
+      "coverImage": "352_5",
+      "backgroundImage": "0",
+      "releasePt": "50000",
+      "rewards": [
+        {
+          "id": 5292,
+          "eventId": 352,
+          "seq": 5,
+          "rewardType": "item",
+          "rewardId": 13,
+          "rewardQuantity": 1
+        },
+        {
+          "id": 5293,
+          "eventId": 352,
+          "seq": 5,
+          "rewardType": "star",
+          "rewardQuantity": 50
+        }
+      ],
+      "caption": [
+        "第５話",
+        null,
+        null,
+        null,
+        null
+      ],
+      "title": [
+        "星のキーホルダー",
+        null,
+        null,
+        null,
+        null
+      ],
+      "synopsis": [
+        "手作りアクセサリーのお店に立ち寄る一同。\nみんなで作ったのは――",
+        null,
+        null,
+        null,
+        null
+      ],
+      "releaseConditions": [
+        "50000イベントP達成",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "scenarioId": "event352-07",
+      "coverImage": "352_6",
+      "backgroundImage": "0",
+      "releasePt": "70000",
+      "rewards": [
+        {
+          "id": 5294,
+          "eventId": 352,
+          "seq": 6,
+          "rewardType": "item",
+          "rewardId": 13,
+          "rewardQuantity": 1
+        },
+        {
+          "id": 5295,
+          "eventId": 352,
+          "seq": 6,
+          "rewardType": "star",
+          "rewardQuantity": 50
+        }
+      ],
+      "caption": [
+        "エンディング",
+        null,
+        null,
+        null,
+        null
+      ],
+      "title": [
+        "色褪せぬ日々",
+        null,
+        null,
+        null,
+        null
+      ],
+      "synopsis": [
+        "帰り道。有咲と沙綾は、\nこれからのことを話し合う。",
+        null,
+        null,
+        null,
+        null
+      ],
+      "releaseConditions": [
+        "70000イベントP達成",
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "masterLiveTryMissionMap": {
+    "entries": {
+      "6106": {
+        "eventId": 352,
+        "liveTryMissionId": 6106,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 1,
+        "liveTryMissionDetailId": 6106
+      },
+      "6107": {
+        "eventId": 352,
+        "liveTryMissionId": 6107,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 2,
+        "liveTryMissionDetailId": 6107
+      },
+      "6108": {
+        "eventId": 352,
+        "liveTryMissionId": 6108,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 3,
+        "liveTryMissionDetailId": 6108
+      },
+      "6109": {
+        "eventId": 352,
+        "liveTryMissionId": 6109,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 4,
+        "liveTryMissionDetailId": 6109
+      },
+      "6110": {
+        "eventId": 352,
+        "liveTryMissionId": 6110,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 5,
+        "liveTryMissionDetailId": 6110
+      },
+      "6111": {
+        "eventId": 352,
+        "liveTryMissionId": 6111,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 6,
+        "liveTryMissionDetailId": 6111
+      },
+      "6112": {
+        "eventId": 352,
+        "liveTryMissionId": 6112,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 7,
+        "liveTryMissionDetailId": 6112
+      },
+      "6113": {
+        "eventId": 352,
+        "liveTryMissionId": 6113,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 8,
+        "liveTryMissionDetailId": 6113
+      },
+      "6114": {
+        "eventId": 352,
+        "liveTryMissionId": 6114,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 9,
+        "liveTryMissionDetailId": 6114
+      },
+      "6115": {
+        "eventId": 352,
+        "liveTryMissionId": 6115,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 10,
+        "liveTryMissionDetailId": 6115
+      },
+      "6116": {
+        "eventId": 352,
+        "liveTryMissionId": 6116,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 1,
+        "liveTryMissionDetailId": 6116
+      },
+      "6117": {
+        "eventId": 352,
+        "liveTryMissionId": 6117,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 2,
+        "liveTryMissionDetailId": 6117
+      },
+      "6118": {
+        "eventId": 352,
+        "liveTryMissionId": 6118,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 3,
+        "liveTryMissionDetailId": 6118
+      },
+      "6119": {
+        "eventId": 352,
+        "liveTryMissionId": 6119,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 4,
+        "liveTryMissionDetailId": 6119
+      },
+      "6120": {
+        "eventId": 352,
+        "liveTryMissionId": 6120,
+        "liveTryMissionType": "score",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 5,
+        "liveTryMissionDetailId": 6120
+      },
+      "6121": {
+        "eventId": 352,
+        "liveTryMissionId": 6121,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 1,
+        "liveTryMissionDetailId": 6121
+      },
+      "6122": {
+        "eventId": 352,
+        "liveTryMissionId": 6122,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 2,
+        "liveTryMissionDetailId": 6122
+      },
+      "6123": {
+        "eventId": 352,
+        "liveTryMissionId": 6123,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 3,
+        "liveTryMissionDetailId": 6123
+      },
+      "6124": {
+        "eventId": 352,
+        "liveTryMissionId": 6124,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 4,
+        "liveTryMissionDetailId": 6124
+      },
+      "6125": {
+        "eventId": 352,
+        "liveTryMissionId": 6125,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 5,
+        "liveTryMissionDetailId": 6125
+      },
+      "6126": {
+        "eventId": 352,
+        "liveTryMissionId": 6126,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 6,
+        "liveTryMissionDetailId": 6126
+      },
+      "6127": {
+        "eventId": 352,
+        "liveTryMissionId": 6127,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 7,
+        "liveTryMissionDetailId": 6127
+      },
+      "6128": {
+        "eventId": 352,
+        "liveTryMissionId": 6128,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 8,
+        "liveTryMissionDetailId": 6128
+      },
+      "6129": {
+        "eventId": 352,
+        "liveTryMissionId": 6129,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 9,
+        "liveTryMissionDetailId": 6129
+      },
+      "6130": {
+        "eventId": 352,
+        "liveTryMissionId": 6130,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 10,
+        "liveTryMissionDetailId": 6130
+      },
+      "6131": {
+        "eventId": 352,
+        "liveTryMissionId": 6131,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 1,
+        "liveTryMissionDetailId": 6131
+      },
+      "6132": {
+        "eventId": 352,
+        "liveTryMissionId": 6132,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 2,
+        "liveTryMissionDetailId": 6132
+      },
+      "6133": {
+        "eventId": 352,
+        "liveTryMissionId": 6133,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 3,
+        "liveTryMissionDetailId": 6133
+      },
+      "6134": {
+        "eventId": 352,
+        "liveTryMissionId": 6134,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 4,
+        "liveTryMissionDetailId": 6134
+      },
+      "6135": {
+        "eventId": 352,
+        "liveTryMissionId": 6135,
+        "liveTryMissionType": "life",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 5,
+        "liveTryMissionDetailId": 6135
+      },
+      "6136": {
+        "eventId": 352,
+        "liveTryMissionId": 6136,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 1,
+        "liveTryMissionDetailId": 6136
+      },
+      "6137": {
+        "eventId": 352,
+        "liveTryMissionId": 6137,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 2,
+        "liveTryMissionDetailId": 6137
+      },
+      "6138": {
+        "eventId": 352,
+        "liveTryMissionId": 6138,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 3,
+        "liveTryMissionDetailId": 6138
+      },
+      "6139": {
+        "eventId": 352,
+        "liveTryMissionId": 6139,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 4,
+        "liveTryMissionDetailId": 6139
+      },
+      "6140": {
+        "eventId": 352,
+        "liveTryMissionId": 6140,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 5,
+        "liveTryMissionDetailId": 6140
+      },
+      "6141": {
+        "eventId": 352,
+        "liveTryMissionId": 6141,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 6,
+        "liveTryMissionDetailId": 6141
+      },
+      "6142": {
+        "eventId": 352,
+        "liveTryMissionId": 6142,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 7,
+        "liveTryMissionDetailId": 6142
+      },
+      "6143": {
+        "eventId": 352,
+        "liveTryMissionId": 6143,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 8,
+        "liveTryMissionDetailId": 6143
+      },
+      "6144": {
+        "eventId": 352,
+        "liveTryMissionId": 6144,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 9,
+        "liveTryMissionDetailId": 6144
+      },
+      "6145": {
+        "eventId": 352,
+        "liveTryMissionId": 6145,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 10,
+        "liveTryMissionDetailId": 6145
+      },
+      "6146": {
+        "eventId": 352,
+        "liveTryMissionId": 6146,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 1,
+        "liveTryMissionDetailId": 6146
+      },
+      "6147": {
+        "eventId": 352,
+        "liveTryMissionId": 6147,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 2,
+        "liveTryMissionDetailId": 6147
+      },
+      "6148": {
+        "eventId": 352,
+        "liveTryMissionId": 6148,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 3,
+        "liveTryMissionDetailId": 6148
+      },
+      "6149": {
+        "eventId": 352,
+        "liveTryMissionId": 6149,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 4,
+        "liveTryMissionDetailId": 6149
+      },
+      "6150": {
+        "eventId": 352,
+        "liveTryMissionId": 6150,
+        "liveTryMissionType": "combo",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 5,
+        "liveTryMissionDetailId": 6150
+      },
+      "6151": {
+        "eventId": 352,
+        "liveTryMissionId": 6151,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 1,
+        "liveTryMissionDetailId": 6151
+      },
+      "6152": {
+        "eventId": 352,
+        "liveTryMissionId": 6152,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 2,
+        "liveTryMissionDetailId": 6152
+      },
+      "6153": {
+        "eventId": 352,
+        "liveTryMissionId": 6153,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 3,
+        "liveTryMissionDetailId": 6153
+      },
+      "6154": {
+        "eventId": 352,
+        "liveTryMissionId": 6154,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 4,
+        "liveTryMissionDetailId": 6154
+      },
+      "6155": {
+        "eventId": 352,
+        "liveTryMissionId": 6155,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 5,
+        "liveTryMissionDetailId": 6155
+      },
+      "6156": {
+        "eventId": 352,
+        "liveTryMissionId": 6156,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 6,
+        "liveTryMissionDetailId": 6156
+      },
+      "6157": {
+        "eventId": 352,
+        "liveTryMissionId": 6157,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 7,
+        "liveTryMissionDetailId": 6157
+      },
+      "6158": {
+        "eventId": 352,
+        "liveTryMissionId": 6158,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 8,
+        "liveTryMissionDetailId": 6158
+      },
+      "6159": {
+        "eventId": 352,
+        "liveTryMissionId": 6159,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 9,
+        "liveTryMissionDetailId": 6159
+      },
+      "6160": {
+        "eventId": 352,
+        "liveTryMissionId": 6160,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 10,
+        "liveTryMissionDetailId": 6160
+      },
+      "6161": {
+        "eventId": 352,
+        "liveTryMissionId": 6161,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 1,
+        "liveTryMissionDetailId": 6161
+      },
+      "6162": {
+        "eventId": 352,
+        "liveTryMissionId": 6162,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 2,
+        "liveTryMissionDetailId": 6162
+      },
+      "6163": {
+        "eventId": 352,
+        "liveTryMissionId": 6163,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 3,
+        "liveTryMissionDetailId": 6163
+      },
+      "6164": {
+        "eventId": 352,
+        "liveTryMissionId": 6164,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 4,
+        "liveTryMissionDetailId": 6164
+      },
+      "6165": {
+        "eventId": 352,
+        "liveTryMissionId": 6165,
+        "liveTryMissionType": "judge",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 5,
+        "liveTryMissionDetailId": 6165
+      },
+      "6166": {
+        "eventId": 352,
+        "liveTryMissionId": 6166,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 1,
+        "liveTryMissionDetailId": 6166
+      },
+      "6167": {
+        "eventId": 352,
+        "liveTryMissionId": 6167,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 2,
+        "liveTryMissionDetailId": 6167
+      },
+      "6168": {
+        "eventId": 352,
+        "liveTryMissionId": 6168,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 3,
+        "liveTryMissionDetailId": 6168
+      },
+      "6169": {
+        "eventId": 352,
+        "liveTryMissionId": 6169,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 4,
+        "liveTryMissionDetailId": 6169
+      },
+      "6170": {
+        "eventId": 352,
+        "liveTryMissionId": 6170,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 5,
+        "liveTryMissionDetailId": 6170
+      },
+      "6171": {
+        "eventId": 352,
+        "liveTryMissionId": 6171,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 6,
+        "liveTryMissionDetailId": 6171
+      },
+      "6172": {
+        "eventId": 352,
+        "liveTryMissionId": 6172,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 7,
+        "liveTryMissionDetailId": 6172
+      },
+      "6173": {
+        "eventId": 352,
+        "liveTryMissionId": 6173,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 8,
+        "liveTryMissionDetailId": 6173
+      },
+      "6174": {
+        "eventId": 352,
+        "liveTryMissionId": 6174,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 9,
+        "liveTryMissionDetailId": 6174
+      },
+      "6175": {
+        "eventId": 352,
+        "liveTryMissionId": 6175,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "normal",
+        "level": 10,
+        "liveTryMissionDetailId": 6175
+      },
+      "6176": {
+        "eventId": 352,
+        "liveTryMissionId": 6176,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 1,
+        "liveTryMissionDetailId": 6176
+      },
+      "6177": {
+        "eventId": 352,
+        "liveTryMissionId": 6177,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 2,
+        "liveTryMissionDetailId": 6177
+      },
+      "6178": {
+        "eventId": 352,
+        "liveTryMissionId": 6178,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 3,
+        "liveTryMissionDetailId": 6178
+      },
+      "6179": {
+        "eventId": 352,
+        "liveTryMissionId": 6179,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 4,
+        "liveTryMissionDetailId": 6179
+      },
+      "6180": {
+        "eventId": 352,
+        "liveTryMissionId": 6180,
+        "liveTryMissionType": "multi",
+        "liveTryMissionDifficultyType": "extra",
+        "level": 5,
+        "liveTryMissionDetailId": 6180
+      }
+    }
+  },
+  "masterLiveTryMissionDetailMap": {
+    "entries": {
+      "6106": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]30,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6107": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]100,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6108": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]150,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6109": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]200,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6110": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]250,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6111": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]300,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6112": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]400,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6113": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]600,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6114": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]750,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6115": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]900,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6116": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]1,200,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6117": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]1,400,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6118": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]1,600,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6119": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]1,800,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6120": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]2,000,000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6121": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]1[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6122": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]100[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6123": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]200[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6124": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]300[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6125": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]400[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6126": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]500[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6127": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]600[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6128": {
+        "musicDescription": [
+          "Poppin'Partyの楽曲",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "HARD以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]700[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6129": {
+        "musicDescription": [
+          "Poppin'Partyの楽曲",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "HARD以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]800[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6130": {
+        "musicDescription": [
+          "Poppin'Partyの楽曲",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "HARD以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]900[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6131": {
+        "musicDescription": [
+          "Advance",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "HARD以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]1000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6132": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "25以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]1000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6133": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "26以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]1000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6134": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "27以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]1000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6135": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "28以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]1000[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6136": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]MAXコンボ[-][FF3B72]10[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6137": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]MAXコンボ[-][FF3B72]20[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6138": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]MAXコンボ[-][FF3B72]50[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6139": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]MAXコンボ[-][FF3B72]100[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6140": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]MAXコンボ[-][FF3B72]200[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6141": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "NORMAL以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]フルコンボでクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6142": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]MAXコンボ[-][FF3B72]250[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6143": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]MAXコンボ[-][FF3B72]300[-][505050]以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6144": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "HARD以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]フルコンボでクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6145": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "20以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]フルコンボでクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6146": {
+        "musicDescription": [
+          "Advance",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "HARD以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]フルコンボでクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6147": {
+        "musicDescription": [
+          "Poppin'Partyの楽曲",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "25以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]フルコンボでクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6148": {
+        "musicDescription": [
+          "Poppin'Partyの楽曲",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "26以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]フルコンボでクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6149": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "27以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]フルコンボでクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6150": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "28以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]フルコンボでクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6151": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]100[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6152": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]90[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6153": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]80[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6154": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]70[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6155": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "13以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]70[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6156": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "14以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]70[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6157": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "15以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]70[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6158": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "17以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]60[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6159": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "18以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]50[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6160": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "20以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]50[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6161": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "22以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]40[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6162": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "25以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]30[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6163": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "26以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]20[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6164": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "27以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]20[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6165": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "28以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[505050]GREAT以下を[-][FF3B72]30[-][505050]以内でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6166": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]C[-][505050]ランク以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6167": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "7以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]C[-][505050]ランク以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6168": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "10以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]C[-][505050]ランク以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6169": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]B[-][505050]ランク以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6170": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "13以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]B[-][505050]ランク以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6171": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "14以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]B[-][505050]ランク以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6172": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]A[-][505050]ランク以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6173": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "17以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]A[-][505050]ランク以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6174": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]S[-][505050]ランク以上でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6175": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]S[-][505050]ランク以上を[-][FF3B72]スタンダードルーム以上[-][505050]でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6176": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]SS[-][505050]ランク以上を[-][FF3B72]スタンダードルーム以上[-][505050]でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6177": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "23以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]SS[-][505050]ランク以上を[-][FF3B72]スタンダードルーム以上[-][505050]でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6178": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "24以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]SS[-][505050]ランク以上を[-][FF3B72]スタンダードルーム以上[-][505050]でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6179": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "25以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]SS[-][505050]ランク以上を[-][FF3B72]グランドルーム以上[-][505050]でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "6180": {
+        "musicDescription": [
+          "-",
+          null,
+          null,
+          null,
+          null
+        ],
+        "difficultyDescription": [
+          "26以上",
+          null,
+          null,
+          null,
+          null
+        ],
+        "description": [
+          "[FF3B72]SS[-][505050]ランク以上を[-][FF3B72]グランドルーム以上[-][505050]でクリア[-]",
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  },
+  "masterLiveTryMissionTypeSequenceMap": {
+    "entries": {
+      "score": 1,
+      "combo": 4,
+      "judge": 3,
+      "life": 2,
+      "multi": 5
+    }
+  },
+  "masterLiveTryMissionRewardMap": {
+    "entries": {
+      "6106": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6106,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6106,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6107": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6107,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6107,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6108": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6108,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6108,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6109": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6109,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6109,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6110": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6110,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6110,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6111": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6111,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6111,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6112": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6112,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6112,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6113": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6113,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6113,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6114": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6114,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6114,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6115": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6115,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 2000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6115,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 100
+          }
+        ]
+      },
+      "6116": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6116,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 3000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6116,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6117": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6117,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 3500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6117,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6118": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6118,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 4000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6118,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6119": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6119,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 4500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6119,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6120": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6120,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 5000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6120,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6121": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6121,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6121,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6122": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6122,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6122,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6123": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6123,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6123,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6124": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6124,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6124,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6125": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6125,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6125,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6126": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6126,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6126,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6127": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6127,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6127,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6128": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6128,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6128,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6129": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6129,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6129,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6130": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6130,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 2000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6130,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 100
+          }
+        ]
+      },
+      "6131": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6131,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 3000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6131,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6132": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6132,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 3500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6132,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6133": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6133,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 4000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6133,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6134": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6134,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 4500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6134,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6135": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6135,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 5000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6135,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6136": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6136,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6136,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6137": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6137,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6137,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6138": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6138,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6138,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6139": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6139,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6139,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6140": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6140,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6140,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6141": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6141,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6141,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6142": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6142,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6142,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6143": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6143,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6143,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6144": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6144,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6144,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6145": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6145,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 2000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6145,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 100
+          }
+        ]
+      },
+      "6146": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6146,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 3000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6146,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6147": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6147,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 3500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6147,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6148": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6148,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 4000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6148,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6149": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6149,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 4500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6149,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6150": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6150,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 5000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6150,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6151": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6151,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6151,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6152": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6152,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6152,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6153": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6153,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6153,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6154": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6154,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6154,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6155": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6155,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6155,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6156": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6156,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6156,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6157": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6157,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6157,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6158": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6158,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6158,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6159": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6159,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6159,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6160": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6160,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 2000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6160,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 100
+          }
+        ]
+      },
+      "6161": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6161,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 3000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6161,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6162": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6162,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 3500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6162,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6163": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6163,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 4000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6163,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6164": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6164,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 4500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6164,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6165": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6165,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 5000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6165,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6166": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6166,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6166,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6167": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6167,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6167,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6168": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6168,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6168,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6169": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6169,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6169,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6170": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6170,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6170,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 50
+          }
+        ]
+      },
+      "6171": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6171,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6171,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6172": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6172,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6172,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6173": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6173,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6173,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6174": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6174,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 1500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6174,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 70
+          }
+        ]
+      },
+      "6175": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6175,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 2000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6175,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 100
+          }
+        ]
+      },
+      "6176": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6176,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 3000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6176,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6177": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6177,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 3500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6177,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6178": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6178,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 4000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6178,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6179": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6179,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 4500
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6179,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      },
+      "6180": {
+        "entries": [
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6180,
+            "seq": 1,
+            "resourceType": "event_point",
+            "resourceId": 31,
+            "quantity": 5000
+          },
+          {
+            "eventId": 352,
+            "liveTryMissionId": 6180,
+            "seq": 2,
+            "resourceType": "event_item",
+            "resourceId": 24,
+            "quantity": 150
+          }
+        ]
+      }
+    }
+  },
+  "masterLiveTryLevelRewardDifficultyMap": [
+    {
+      "entries": {
+        "normal": {
+          "entries": {
+            "1": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 1,
+              "resourceType": "practice_ticket",
+              "resourceId": 4,
+              "quantity": 1
+            },
+            "2": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 2,
+              "resourceType": "item",
+              "resourceId": 15,
+              "quantity": 1
+            },
+            "3": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 3,
+              "resourceType": "live_boost_recovery_item",
+              "resourceId": 2,
+              "quantity": 1
+            },
+            "4": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 4,
+              "resourceType": "coin",
+              "quantity": 50000
+            },
+            "5": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 5,
+              "resourceType": "practice_ticket",
+              "resourceId": 9,
+              "quantity": 1
+            },
+            "6": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 6,
+              "resourceType": "practice_ticket",
+              "resourceId": 6,
+              "quantity": 3
+            },
+            "7": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 7,
+              "resourceType": "item",
+              "resourceId": 15,
+              "quantity": 1
+            },
+            "8": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 8,
+              "resourceType": "practice_ticket",
+              "resourceId": 6,
+              "quantity": 3
+            },
+            "9": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 9,
+              "resourceType": "practice_ticket",
+              "resourceId": 7,
+              "quantity": 1
+            },
+            "10": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "normal",
+              "level": 10,
+              "resourceType": "degree",
+              "resourceId": 10472,
+              "quantity": 1
+            }
+          }
+        },
+        "extra": {
+          "entries": {
+            "1": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "extra",
+              "level": 1,
+              "resourceType": "coin",
+              "quantity": 100000
+            },
+            "2": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "extra",
+              "level": 2,
+              "resourceType": "coin",
+              "quantity": 150000
+            },
+            "3": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "extra",
+              "level": 3,
+              "resourceType": "coin",
+              "quantity": 200000
+            },
+            "4": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "extra",
+              "level": 4,
+              "resourceType": "coin",
+              "quantity": 250000
+            },
+            "5": {
+              "eventId": 352,
+              "liveTryMissionDifficultyType": "extra",
+              "level": 5,
+              "resourceType": "degree",
+              "resourceId": 10473,
+              "quantity": 1
+            }
+          }
+        }
+      }
+    },
+    null,
+    null,
+    null,
+    null
+  ],
+  "rewardCards": [
+    2579,
+    2578
+  ]
+}
