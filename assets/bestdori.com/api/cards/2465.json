@@ -45,7 +45,7 @@
           "るんっ♪  と咲き誇る",
           null,
           "嚕♪地盛放",
-          null,
+          "噜♪地盛放",
           null
         ],
         "characterId": 22
@@ -94,7 +94,7 @@
           "不思議なステージ",
           null,
           "不可思議的Stage",
-          null,
+          "不可思议的舞台",
           null
         ],
         "characterId": 22
@@ -106,28 +106,28 @@
     "……Roseliaらしい、\n『るんっ♪』……",
     null,
     "……很有Roselia風格的\n『嚕♪」……",
-    null,
+    "……Roselia风格的\n『噜♪』……",
     null
   ],
   "prefix": [
     "今の私たちの距離",
     null,
     "現在我們的距離",
-    null,
+    "我们现在的距离",
     null
   ],
   "releasedAt": [
     "1781071200000",
     null,
     "1793516400000",
-    null,
+    "1798088400000",
     null
   ],
   "skillName": [
     "気高く",
     null,
     "高潔",
-    null,
+    "高贵地",
     null
   ],
   "skillId": 67,

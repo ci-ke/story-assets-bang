@@ -45,7 +45,7 @@
           "らしさ",
           null,
           "本色",
-          null,
+          "自我本色",
           null
         ],
         "characterId": 21
@@ -94,7 +94,7 @@
           "あの日の続き",
           null,
           "那天的後續",
-          null,
+          "那天的延续",
           null
         ],
         "characterId": 21
@@ -106,28 +106,28 @@
     "（みんなに見せるわ――\nこれが、Roseliaだと……！）",
     null,
     "（我要讓大家見識一下——\n這就是Roselia……！）",
-    null,
+    "（我要展示给所有人看——\n这就是，Roselia……！）",
     null
   ],
   "prefix": [
     "今の私たちの音楽",
     null,
     "現在我們的音樂",
-    null,
+    "我们现在的音乐",
     null
   ],
   "releasedAt": [
     "1781071200000",
     null,
     "1793516400000",
-    null,
+    "1798088400000",
     null
   ],
   "skillName": [
     "誇り高く",
     null,
     "高傲",
-    null,
+    "骄傲地",
     null
   ],
   "skillId": 71,
