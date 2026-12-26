@@ -8531,7 +8531,7 @@
     "eventType": "challenge",
     "eventName": [
       "Beyond my Imagination",
-      null,
+      "Beyond my Imagination",
       "Beyond my Imagination",
       "Beyond my Imagination",
       null
@@ -8540,14 +8540,14 @@
     "bannerAssetBundleName": "banner_event329",
     "startAt": [
       "1777442400000",
-      null,
+      "1798419600000",
       "1790838000000",
       "1794546000000",
       null
     ],
     "endAt": [
       "1778241599000",
-      null,
+      "1798959599000",
       "1791377999000",
       "1795359599000",
       null

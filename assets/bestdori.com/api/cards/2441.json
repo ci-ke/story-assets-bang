@@ -43,7 +43,7 @@
         },
         "title": [
           "想像を超えるために",
-          null,
+          "To Surpass Imagination",
           "為了超越想像",
           "为了超越想象",
           null
@@ -92,7 +92,7 @@
         },
         "title": [
           "世界で最強の",
-          null,
+          "The Strongest in the World",
           "世界最強的",
           "全世界最强的",
           null
@@ -104,7 +104,7 @@
   "costumeId": 2360,
   "gachaText": [
     "今、ワタシはRASの音が\n聴きたいんだから",
-    "Right now, I just want to listen to RAS's sound",
+    "Right now, it's the RAS sound I wanna hear.",
     "因為現在，我想聽的是RAS\n的聲音",
     "现在，我想听的是\nRAS的声音",
     null
@@ -118,14 +118,14 @@
   ],
   "releasedAt": [
     "1777442400000",
-    null,
+    "1798419600000",
     "1790751600000",
     "1794546000000",
     null
   ],
   "skillName": [
     "限界はなく",
-    "No Limits",
+    "This Path",
     "沒有極限",
     "没有极限",
     null

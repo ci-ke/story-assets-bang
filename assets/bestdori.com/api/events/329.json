@@ -2,7 +2,7 @@
   "eventType": "challenge",
   "eventName": [
     "Beyond my Imagination",
-    null,
+    "Beyond my Imagination",
     "Beyond my Imagination",
     "Beyond my Imagination",
     null
@@ -11,14 +11,14 @@
   "bannerAssetBundleName": "banner_event329",
   "startAt": [
     "1777442400000",
-    null,
+    "1798419600000",
     "1790838000000",
     "1794546000000",
     null
   ],
   "endAt": [
     "1778241599000",
-    null,
+    "1798959599000",
     "1791377999000",
     "1795359599000",
     null
@@ -32,28 +32,28 @@
   ],
   "publicStartAt": [
     "1777442400000",
-    null,
+    "1798419600000",
     "1790838000000",
     "1794546000000",
     null
   ],
   "publicEndAt": [
     "1778392799000",
-    null,
+    "1799110799000",
     "1791529199000",
     "1795496399000",
     null
   ],
   "distributionStartAt": [
     "1778292000000",
-    null,
+    "1799010000000",
     "1791432000000",
     "1795402799000",
     null
   ],
   "distributionEndAt": [
     "1779548400000",
-    null,
+    "1800266400000",
     "1792688400000",
     "1796659259000",
     null
@@ -62,7 +62,7 @@
   "bgmFileName": "bgm789_chorus",
   "aggregateEndAt": [
     "1778243399000",
-    null,
+    "1798961399000",
     "1791378599000",
     "1795360199000",
     null
@@ -484,7 +484,628 @@
         "rewardQuantity": 50
       }
     ],
-    null,
+    [
+      {
+        "id": 21225,
+        "eventId": 329,
+        "point": "500",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21226,
+        "eventId": 329,
+        "point": "1000",
+        "rewardType": "coin",
+        "rewardQuantity": 20000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21227,
+        "eventId": 329,
+        "point": "2000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21228,
+        "eventId": 329,
+        "point": "3000",
+        "rewardType": "item",
+        "rewardId": 3,
+        "rewardQuantity": 400,
+        "recommendFlg": false
+      },
+      {
+        "id": 21229,
+        "eventId": 329,
+        "point": "4000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21230,
+        "eventId": 329,
+        "point": "5000",
+        "rewardType": "item",
+        "rewardId": 7,
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 21231,
+        "eventId": 329,
+        "point": "6000",
+        "rewardType": "practice_ticket",
+        "rewardId": 5,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 21232,
+        "eventId": 329,
+        "point": "7000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21233,
+        "eventId": 329,
+        "point": "8000",
+        "rewardType": "item",
+        "rewardId": 11,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 21234,
+        "eventId": 329,
+        "point": "9000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21235,
+        "eventId": 329,
+        "point": "10000",
+        "rewardType": "practice_ticket",
+        "rewardId": 45,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21236,
+        "eventId": 329,
+        "point": "12000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21237,
+        "eventId": 329,
+        "point": "14000",
+        "rewardType": "practice_ticket",
+        "rewardId": 5,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 21238,
+        "eventId": 329,
+        "point": "16000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21239,
+        "eventId": 329,
+        "point": "18000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21240,
+        "eventId": 329,
+        "point": "20000",
+        "rewardType": "situation",
+        "rewardId": 2443,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21241,
+        "eventId": 329,
+        "point": "22000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21242,
+        "eventId": 329,
+        "point": "24000",
+        "rewardType": "coin",
+        "rewardQuantity": 20000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21243,
+        "eventId": 329,
+        "point": "27000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21244,
+        "eventId": 329,
+        "point": "30000",
+        "rewardType": "stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21245,
+        "eventId": 329,
+        "point": "35000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21246,
+        "eventId": 329,
+        "point": "40000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21247,
+        "eventId": 329,
+        "point": "45000",
+        "rewardType": "coin",
+        "rewardQuantity": 30000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21248,
+        "eventId": 329,
+        "point": "50000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21249,
+        "eventId": 329,
+        "point": "55000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 21250,
+        "eventId": 329,
+        "point": "60000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21251,
+        "eventId": 329,
+        "point": "65000",
+        "rewardType": "item",
+        "rewardId": 3,
+        "rewardQuantity": 400,
+        "recommendFlg": false
+      },
+      {
+        "id": 21252,
+        "eventId": 329,
+        "point": "70000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21253,
+        "eventId": 329,
+        "point": "75000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 21254,
+        "eventId": 329,
+        "point": "80000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21255,
+        "eventId": 329,
+        "point": "85000",
+        "rewardType": "item",
+        "rewardId": 7,
+        "rewardQuantity": 150,
+        "recommendFlg": false
+      },
+      {
+        "id": 21256,
+        "eventId": 329,
+        "point": "90000",
+        "rewardType": "coin",
+        "rewardQuantity": 50000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21257,
+        "eventId": 329,
+        "point": "95000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21258,
+        "eventId": 329,
+        "point": "100000",
+        "rewardType": "situation",
+        "rewardId": 2442,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21259,
+        "eventId": 329,
+        "point": "105000",
+        "rewardType": "practice_ticket",
+        "rewardId": 2,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21260,
+        "eventId": 329,
+        "point": "110000",
+        "rewardType": "item",
+        "rewardId": 11,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 21261,
+        "eventId": 329,
+        "point": "115000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 21262,
+        "eventId": 329,
+        "point": "120000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21263,
+        "eventId": 329,
+        "point": "125000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 21264,
+        "eventId": 329,
+        "point": "130000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21265,
+        "eventId": 329,
+        "point": "135000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21266,
+        "eventId": 329,
+        "point": "140000",
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 21267,
+        "eventId": 329,
+        "point": "145000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21268,
+        "eventId": 329,
+        "point": "150000",
+        "rewardType": "practice_ticket",
+        "rewardId": 45,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21269,
+        "eventId": 329,
+        "point": "155000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21270,
+        "eventId": 329,
+        "point": "160000",
+        "rewardType": "item",
+        "rewardId": 3,
+        "rewardQuantity": 400,
+        "recommendFlg": false
+      },
+      {
+        "id": 21271,
+        "eventId": 329,
+        "point": "165000",
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21272,
+        "eventId": 329,
+        "point": "170000",
+        "rewardType": "item",
+        "rewardId": 7,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 21273,
+        "eventId": 329,
+        "point": "175000",
+        "rewardType": "practice_ticket",
+        "rewardId": 3,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21274,
+        "eventId": 329,
+        "point": "180000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21275,
+        "eventId": 329,
+        "point": "185000",
+        "rewardType": "item",
+        "rewardId": 11,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 21276,
+        "eventId": 329,
+        "point": "190000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21277,
+        "eventId": 329,
+        "point": "200000",
+        "rewardType": "practice_ticket",
+        "rewardId": 45,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21278,
+        "eventId": 329,
+        "point": "210000",
+        "rewardType": "coin",
+        "rewardQuantity": 50000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21279,
+        "eventId": 329,
+        "point": "220000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21280,
+        "eventId": 329,
+        "point": "230000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21281,
+        "eventId": 329,
+        "point": "240000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 21282,
+        "eventId": 329,
+        "point": "250000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21283,
+        "eventId": 329,
+        "point": "260000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 21284,
+        "eventId": 329,
+        "point": "270000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21285,
+        "eventId": 329,
+        "point": "280000",
+        "rewardType": "coin",
+        "rewardQuantity": 100000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21286,
+        "eventId": 329,
+        "point": "300000",
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21287,
+        "eventId": 329,
+        "point": "330000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21288,
+        "eventId": 329,
+        "point": "375000",
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 21289,
+        "eventId": 329,
+        "point": "450000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      },
+      {
+        "id": 21290,
+        "eventId": 329,
+        "point": "525000",
+        "rewardType": "coin",
+        "rewardQuantity": 100000,
+        "recommendFlg": false
+      },
+      {
+        "id": 21291,
+        "eventId": 329,
+        "point": "600000",
+        "rewardType": "item",
+        "rewardId": 11,
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 21292,
+        "eventId": 329,
+        "point": "675000",
+        "rewardType": "costume_3d_making_item",
+        "rewardId": 1,
+        "rewardQuantity": 20,
+        "recommendFlg": false
+      },
+      {
+        "id": 21293,
+        "eventId": 329,
+        "point": "750000",
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 21294,
+        "eventId": 329,
+        "point": "825000",
+        "rewardType": "item",
+        "rewardId": 14,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 21295,
+        "eventId": 329,
+        "point": "900000",
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": false
+      }
+    ],
     [
       {
         "point": "500",
@@ -2337,7 +2958,1235 @@
         "rewardQuantity": 50
       }
     ],
-    null,
+    [
+      {
+        "id": 28265,
+        "eventId": 329,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "degree",
+        "rewardId": 9466,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28266,
+        "eventId": 329,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28267,
+        "eventId": 329,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28268,
+        "eventId": 329,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28269,
+        "eventId": 329,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28270,
+        "eventId": 329,
+        "fromRank": 1,
+        "toRank": 1,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28271,
+        "eventId": 329,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "degree",
+        "rewardId": 9467,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28272,
+        "eventId": 329,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28273,
+        "eventId": 329,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28274,
+        "eventId": 329,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28275,
+        "eventId": 329,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28276,
+        "eventId": 329,
+        "fromRank": 2,
+        "toRank": 2,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28277,
+        "eventId": 329,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "degree",
+        "rewardId": 9468,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28278,
+        "eventId": 329,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28279,
+        "eventId": 329,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28280,
+        "eventId": 329,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28281,
+        "eventId": 329,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28282,
+        "eventId": 329,
+        "fromRank": 3,
+        "toRank": 3,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28283,
+        "eventId": 329,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "degree",
+        "rewardId": 9469,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28284,
+        "eventId": 329,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28285,
+        "eventId": 329,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28286,
+        "eventId": 329,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28287,
+        "eventId": 329,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28288,
+        "eventId": 329,
+        "fromRank": 4,
+        "toRank": 10,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28289,
+        "eventId": 329,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "degree",
+        "rewardId": 9470,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28290,
+        "eventId": 329,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28291,
+        "eventId": 329,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28292,
+        "eventId": 329,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28293,
+        "eventId": 329,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28294,
+        "eventId": 329,
+        "fromRank": 11,
+        "toRank": 20,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28295,
+        "eventId": 329,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "degree",
+        "rewardId": 9471,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28296,
+        "eventId": 329,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28297,
+        "eventId": 329,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28298,
+        "eventId": 329,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28299,
+        "eventId": 329,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28300,
+        "eventId": 329,
+        "fromRank": 21,
+        "toRank": 30,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28301,
+        "eventId": 329,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "degree",
+        "rewardId": 9472,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28302,
+        "eventId": 329,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28303,
+        "eventId": 329,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28304,
+        "eventId": 329,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28305,
+        "eventId": 329,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28306,
+        "eventId": 329,
+        "fromRank": 31,
+        "toRank": 40,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28307,
+        "eventId": 329,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "degree",
+        "rewardId": 9473,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28308,
+        "eventId": 329,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28309,
+        "eventId": 329,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28310,
+        "eventId": 329,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28311,
+        "eventId": 329,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28312,
+        "eventId": 329,
+        "fromRank": 41,
+        "toRank": 50,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28313,
+        "eventId": 329,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "degree",
+        "rewardId": 9474,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28314,
+        "eventId": 329,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28315,
+        "eventId": 329,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28316,
+        "eventId": 329,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28317,
+        "eventId": 329,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28318,
+        "eventId": 329,
+        "fromRank": 51,
+        "toRank": 100,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28319,
+        "eventId": 329,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "degree",
+        "rewardId": 9475,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28320,
+        "eventId": 329,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28321,
+        "eventId": 329,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28322,
+        "eventId": 329,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28323,
+        "eventId": 329,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28324,
+        "eventId": 329,
+        "fromRank": 101,
+        "toRank": 200,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28325,
+        "eventId": 329,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "degree",
+        "rewardId": 9476,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28326,
+        "eventId": 329,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28327,
+        "eventId": 329,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28328,
+        "eventId": 329,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28329,
+        "eventId": 329,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28330,
+        "eventId": 329,
+        "fromRank": 201,
+        "toRank": 300,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28331,
+        "eventId": 329,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "degree",
+        "rewardId": 9477,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28332,
+        "eventId": 329,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28333,
+        "eventId": 329,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28334,
+        "eventId": 329,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28335,
+        "eventId": 329,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28336,
+        "eventId": 329,
+        "fromRank": 301,
+        "toRank": 400,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28337,
+        "eventId": 329,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "degree",
+        "rewardId": 9478,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28338,
+        "eventId": 329,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28339,
+        "eventId": 329,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28340,
+        "eventId": 329,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28341,
+        "eventId": 329,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28342,
+        "eventId": 329,
+        "fromRank": 401,
+        "toRank": 500,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28343,
+        "eventId": 329,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "degree",
+        "rewardId": 9479,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28344,
+        "eventId": 329,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "voice_stamp",
+        "rewardId": 574,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28345,
+        "eventId": 329,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28346,
+        "eventId": 329,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28347,
+        "eventId": 329,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28348,
+        "eventId": 329,
+        "fromRank": 501,
+        "toRank": 1000,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28349,
+        "eventId": 329,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "degree",
+        "rewardId": 9480,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28350,
+        "eventId": 329,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 10,
+        "recommendFlg": false
+      },
+      {
+        "id": 28351,
+        "eventId": 329,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28352,
+        "eventId": 329,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 28353,
+        "eventId": 329,
+        "fromRank": 1001,
+        "toRank": 2000,
+        "rewardType": "star",
+        "rewardQuantity": 500,
+        "recommendFlg": false
+      },
+      {
+        "id": 28354,
+        "eventId": 329,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "degree",
+        "rewardId": 9481,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28355,
+        "eventId": 329,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28356,
+        "eventId": 329,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 6,
+        "recommendFlg": false
+      },
+      {
+        "id": 28357,
+        "eventId": 329,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 28358,
+        "eventId": 329,
+        "fromRank": 2001,
+        "toRank": 3000,
+        "rewardType": "star",
+        "rewardQuantity": 250,
+        "recommendFlg": false
+      },
+      {
+        "id": 28359,
+        "eventId": 329,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "degree",
+        "rewardId": 9482,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28360,
+        "eventId": 329,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28361,
+        "eventId": 329,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 6,
+        "recommendFlg": false
+      },
+      {
+        "id": 28362,
+        "eventId": 329,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 28363,
+        "eventId": 329,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "rewardType": "star",
+        "rewardQuantity": 250,
+        "recommendFlg": false
+      },
+      {
+        "id": 28364,
+        "eventId": 329,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "degree",
+        "rewardId": 9483,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28365,
+        "eventId": 329,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 7,
+        "recommendFlg": false
+      },
+      {
+        "id": 28366,
+        "eventId": 329,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 6,
+        "recommendFlg": false
+      },
+      {
+        "id": 28367,
+        "eventId": 329,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "practice_ticket",
+        "rewardId": 8,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 28368,
+        "eventId": 329,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "rewardType": "star",
+        "rewardQuantity": 250,
+        "recommendFlg": false
+      },
+      {
+        "id": 28369,
+        "eventId": 329,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "degree",
+        "rewardId": 9484,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28370,
+        "eventId": 329,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28371,
+        "eventId": 329,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 4,
+        "recommendFlg": false
+      },
+      {
+        "id": 28372,
+        "eventId": 329,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 5,
+        "recommendFlg": false
+      },
+      {
+        "id": 28373,
+        "eventId": 329,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "rewardType": "star",
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 28374,
+        "eventId": 329,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 3,
+        "recommendFlg": true
+      },
+      {
+        "id": 28375,
+        "eventId": 329,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 28376,
+        "eventId": 329,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 3,
+        "recommendFlg": false
+      },
+      {
+        "id": 28377,
+        "eventId": 329,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "rewardType": "star",
+        "rewardQuantity": 200,
+        "recommendFlg": false
+      },
+      {
+        "id": 28378,
+        "eventId": 329,
+        "fromRank": 10001,
+        "toRank": 50000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 28379,
+        "eventId": 329,
+        "fromRank": 20001,
+        "toRank": 50000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 2,
+        "recommendFlg": true
+      },
+      {
+        "id": 28380,
+        "eventId": 329,
+        "fromRank": 20001,
+        "toRank": 50000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 2,
+        "recommendFlg": false
+      },
+      {
+        "id": 28381,
+        "eventId": 329,
+        "fromRank": 20001,
+        "toRank": 50000,
+        "rewardType": "star",
+        "rewardQuantity": 150,
+        "recommendFlg": false
+      },
+      {
+        "id": 28382,
+        "eventId": 329,
+        "fromRank": 20001,
+        "toRank": 100000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 28383,
+        "eventId": 329,
+        "fromRank": 20001,
+        "toRank": 100000,
+        "rewardType": "practice_ticket",
+        "rewardId": 4,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 28384,
+        "eventId": 329,
+        "fromRank": 30001,
+        "toRank": 100000,
+        "rewardType": "practice_ticket",
+        "rewardId": 7,
+        "rewardQuantity": 1,
+        "recommendFlg": true
+      },
+      {
+        "id": 28385,
+        "eventId": 329,
+        "fromRank": 30001,
+        "toRank": 100000,
+        "rewardType": "star",
+        "rewardQuantity": 100,
+        "recommendFlg": false
+      },
+      {
+        "id": 28386,
+        "eventId": 329,
+        "fromRank": 30001,
+        "toRank": 200000,
+        "rewardType": "item",
+        "rewardId": 15,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 28387,
+        "eventId": 329,
+        "fromRank": 30001,
+        "toRank": 200000,
+        "rewardType": "practice_ticket",
+        "rewardId": 3,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 28388,
+        "eventId": 329,
+        "fromRank": 30001,
+        "toRank": 200000,
+        "rewardType": "practice_ticket",
+        "rewardId": 6,
+        "rewardQuantity": 1,
+        "recommendFlg": false
+      },
+      {
+        "id": 28389,
+        "eventId": 329,
+        "fromRank": 40001,
+        "toRank": 200000,
+        "rewardType": "star",
+        "rewardQuantity": 50,
+        "recommendFlg": true
+      }
+    ],
     [
       {
         "fromRank": 1,
@@ -4563,28 +6412,28 @@
       ],
       "caption": [
         "オープニング",
-        null,
+        "Opening",
         "開場",
         "序章",
         null
       ],
       "title": [
         "輝く星、強く",
-        null,
+        "Shine Bright, Shine Strong",
         "閃耀的星辰，堅定地",
         "璀璨星辰，如此耀眼",
         null
       ],
       "synopsis": [
         "練習後、モニターを見つめるチュチュ。\n再生されているのは――",
-        null,
+        "After rehearsal, CHU² stares at the monitor. What’s playing on it is-",
         "練習結束後，CHU² 凝視著螢幕。\n畫面中播放的是――",
         "练习结束后，CHU²凝视着屏幕。\n里面正在播放的是——",
         null
       ],
       "releaseConditions": [
         "オープニングシナリオ",
-        null,
+        "Opening Scene",
         "開場劇情",
         "序章故事",
         null
@@ -4608,28 +6457,28 @@
       ],
       "caption": [
         "第１話",
-        null,
+        "Chapter 1",
         "第１話",
         "第１话",
         null
       ],
       "title": [
         "遠征準備！",
-        null,
+        "Prepping for the Trip!",
         "遠征準備！",
         "准备远征！",
         null
       ],
       "synopsis": [
         "遠征前の買い物をするロックとパレオ。\nショッピングを楽しむ２人だが――",
-        null,
+        "Out shopping before the trip, LOCK and PAREO are enjoying themselves, but-",
         "LOCK 與 PAREO 為了遠征而外出購物。\n正享受著逛街樂趣的兩人，卻――",
         "LOCK和PAREO正在为远征购物。\n两人本应是在享受购物的乐趣，然而——",
         null
       ],
       "releaseConditions": [
         "2000イベントP達成",
-        null,
+        "1500 Event Pts Cleared",
         "達成2000活動P",
         "2000活动点数加成",
         null
@@ -4653,28 +6502,28 @@
       ],
       "caption": [
         "第２話",
-        null,
+        "Chapter 2",
         "第２話",
         "第２话",
         null
       ],
       "title": [
         "プロデューサー",
-        null,
+        "Producer",
         "製作人",
         "制作人",
         null
       ],
       "synopsis": [
         "どちらに舵を切るか悩むチュチュ。\nそこに現れた人物は……",
-        null,
+        "CHU² agonizes over which way to steer. Then someone appears...",
         "CHU² 苦惱著該朝哪個方向前進。\n就在這時出現在他面前的人是……",
         "CHU²在为该选择哪个方向而烦恼。\n这时，出现在她面前的人是……",
         null
       ],
       "releaseConditions": [
         "6000イベントP達成",
-        null,
+        "4500 Event Pts Cleared",
         "達成6000活動P",
         "6000活动点数加成",
         null
@@ -4698,28 +6547,28 @@
       ],
       "caption": [
         "第３話",
-        null,
+        "Chapter 3",
         "第３話",
         "第３话",
         null
       ],
       "title": [
         "RASの最善",
-        null,
+        "RAISE A SUILEN’s Best",
         "RAS 最佳的選擇",
         "RAS的最佳方案",
         null
       ],
       "synopsis": [
         "いつにも増してテンションが高いロック。\n心に合わせて音も跳ねる。",
-        null,
+        "LOCK is more fired up than ever, her sound leaping right along with her heart.",
         "比平時更加興奮的 LOCK。\n配合著內心，樂音也跟著躍動。",
         "LOCK的情绪比平时还要高涨。\n心情雀跃，乐音也随之跃动。",
         null
       ],
       "releaseConditions": [
         "12000イベントP達成",
-        null,
+        "9000 Event Pts Cleared",
         "達成12000活動P",
         "12000活动点数加成",
         null
@@ -4743,28 +6592,28 @@
       ],
       "caption": [
         "第４話",
-        null,
+        "Chapter 4",
         "第４話",
         "第４话",
         null
       ],
       "title": [
         "見つけた奇跡",
-        null,
+        "The Miracle I Found",
         "找到的奇蹟",
         "寻得的奇迹",
         null
       ],
       "synopsis": [
         "結局作曲が進まないチュチュは、\n気まぐれに楽器を手に取り……",
-        null,
+        "Getting nowhere with the composing, CHU² picks up an instrument on a whim...",
         "最終還是無法順利作曲的 CHU²，\n隨興地拿起了樂器……",
         "作曲依旧毫无进展，\nCHU²心血来潮地拿起了乐器……",
         null
       ],
       "releaseConditions": [
         "22000イベントP達成",
-        null,
+        "16500 Event Pts Cleared",
         "達成22000活動P",
         "22000活动点数加成",
         null
@@ -4788,28 +6637,28 @@
       ],
       "caption": [
         "第５話",
-        null,
+        "Chapter 5",
         "第５話",
         "第５话",
         null
       ],
       "title": [
         "ワタシがやりたい音楽",
-        null,
+        "The Music I Want to Make",
         "我想做的音樂",
         "我想做的音乐",
         null
       ],
       "synopsis": [
         "スタジオにやってきたパレオたち。\n５人揃えばやることはひとつで――",
-        null,
+        "PAREO and the others show up at the studio. With all five together, there’s only one thing to do-",
         "PAREO 一行人來到了錄音室。\n五人齊聚之後，要做的事情只有一件――",
         "PAREO她们来到了录音棚。\n既然五个人都到齐了，要做的事情只有一件——",
         null
       ],
       "releaseConditions": [
         "30000イベントP達成",
-        null,
+        "22500 Event Pts Cleared",
         "達成30000活動P",
         "30000活动点数加成",
         null
@@ -4833,28 +6682,28 @@
       ],
       "caption": [
         "エンディング",
-        null,
+        "Ending",
         "結尾",
         "终章",
         null
       ],
       "title": [
         "心を決めて",
-        null,
+        "Making Up My Mind",
         "下定決心",
         "下定决心",
         null
       ],
       "synopsis": [
         "メンバーの、自身の熱を浴び、\n心を決めたチュチュが示す道は……",
-        null,
+        "Bathed in her bandmates’ heat and her own, CHU² makes up her mind and points the way to...",
         "沐浴在團員們以及自己本身的熱情之中，\n下定決心的 CHU² 所指引的道路是……",
         "感受着成员们、以及自身的那份热情，\n下定了决心的CHU²所指明的道路是……",
         null
       ],
       "releaseConditions": [
         "50000イベントP達成",
-        null,
+        "37500 Event Pts Cleared",
         "達成50000活動P",
         "50000活动点数加成",
         null
@@ -6067,7 +7916,1851 @@
         ]
       }
     ],
-    null,
+    [
+      {
+        "eventId": 329,
+        "musicId": 789,
+        "seq": 1,
+        "musicAchievements": [
+          {
+            "eventId": 329,
+            "musicId": 789,
+            "achievementType": "full_combo_easy",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 10000
+          },
+          {
+            "eventId": 329,
+            "musicId": 789,
+            "achievementType": "full_combo_expert",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 50000
+          },
+          {
+            "eventId": 329,
+            "musicId": 789,
+            "achievementType": "full_combo_hard",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 30000
+          },
+          {
+            "eventId": 329,
+            "musicId": 789,
+            "achievementType": "full_combo_normal",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 20000
+          },
+          {
+            "eventId": 329,
+            "musicId": 789,
+            "achievementType": "score_rank_a",
+            "resourceType": "practice_ticket",
+            "resourceId": 2,
+            "quantity": 1
+          },
+          {
+            "eventId": 329,
+            "musicId": 789,
+            "achievementType": "score_rank_b",
+            "resourceType": "practice_ticket",
+            "resourceId": 2,
+            "quantity": 1
+          },
+          {
+            "eventId": 329,
+            "musicId": 789,
+            "achievementType": "score_rank_c",
+            "resourceType": "practice_ticket",
+            "resourceId": 2,
+            "quantity": 1
+          },
+          {
+            "eventId": 329,
+            "musicId": 789,
+            "achievementType": "score_rank_s",
+            "resourceType": "practice_ticket",
+            "resourceId": 6,
+            "quantity": 1
+          },
+          {
+            "eventId": 329,
+            "musicId": 789,
+            "achievementType": "score_rank_ss",
+            "resourceType": "practice_ticket",
+            "resourceId": 6,
+            "quantity": 1
+          }
+        ],
+        "musicRankingRewards": [
+          {
+            "id": 6963,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 1,
+            "toRank": 1,
+            "resourceType": "degree",
+            "resourceId": 9491,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6964,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 1,
+            "toRank": 1,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6965,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 1,
+            "toRank": 1,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 6966,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 2,
+            "toRank": 2,
+            "resourceType": "degree",
+            "resourceId": 9492,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6967,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 2,
+            "toRank": 2,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6968,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 2,
+            "toRank": 2,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 6969,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 3,
+            "toRank": 3,
+            "resourceType": "degree",
+            "resourceId": 9493,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6970,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 3,
+            "toRank": 3,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6971,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 3,
+            "toRank": 3,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 6972,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 4,
+            "toRank": 10,
+            "resourceType": "degree",
+            "resourceId": 9494,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6973,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 4,
+            "toRank": 10,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6974,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 4,
+            "toRank": 10,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 6975,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 11,
+            "toRank": 20,
+            "resourceType": "degree",
+            "resourceId": 9495,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6976,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 11,
+            "toRank": 20,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6977,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 11,
+            "toRank": 20,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 6978,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 21,
+            "toRank": 30,
+            "resourceType": "degree",
+            "resourceId": 9496,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6979,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 21,
+            "toRank": 30,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6980,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 21,
+            "toRank": 30,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 6981,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 31,
+            "toRank": 40,
+            "resourceType": "degree",
+            "resourceId": 9497,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6982,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 31,
+            "toRank": 40,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6983,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 31,
+            "toRank": 40,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 6984,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 41,
+            "toRank": 50,
+            "resourceType": "degree",
+            "resourceId": 9498,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6985,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 41,
+            "toRank": 50,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6986,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 41,
+            "toRank": 50,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 6987,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 51,
+            "toRank": 100,
+            "resourceType": "degree",
+            "resourceId": 9499,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 6988,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 51,
+            "toRank": 100,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6989,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 51,
+            "toRank": 100,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 6990,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 101,
+            "toRank": 200,
+            "resourceType": "degree",
+            "resourceId": 9500,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 6991,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 101,
+            "toRank": 200,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6992,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 101,
+            "toRank": 200,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 6993,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 201,
+            "toRank": 300,
+            "resourceType": "degree",
+            "resourceId": 9501,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 6994,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 201,
+            "toRank": 300,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6995,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 201,
+            "toRank": 300,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 6996,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 301,
+            "toRank": 400,
+            "resourceType": "degree",
+            "resourceId": 9502,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 6997,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 301,
+            "toRank": 400,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 6998,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 301,
+            "toRank": 400,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 6999,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 401,
+            "toRank": 500,
+            "resourceType": "degree",
+            "resourceId": 9503,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7000,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 401,
+            "toRank": 500,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7001,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 401,
+            "toRank": 500,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 7002,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 501,
+            "toRank": 1000,
+            "resourceType": "degree",
+            "resourceId": 9504,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7003,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 501,
+            "toRank": 1000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 7004,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 1001,
+            "toRank": 2000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 3,
+            "recommendFlg": false
+          },
+          {
+            "id": 7005,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 2001,
+            "toRank": 5000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 3,
+            "recommendFlg": false
+          },
+          {
+            "id": 7006,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 5001,
+            "toRank": 10000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 3,
+            "recommendFlg": false
+          },
+          {
+            "id": 7007,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 10001,
+            "toRank": 20000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 2,
+            "recommendFlg": false
+          },
+          {
+            "id": 7008,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 20001,
+            "toRank": 30000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7009,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 30001,
+            "toRank": 50000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7010,
+            "eventId": 329,
+            "musicId": 789,
+            "fromRank": 50001,
+            "toRank": 100000,
+            "resourceType": "practice_ticket",
+            "resourceId": 7,
+            "quantity": 5,
+            "recommendFlg": false
+          }
+        ]
+      },
+      {
+        "eventId": 329,
+        "musicId": 448,
+        "seq": 2,
+        "musicAchievements": [
+          {
+            "eventId": 329,
+            "musicId": 448,
+            "achievementType": "full_combo_easy",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 10000
+          },
+          {
+            "eventId": 329,
+            "musicId": 448,
+            "achievementType": "full_combo_expert",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 50000
+          },
+          {
+            "eventId": 329,
+            "musicId": 448,
+            "achievementType": "full_combo_hard",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 30000
+          },
+          {
+            "eventId": 329,
+            "musicId": 448,
+            "achievementType": "full_combo_normal",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 20000
+          },
+          {
+            "eventId": 329,
+            "musicId": 448,
+            "achievementType": "full_combo_special",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 50000
+          },
+          {
+            "eventId": 329,
+            "musicId": 448,
+            "achievementType": "score_rank_a",
+            "resourceType": "practice_ticket",
+            "resourceId": 2,
+            "quantity": 1
+          },
+          {
+            "eventId": 329,
+            "musicId": 448,
+            "achievementType": "score_rank_b",
+            "resourceType": "practice_ticket",
+            "resourceId": 2,
+            "quantity": 1
+          },
+          {
+            "eventId": 329,
+            "musicId": 448,
+            "achievementType": "score_rank_c",
+            "resourceType": "practice_ticket",
+            "resourceId": 2,
+            "quantity": 1
+          },
+          {
+            "eventId": 329,
+            "musicId": 448,
+            "achievementType": "score_rank_s",
+            "resourceType": "practice_ticket",
+            "resourceId": 6,
+            "quantity": 1
+          },
+          {
+            "eventId": 329,
+            "musicId": 448,
+            "achievementType": "score_rank_ss",
+            "resourceType": "practice_ticket",
+            "resourceId": 6,
+            "quantity": 1
+          }
+        ],
+        "musicRankingRewards": [
+          {
+            "id": 7011,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 1,
+            "toRank": 1,
+            "resourceType": "degree",
+            "resourceId": 9505,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7012,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 1,
+            "toRank": 1,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7013,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 1,
+            "toRank": 1,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7014,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 2,
+            "toRank": 2,
+            "resourceType": "degree",
+            "resourceId": 9506,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7015,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 2,
+            "toRank": 2,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7016,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 2,
+            "toRank": 2,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7017,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 3,
+            "toRank": 3,
+            "resourceType": "degree",
+            "resourceId": 9507,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7018,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 3,
+            "toRank": 3,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7019,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 3,
+            "toRank": 3,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7020,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 4,
+            "toRank": 10,
+            "resourceType": "degree",
+            "resourceId": 9508,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7021,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 4,
+            "toRank": 10,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7022,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 4,
+            "toRank": 10,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7023,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 11,
+            "toRank": 20,
+            "resourceType": "degree",
+            "resourceId": 9509,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7024,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 11,
+            "toRank": 20,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7025,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 11,
+            "toRank": 20,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7026,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 21,
+            "toRank": 30,
+            "resourceType": "degree",
+            "resourceId": 9510,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7027,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 21,
+            "toRank": 30,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7028,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 21,
+            "toRank": 30,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7029,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 31,
+            "toRank": 40,
+            "resourceType": "degree",
+            "resourceId": 9511,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7030,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 31,
+            "toRank": 40,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7031,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 31,
+            "toRank": 40,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7032,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 41,
+            "toRank": 50,
+            "resourceType": "degree",
+            "resourceId": 9512,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7033,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 41,
+            "toRank": 50,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7034,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 41,
+            "toRank": 50,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7035,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 51,
+            "toRank": 100,
+            "resourceType": "degree",
+            "resourceId": 9513,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7036,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 51,
+            "toRank": 100,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7037,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 51,
+            "toRank": 100,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7038,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 101,
+            "toRank": 200,
+            "resourceType": "degree",
+            "resourceId": 9514,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7039,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 101,
+            "toRank": 200,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7040,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 101,
+            "toRank": 200,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 7041,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 201,
+            "toRank": 300,
+            "resourceType": "degree",
+            "resourceId": 9515,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7042,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 201,
+            "toRank": 300,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7043,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 201,
+            "toRank": 300,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 7044,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 301,
+            "toRank": 400,
+            "resourceType": "degree",
+            "resourceId": 9516,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7045,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 301,
+            "toRank": 400,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7046,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 301,
+            "toRank": 400,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 7047,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 401,
+            "toRank": 500,
+            "resourceType": "degree",
+            "resourceId": 9517,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7048,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 401,
+            "toRank": 500,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7049,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 401,
+            "toRank": 500,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 7050,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 501,
+            "toRank": 1000,
+            "resourceType": "degree",
+            "resourceId": 9518,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7051,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 501,
+            "toRank": 1000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 7052,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 1001,
+            "toRank": 2000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 3,
+            "recommendFlg": false
+          },
+          {
+            "id": 7053,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 2001,
+            "toRank": 5000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 3,
+            "recommendFlg": false
+          },
+          {
+            "id": 7054,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 5001,
+            "toRank": 10000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 3,
+            "recommendFlg": false
+          },
+          {
+            "id": 7055,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 10001,
+            "toRank": 20000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 2,
+            "recommendFlg": false
+          },
+          {
+            "id": 7056,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 20001,
+            "toRank": 30000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7057,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 30001,
+            "toRank": 50000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7058,
+            "eventId": 329,
+            "musicId": 448,
+            "fromRank": 50001,
+            "toRank": 100000,
+            "resourceType": "practice_ticket",
+            "resourceId": 7,
+            "quantity": 5,
+            "recommendFlg": false
+          }
+        ]
+      },
+      {
+        "eventId": 329,
+        "musicId": 570,
+        "seq": 3,
+        "musicAchievements": [
+          {
+            "eventId": 329,
+            "musicId": 570,
+            "achievementType": "full_combo_easy",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 10000
+          },
+          {
+            "eventId": 329,
+            "musicId": 570,
+            "achievementType": "full_combo_expert",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 50000
+          },
+          {
+            "eventId": 329,
+            "musicId": 570,
+            "achievementType": "full_combo_hard",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 30000
+          },
+          {
+            "eventId": 329,
+            "musicId": 570,
+            "achievementType": "full_combo_normal",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 20000
+          },
+          {
+            "eventId": 329,
+            "musicId": 570,
+            "achievementType": "full_combo_special",
+            "resourceType": "coin",
+            "resourceId": 0,
+            "quantity": 50000
+          },
+          {
+            "eventId": 329,
+            "musicId": 570,
+            "achievementType": "score_rank_a",
+            "resourceType": "practice_ticket",
+            "resourceId": 2,
+            "quantity": 1
+          },
+          {
+            "eventId": 329,
+            "musicId": 570,
+            "achievementType": "score_rank_b",
+            "resourceType": "practice_ticket",
+            "resourceId": 2,
+            "quantity": 1
+          },
+          {
+            "eventId": 329,
+            "musicId": 570,
+            "achievementType": "score_rank_c",
+            "resourceType": "practice_ticket",
+            "resourceId": 2,
+            "quantity": 1
+          },
+          {
+            "eventId": 329,
+            "musicId": 570,
+            "achievementType": "score_rank_s",
+            "resourceType": "practice_ticket",
+            "resourceId": 6,
+            "quantity": 1
+          },
+          {
+            "eventId": 329,
+            "musicId": 570,
+            "achievementType": "score_rank_ss",
+            "resourceType": "practice_ticket",
+            "resourceId": 6,
+            "quantity": 1
+          }
+        ],
+        "musicRankingRewards": [
+          {
+            "id": 7059,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 1,
+            "toRank": 1,
+            "resourceType": "degree",
+            "resourceId": 9519,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7060,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 1,
+            "toRank": 1,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7061,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 1,
+            "toRank": 1,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7062,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 2,
+            "toRank": 2,
+            "resourceType": "degree",
+            "resourceId": 9520,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7063,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 2,
+            "toRank": 2,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7064,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 2,
+            "toRank": 2,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7065,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 3,
+            "toRank": 3,
+            "resourceType": "degree",
+            "resourceId": 9521,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7066,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 3,
+            "toRank": 3,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7067,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 3,
+            "toRank": 3,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7068,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 4,
+            "toRank": 10,
+            "resourceType": "degree",
+            "resourceId": 9522,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7069,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 4,
+            "toRank": 10,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7070,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 4,
+            "toRank": 10,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7071,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 11,
+            "toRank": 20,
+            "resourceType": "degree",
+            "resourceId": 9523,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7072,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 11,
+            "toRank": 20,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7073,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 11,
+            "toRank": 20,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7074,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 21,
+            "toRank": 30,
+            "resourceType": "degree",
+            "resourceId": 9524,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7075,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 21,
+            "toRank": 30,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7076,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 21,
+            "toRank": 30,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7077,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 31,
+            "toRank": 40,
+            "resourceType": "degree",
+            "resourceId": 9525,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7078,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 31,
+            "toRank": 40,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7079,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 31,
+            "toRank": 40,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7080,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 41,
+            "toRank": 50,
+            "resourceType": "degree",
+            "resourceId": 9526,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7081,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 41,
+            "toRank": 50,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7082,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 41,
+            "toRank": 50,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7083,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 51,
+            "toRank": 100,
+            "resourceType": "degree",
+            "resourceId": 9527,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7084,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 51,
+            "toRank": 100,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7085,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 51,
+            "toRank": 100,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 5,
+            "recommendFlg": false
+          },
+          {
+            "id": 7086,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 101,
+            "toRank": 200,
+            "resourceType": "degree",
+            "resourceId": 9528,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7087,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 101,
+            "toRank": 200,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7088,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 101,
+            "toRank": 200,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 7089,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 201,
+            "toRank": 300,
+            "resourceType": "degree",
+            "resourceId": 9529,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7090,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 201,
+            "toRank": 300,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7091,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 201,
+            "toRank": 300,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 7092,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 301,
+            "toRank": 400,
+            "resourceType": "degree",
+            "resourceId": 9530,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7093,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 301,
+            "toRank": 400,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7094,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 301,
+            "toRank": 400,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 7095,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 401,
+            "toRank": 500,
+            "resourceType": "degree",
+            "resourceId": 9531,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7096,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 401,
+            "toRank": 500,
+            "resourceType": "voice_stamp",
+            "resourceId": 574,
+            "quantity": 1,
+            "recommendFlg": true
+          },
+          {
+            "id": 7097,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 401,
+            "toRank": 500,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 7098,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 501,
+            "toRank": 1000,
+            "resourceType": "degree",
+            "resourceId": 9532,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7099,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 501,
+            "toRank": 1000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 4,
+            "recommendFlg": false
+          },
+          {
+            "id": 7100,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 1001,
+            "toRank": 2000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 3,
+            "recommendFlg": false
+          },
+          {
+            "id": 7101,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 2001,
+            "toRank": 5000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 3,
+            "recommendFlg": false
+          },
+          {
+            "id": 7102,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 5001,
+            "toRank": 10000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 3,
+            "recommendFlg": false
+          },
+          {
+            "id": 7103,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 10001,
+            "toRank": 20000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 2,
+            "recommendFlg": false
+          },
+          {
+            "id": 7104,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 20001,
+            "toRank": 30000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7105,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 30001,
+            "toRank": 50000,
+            "resourceType": "practice_ticket",
+            "resourceId": 8,
+            "quantity": 1,
+            "recommendFlg": false
+          },
+          {
+            "id": 7106,
+            "eventId": 329,
+            "musicId": 570,
+            "fromRank": 50001,
+            "toRank": 100000,
+            "resourceType": "practice_ticket",
+            "resourceId": 7,
+            "quantity": 5,
+            "recommendFlg": false
+          }
+        ]
+      }
+    ],
     [
       {
         "musicId": 789,

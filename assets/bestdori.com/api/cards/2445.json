@@ -43,7 +43,7 @@
         },
         "title": [
           "違う自分を纏って　前編",
-          null,
+          "Wearing a Different Me - Pt. 1",
           "穿上不一樣的自己　前篇",
           "穿上与平时不同的衣服　前篇",
           null
@@ -92,7 +92,7 @@
         },
         "title": [
           "違う自分を纏って　後編",
-          null,
+          "Wearing a Different Me - Pt. 2",
           "穿上不一樣的自己　後篇",
           "穿上与平时不同的衣服　后篇",
           null
@@ -104,28 +104,28 @@
   "costumeId": 2364,
   "gachaText": [
     "いつもと違う服を着た自分に\n会ってみたいなって……",
-    "I'd like to see myself in a different style of clothes from usual...",
+    "I'd like to see a different me in clothes I don't usually wear...",
     "我想看看穿上和平常\n不同衣服的自己……",
     "我想看看自己穿着\n和平时不同风格的衣服是什么样……",
     null
   ],
   "prefix": [
     "街角ファッショニスタ",
-    "Intersection Fashionista",
+    "Street-Corner Fashionista",
     "街角時尚達人",
     "街角时尚达人",
     null
   ],
   "releasedAt": [
     "1777442400000",
-    null,
+    "1798419600000",
     "1790751600000",
     "1794546000000",
     null
   ],
   "skillName": [
     "ストリートファッションショー",
-    "Streetside Fashion Show",
+    "Street-Corner Fashionista",
     "街頭時尚秀",
     "街头时装秀",
     null
